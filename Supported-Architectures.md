@@ -9,5 +9,5 @@ Unfortunately Arduino does not provide an I2S functionality which is standardize
 | Raspberry Pico |           |          |        |           |   *   |   +    |
  
 
-+ supported
-* not tested
+- + supported
+- * not tested
