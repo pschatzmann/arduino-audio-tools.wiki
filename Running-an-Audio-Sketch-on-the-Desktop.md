@@ -4,8 +4,9 @@ This project can also be used to output the sound on Linux, Windows and OS/X.
 
 You just need to provide an Arduino Sketch as cpp file together with this [CMakeLists.txt](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples-desktop/generator/CMakeLists.txt) example file. Just replace the example generator.cpp with your cpp file in the add_executable line.
 
+In your sketch you can use the [PortAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_port_audio_stream.html) class which uses [PortAudio](http://www.portaudio.com/) to input or output audio. 
 
-It automatically downloads all dependencies (including the arduino-audio-tools project). 
+The CMakeLists.txt file automatically downloads all dependencies (including the arduino-audio-tools project). 
 
 You can build the executable with:
 ```
