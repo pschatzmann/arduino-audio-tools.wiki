@@ -1,0 +1,51 @@
+## Examples
+
+The examples follow the following naming convention: "scenario type"-"source"-"destination". For the scenario types we might have __base__ (using basic api functionality), __stream__ for examples using Streams and __test__ for the test cases. 
+
+For the __source__ we currently have __adc__ for analog input devices like analog microphones, __i2s__ for digital input devices (e.g. digital microphones), __file__ for SD files and __a2dp__ for input from Bluetooth A2DP (e.g. from a Mobile Phone).
+
+For the __destination__ we use __dac__ for analog output (e.g. to an amplifier), __i2s__ for digital output devices (e.g. an external DAC), __file__ for SD files and __a2dp__ for output to Bluetooth A2DP (e.g. a Bluetooth Speaker).
+
+
+Here is the list of examples:
+
+#### Stream API
+
+Here are a couple of simple test sketches to demo different output destinations:
+
+- [streams-generator-serial](examples/streams-generator-serial) Displaying generated sound on the Serial Plotter
+- [streams-generator-i2s](examples/streams-generator-i2s) Output of generated sound on external DAC via I2S
+- [streams-generator-dac](examples/streams-generator-dac) Output of generated sound on ESP32 internal DAC via I2S
+- [streams-generator-a2dp](examples/streams-generator-a2dp) Output of generated sound on Bluetooth Speaker using A2DP
+- [streams-generator-pwm](examples/streams-generator-pwm) Output of generated sound with PWM
+- [streams-adc-serial](examples/streams-adc-serial) Displaying input from analog microphone on the Serial Plotter
+- [streams-memory_wav-serial](examples/streams-memory_wav-serial) Decoding of WAV from Flash memory and display on the Serial Plotter
+
+And some more useful examples:
+
+- [streams-memory_raw-i2s](examples/streams-memory_raw-i2s) - Play music form Flash Memory via I2S to External DAC
+- [streams-url_raw-serial](examples/streams-url_raw-serial) Displaying a music file from the internet on the Serial Plotter
+- [streams-url_raw-I2S.ino](examples/streams-url_raw-i2s) Streaming a File from the Internet to on external DAC via I2S
+- [streams-url_wav-i2s](examples/streams-url_wav-i2s) Text to Speach example using Rhasspy
+
+... these are just a few examples, but you can combine any Input Stream with any Output Stream as you like...
+
+#### Basic API
+
+- [base-adc-serial](basic-api/base-adc-serial) - Sample analog sound and write it to Serial
+- [base-adc-a2dp](basic-api/base-adc-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
+- [base-file_raw-serial](basic-api/base-file_raw-serial) - Read Raw File from SD card to and write it to Serial
+- [base-file_raw-a2dp](basic-api/base-file_raw-a2dp) - Read Raw File from SD card write it A2DP Bluetooth
+- [base-file_mp3-a2dp](basic-api/base-file_mp3-a2dp) - Stream MP3 File from SD card to A2DP Bluetooth using the ESP8266Audio library
+- [base-i2s-serial](basic-api/base-i2s-serial) - Sample digital sound and write it to Serial
+- [base-i2s-a2dp](basic-api/base-i2s-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
+
+#### Listening to the Result with a Webbrowser
+
+I am also providing a simple webserver which can render the audio data as wav result. 
+Here are some examples:
+
+- [streams-generator-webserver_wav](examples/streams-generator-webserver_wav) A Webserver which renders some generated sound
+- [streams-sam-webserver_wav](examples/streams-sam-webserver_wav) A Webserver which renders the result from the SAM TTS engine
+- [streams-tts-webserver_wav](examples/streams-tts-webserver_wav) A Webserver which renders the result from the Arduino TTS engine
+- [streams-flite-webserver_wav](examples/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
