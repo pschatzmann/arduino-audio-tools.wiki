@@ -1,4 +1,6 @@
 
+Most of the functionality which I planned to provide is available:
+
 | Functionality          | Status  |
 |------------------------|---------|
 | Analog input - ADC     | tested  |
