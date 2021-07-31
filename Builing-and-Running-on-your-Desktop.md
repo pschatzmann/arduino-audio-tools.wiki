@@ -4,7 +4,7 @@ All dependencies (Portaudio and an Arduino Emulator) can be downloaded and built
 
 I provide an example that can be found in the [examples-desktop/](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-desktop/generator) directory:
 
-- You just need to provide an Arduino Sketch as cpp file. In our example we use an example setup that can be compiled both in Arduino and with cmake:
+- You just need to provide an Arduino Sketch as cpp file. In our example we use an setup that can be compiled both in Arduino and with cmake:
 
   - the sketch is provided as ino file
   - the cpp file is including the Arduino.h and the ino file
