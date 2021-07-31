@@ -11,7 +11,9 @@ I provide an example that can be found in the [examples-desktop/](https://github
 
 - To build the example execute
 
+```
 mkdir build
 cd build
 cmake ..
 make
+```
