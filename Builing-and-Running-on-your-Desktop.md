@@ -1,6 +1,6 @@
 We also provide the __PortAudioStream__ class which will work on __Linux__, __Windows__ and __OS/X__. 
 
-All dependencies (Portaudio, an Arduino Emulator and this project) can be downloaded and built with the help of __cmake__.
+All dependencies (Portaudio, an Arduino Emulator and this project) can be downloaded and built with the help of [cmake](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples-desktop/generator/CMakeLists.txt).
 
 I provide an example that can be found in the [examples-desktop/](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-desktop/generator) directory:
 
