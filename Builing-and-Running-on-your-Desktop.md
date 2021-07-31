@@ -1,0 +1,17 @@
+We also provide the __PortAudioStream__ class which will work on __Linux__, __Windows__ and __OS/X__. 
+
+All dependencies (Portaudio and an Arduino Emulator) are downloaded and built with the help of cmake.
+
+I provide an example that can be found in the [examples-desktop/](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-desktop/generator) directory:
+
+- You just need to provide an Arduino Sketch as cpp file. In our example we use an example setup that can be compiled both in Arduino and with cmake:
+
+  - the sketch is provided as ino file
+  - the cpp file is including the Arduino.h and the ino file
+
+- To build the example execute
+
+mkdir build
+cd build
+cmake ..
+make
