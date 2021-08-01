@@ -42,10 +42,10 @@ Here are some examples:
 
 I recommend to use the Stream API instead of the Basic API. Anyhow here are some examples:
 
-- [base-adc-serial](basic-api/base-adc-serial) - Sample analog sound and write it to Serial
-- [base-adc-a2dp](basic-api/base-adc-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
-- [base-file_raw-serial](basic-api/base-file_raw-serial) - Read Raw File from SD card to and write it to Serial
-- [base-file_raw-a2dp](basic-api/base-file_raw-a2dp) - Read Raw File from SD card write it A2DP Bluetooth
-- [base-file_mp3-a2dp](basic-api/base-file_mp3-a2dp) - Stream MP3 File from SD card to A2DP Bluetooth using the ESP8266Audio library
-- [base-i2s-serial](basic-api/base-i2s-serial) - Sample digital sound and write it to Serial
-- [base-i2s-a2dp](basic-api/base-i2s-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
+- [base-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/mainbasic-api/base-adc-serial) - Sample analog sound and write it to Serial
+- [base-adc-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/mainbasic-api/base-adc-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
+- [base-file_raw-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/mainbasic-api/base-file_raw-serial) - Read Raw File from SD card to and write it to Serial
+- [base-file_raw-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/mainbasic-api/base-file_raw-a2dp) - Read Raw File from SD card write it A2DP Bluetooth
+- [base-file_mp3-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/mainbasic-api/base-file_mp3-a2dp) - Stream MP3 File from SD card to A2DP Bluetooth using the ESP8266Audio library
+- [base-i2s-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/mainbasic-api/base-i2s-serial) - Sample digital sound and write it to Serial
+- [base-i2s-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/mainbasic-api/base-i2s-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
