@@ -40,7 +40,7 @@ Here are some examples:
 
 #### Basic API
 
-I recommend to use the Stream API instead of the Basic API. Anyhow here are some examples:
+Just some examples using the basic API. Though this continues to work, we recommend that you use the Stream API because it is easier to use.
 
 - [base-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-basic-api/base-adc-serial) - Sample analog sound and write it to Serial
 - [base-adc-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-basic-api/base-adc-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
