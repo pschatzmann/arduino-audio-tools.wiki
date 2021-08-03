@@ -1,5 +1,4 @@
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
-- [Building and Running on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Builing-and-Running-on-your-Desktop)
 - [Microcontrollers and Sound](https://github.com/pschatzmann/arduino-audio-tools/wiki/Microcontrollers-and-Sound)
 - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
