@@ -1,4 +1,4 @@
-The API for decoding Audio should be also quite intuitive. Here is an example which decodes a WAV file and prints the result to the Serial monitor as CWV using the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html) class:
+The API for decoding Audio should be also quite intuitive. Here is an example which decodes a WAV file and prints the result to the Serial monitor as CSV using the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html) class:
 
 ```
 MemoryStream wav(knghtsng_wav, knghtsng_wav_len);
