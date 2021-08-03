@@ -5,4 +5,4 @@
 - [Project Status](https://github.com/pschatzmann/arduino-audio-tools/wiki/Project-Status)
 - [Supported Architectures](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
-- [cmake integration](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Project-as-library-with-cmake)
+- [Cmake Integration](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Project-as-library-with-cmake)
