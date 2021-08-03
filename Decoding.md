@@ -1,0 +1,30 @@
+The API for decoding Audio should be also quite intuitive. Here is an example which decodes a WAV file and prints the result to the Serial monitor as CWV using the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html) class:
+
+```
+MemoryStream wav(knghtsng_wav, knghtsng_wav_len);
+EncodedAudioStream in(wav, new MP3DecoderMini());
+CsvStream<int16_t> out(Serial);  // ASCII stream 
+StreamCopy copier(out, in);    // copy in to out
+
+void setup(){
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+  in.setNotifyAudioChange(out);
+  out.begin();
+  in.begin();
+}
+
+void loop(){
+  if (in) {
+    copier.copy();
+  } else {
+    auto info = in.decoder().audioInfo();
+    LOGI("The audio rate from the wav file is %d", info.sample_rate);
+    LOGI("The channels from the wav file is %d", info.channels);
+    stop();
+  }
+} 
+```
+The EncodedAudioStream class is used a copy source. With the command ```in.setNotifyAudioChange(out);``` we make sure that audio information is updated in the target from the information contained in the wav file.
+
+
