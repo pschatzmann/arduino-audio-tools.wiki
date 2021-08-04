@@ -2,9 +2,9 @@ The API for decoding Audio should be also quite intuitive. Here is an example wh
 
 ```
 MemoryStream wav(knghtsng_wav, knghtsng_wav_len);
-EncodedAudioStream in(wav, new MP3DecoderMini());
 CsvStream<int16_t> out(Serial);  // ASCII stream 
-StreamCopy copier(out, in);    // copy in to out
+EncodedAudioStream enc(out, new MP3DecoderMini());
+StreamCopy copier(enc, wav);    // copy in to out
 
 void setup(){
   Serial.begin(115200);
