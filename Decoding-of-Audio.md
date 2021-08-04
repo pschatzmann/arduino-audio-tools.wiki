@@ -2,7 +2,7 @@ The API for decoding Audio should be also quite intuitive. Here is an example wh
 
 ```
 MemoryStream wav(knghtsng_wav, knghtsng_wav_len); // Audio data in flash
-CsvStream<int16_t> out(Serial);  // output to CSV stream 
+CsvStream<int16_t> out(Serial);  // final output to CSV stream 
 EncodedAudioStream dec(out, new MP3DecoderMini()); // Decoder stream
 StreamCopy copier(dec, wav);    // copy in to out
 
