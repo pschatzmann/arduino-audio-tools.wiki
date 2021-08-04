@@ -1,16 +1,16 @@
 The API for decoding Audio should be also quite intuitive. Here is an example which decodes a WAV file and prints the result to the Serial monitor as CSV using the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html) class:
 
 ```
-MemoryStream wav(knghtsng_wav, knghtsng_wav_len);
-CsvStream<int16_t> out(Serial);  // ASCII stream 
-EncodedAudioStream enc(out, new MP3DecoderMini());
-StreamCopy copier(enc, wav);    // copy in to out
+MemoryStream wav(knghtsng_wav, knghtsng_wav_len); // Audio data in flash
+CsvStream<int16_t> out(Serial);  // output to CSV stream 
+EncodedAudioStream dec(out, new MP3DecoderMini()); // Decoder stream
+StreamCopy copier(dec, wav);    // copy in to out
 
 void setup(){
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Info);  
-  enc.setNotifyAudioChange(out);
-  enc.begin();
+  dec.setNotifyAudioChange(out);
+  dec.begin();
   wav.begin();
 }
 
@@ -18,7 +18,7 @@ void loop(){
   if (wav) {
     copier.copy();
   } else {
-    auto info = in.decoder().audioInfo();
+    auto info = dec.decoder().audioInfo();
     LOGI("The audio rate from the wav file is %d", info.sample_rate);
     LOGI("The channels from the wav file is %d", info.channels);
     stop();
