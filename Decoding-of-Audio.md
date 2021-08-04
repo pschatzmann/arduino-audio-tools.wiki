@@ -25,6 +25,6 @@ void loop(){
   }
 } 
 ```
-The EncodedAudioStream class is used a copy source. With the command ```in.setNotifyAudioChange(out);``` we make sure that audio information is updated in the target from the information contained in the wav file.
+The EncodedAudioStream class is used a copy source. With the command ```dec.setNotifyAudioChange(out);``` we make sure that audio information is updated in the target from the information contained in the wav file.
 
 The full source code can be found in the [examples directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_wav-serial)
