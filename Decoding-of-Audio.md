@@ -9,13 +9,13 @@ StreamCopy copier(enc, wav);    // copy in to out
 void setup(){
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Info);  
-  in.setNotifyAudioChange(out);
-  out.begin();
-  in.begin();
+  enc.setNotifyAudioChange(out);
+  enc.begin();
+  wav.begin();
 }
 
 void loop(){
-  if (in) {
+  if (wav) {
     copier.copy();
   } else {
     auto info = in.decoder().audioInfo();
