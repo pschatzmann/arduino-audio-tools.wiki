@@ -16,7 +16,6 @@ Here are a couple of simple test sketches to demo different output destinations:
 - [streams-generator-pwm](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-pwm) Output of generated sound with PWM
 - [streams-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-adc-serial) Displaying input from analog microphone on the Serial Plotter
 - [streams-memory_wav-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_wav-serial) Decoding of WAV from Flash memory and display on the Serial Plotter
-- [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-metadata) Decoding Metadata from a MP3 file
 
 And some more useful examples:
 
@@ -24,6 +23,7 @@ And some more useful examples:
 - [streams-url_raw-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_raw-serial) Displaying a music file from the internet on the Serial Plotter
 - [streams-url_raw-I2S.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_raw-i2s) Streaming a File from the Internet to on external DAC via I2S
 - [streams-url_wav-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_wav-i2s) Text to Speach example using Rhasspy
+- [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-metadata) Decoding Metadata from a MP3 file
 
 ... these are just a few examples, but you can combine any Input Stream with any Output Stream as you like...
 
