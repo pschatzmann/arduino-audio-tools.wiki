@@ -16,7 +16,7 @@ Here are a couple of simple test sketches to demo different output destinations:
 - [streams-generator-pwm](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-pwm) Output of generated sound with PWM
 - [streams-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-adc-serial) Displaying input from analog microphone on the Serial Plotter
 - [streams-memory_wav-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_wav-serial) Decoding of WAV from Flash memory and display on the Serial Plotter
-- [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-metadata]) Decoding Metadata from a MP3 file
+- [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-metadata) Decoding Metadata from a MP3 file
 
 And some more useful examples:
 
