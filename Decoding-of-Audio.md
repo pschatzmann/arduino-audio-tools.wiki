@@ -79,11 +79,11 @@ void loop(){
 ```
 ## Supported Codecs
 
-Class           | Include                     |
-----------------|-----------------------------|
-AACDecoderHelix | AudioCodecs/CodecAACHelix.h |
-AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |
-MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h |
-MP3DecoderMAD	| AudioCodecs/CodecMP3MAD.h   |
+Project  | Class           | Include                     |
+---------|-----------------|-----------------------------|
+libhelix | AACDecoderHelix | AudioCodecs/CodecAACHelix.h |
+fdk-aac  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |
+libhelix | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h |
+libmad   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   |
 
 
