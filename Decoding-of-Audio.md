@@ -81,6 +81,9 @@ void loop(){
 
 Class           | Include                     |
 ----------------|-----------------------------|
+AACDecoderHelix | AudioCodecs/CodecAACHelix.h |
+AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |
 MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h |
+MP3DecoderMAD	| AudioCodecs/CodecMP3MAD.h   |
 
 
