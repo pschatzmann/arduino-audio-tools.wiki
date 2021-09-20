@@ -1,6 +1,6 @@
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [Volume Control](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
-- [Decoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Decoding-of-Audio)
+- [Audio Decoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Decoding-of-Audio)
 - [Microcontrollers and Sound](https://github.com/pschatzmann/arduino-audio-tools/wiki/Microcontrollers-and-Sound)
 - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
