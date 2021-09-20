@@ -1,3 +1,5 @@
+## Overview 
+
 The API for decoding Audio should be also quite intuitive. Here is an example which decodes a WAV file and prints the result to the Serial monitor as CSV using the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html) class:
 
 ```
@@ -28,6 +30,8 @@ void loop(){
 The EncodedAudioStream class is used a copy source. With the command ```dec.setNotifyAudioChange(out);``` we make sure that audio information is updated in the target from the information contained in the wav file.
 
 The full source code can be found in the [examples directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_wav-serial)
+
+## Compressed Audio 
 
 Unfortunately the available memory on Microcontrollers is quite restricted and we do not get very far by storing a (uncompressed) WAV file e.g. in program/flesh memory, so I started to look into __compressed audio formats__.
 
