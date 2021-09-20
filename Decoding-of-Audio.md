@@ -81,7 +81,7 @@ void loop(){
 
 Project  | Class           | Include                     |
 ---------|-----------------|-----------------------------|
-libhelix | AACDecoderHelix | AudioCodecs/CodecAACHelix.h |
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h |
 fdk-aac  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |
 libhelix | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h |
 libmad   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   |
