@@ -77,6 +77,10 @@ void loop(){
 }
 
 ```
-The ```setNotifyAudioChange``` method is making sure, that the I2S settings are updated with the audio Information (channels, bits per sample, audio rate) based in the information provided by the decoder.
+## Supported Codecs
+
+Class           | Include                     |
+-----------------------------------------------
+MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h |
 
 
