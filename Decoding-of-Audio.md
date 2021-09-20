@@ -80,7 +80,7 @@ void loop(){
 ## Supported Codecs
 
 Class           | Include                     |
------------------------------------------------
+----------------|-----------------------------|
 MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h |
 
 
