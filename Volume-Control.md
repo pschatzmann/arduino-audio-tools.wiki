@@ -1,6 +1,8 @@
-Sound is propagating in the form of waves. When talking about sound waves, the volume is the perception of loudness from the intensity of a sound wave. The higher the intensity of a sound, the louder it is perceived in our ears, and the higher volume it has.
+Sound is propagating in the form of waves. The __amplitude__ of a wave is the distance from the centre line (or the still position) to the top of a crest or to the bottom. 
 
-If you represent the sound with an int16_t then at maximum volume the values as oscillating between +-32767. To decrease the volume you can just decrease this amplitude by multiplying it with a value < 1.0.  If you multiply with 0.0 you have no sound - if you multiply by 0.5 you have halve the volume.
+When talking about sound waves, the __volume__ is the __perception of loudness__ from the intensity of a sound wave. The higher the intensity of a sound, the louder it is perceived in our ears, and the higher volume and the __amplitude__ it has. 
+
+If you represent the sound with an int16_t then at maximum volume the values as oscillating between +-32767. To decrease the volume you can just decrease the amplitude e.g. by multiplying it with a value < 1.0.  If you multiply with 0.0 you have no sound - if you multiply by 0.5 you have halve the volume.
 
 You can use the ConverterScaler class to set the volume. Here is an example sketch which just sends the output :
 
