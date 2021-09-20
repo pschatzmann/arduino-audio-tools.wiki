@@ -4,7 +4,7 @@ When talking about sound waves, the __volume__ is the __perception of loudness__
 
 If you represent the sound with an int16_t then at maximum volume the values as oscillating between +-32767. To decrease the volume you can just decrease the amplitude e.g. by multiplying it with a value < 1.0.  If you multiply with 0.0 you have no sound - if you multiply by 0.5 you have halve the volume.
 
-You can use the [ConverterScaler](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_converter_scaler.html) class to set the volume. Here is an example sketch which just sends the output :
+You can use the [ConverterScaler](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_converter_scaler.html) class to set the volume. Here is an example sketch which just sends some generated output to the serial monitor :
 
 ```
 #include "AudioTools.h"
