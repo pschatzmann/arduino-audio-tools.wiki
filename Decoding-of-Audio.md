@@ -28,3 +28,51 @@ void loop(){
 The EncodedAudioStream class is used a copy source. With the command ```dec.setNotifyAudioChange(out);``` we make sure that audio information is updated in the target from the information contained in the wav file.
 
 The full source code can be found in the [examples directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_wav-serial)
+
+Unfortunately the available memory on Microcontrollers is quite restricted and we do not get very far by storing a (uncompressed) WAV file e.g. in program/flesh memory, so I started to look into __compressed audio formats__.
+
+On the desktop we can use the [FFmpeg project](https://www.ffmpeg.org/) which comes with a rich set of functionality. Unfortunately the situation is much more fragmented for Microcontrollers.
+
+I started to collect the relevant libraries and in order to make things simple to use I also added __a simple C++ API__ on top of the available libraries:
+
+- [libhelix](https://github.com/pschatzmann/arduino-libhelix) A __MP3 and AAC Decoder__ from Realnetworks
+- [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac) A __AAC Encoder and Decoder__ from the Frauenhofer Institute
+- [libmad](https://github.com/pschatzmann/arduino-libmad) A open source __MP3 Decoder__ from Underbit
+- [liblame](https://github.com/pschatzmann/arduino-liblame) A open source __MP3 Encoder__ uing [LAME](https://lame.sourceforge.io/about.php)
+
+All these projects can be used as __Arduino Libraries__, but they compile and work also __outside of Arduino with the help of cmake__.
+
+I am also providing an integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) where you can use these libraries with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html) class:
+
+```
+#include "Arduino.h"
+#include "AudioTools.h"
+#include "AudioCodecs/CodecMP3Helix.h"
+#include "BabyElephantWalk60_mp3.h"
+
+using namespace audio_tools;  
+
+MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
+I2SStream i2s; // final output of decoded stream
+EncodedAudioStream dec(new i2s, new MP3DecoderHelix()); // Decoding stream
+StreamCopy copier(dec, mp3); // copy in to out
+
+void setup(){
+  Serial.begin(115200);
+
+  dec.setNotifyAudioChange(i2s);
+  dec.begin();
+
+  i2s.begin();
+}
+
+void loop(){
+  if (mp3) {
+    copier.copy();
+  } 
+}
+
+```
+The ```setNotifyAudioChange``` method is making sure, that the I2S settings are updated with the audio Information (channels, bits per sample, audio rate) based in the information provided by the decoder.
+
+
