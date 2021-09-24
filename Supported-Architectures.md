@@ -13,4 +13,4 @@ Unfortunately Arduino does not provide an I2S functionality which is standardize
 Legend:
 
 - supported +
-- not tested *
+- supported but not tested *
