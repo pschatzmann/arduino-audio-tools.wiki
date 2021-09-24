@@ -13,5 +13,5 @@ Most of the functionality which I planned to provide is available:
 | MP3 deconding          | tested  |          
 | AAC encoding           | open    |          
 | MP3 encoding           | open    |          
-| audio player           | open    |           
+| Audio Player           | open    |           
 
