@@ -5,6 +5,6 @@
 - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
 - [Cmake Integration](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Project-as-library-with-cmake)
-- [Supported Architectures](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
+- [Supported Architectures](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
 - [Project Status](https://github.com/pschatzmann/arduino-audio-tools/wiki/Project-Status)
