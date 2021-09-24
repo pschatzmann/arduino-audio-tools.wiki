@@ -9,6 +9,9 @@ Most of the functionality which I planned to provide is available:
 | Files (RAW, MP3...)    | tested  |
 | Streams                | tested  |
 | WAV encoding/deconding | tested  |          
-| AAC encoding/deconding | open    |          
-| int24_t                | tested  |           
+| AAC deconding          | tested  |          
+| MP3 deconding          | tested  |          
+| AAC encoding           | open    |          
+| MP3 encoding           | open    |          
+| audio player           | open    |           
 
