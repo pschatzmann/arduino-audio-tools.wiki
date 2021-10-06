@@ -1,4 +1,4 @@
-There are different mechanisms to output sound with Microcontrollers:
+There are different mechanisms to output sound with __Microcontrollers__:
 
 __Sound Generation__
 
