@@ -7,6 +7,7 @@ __Sound Generation__
 - __PWMAudioStream__: The last possibility is to simulate an analog output with the help of PWM by using a frequency which is beyond the audible range of 20 KHz. This method is supported by all processors and usually supports a bigger number of output pins. In terms of audio quality this is usually the worst option and it is recommended to use a low pass filter to transform the digital signal into an analog one.
 
 __Output Devices__
+
 The analog output is not powerfull enough to drive a speaker, but it is sufficient for some 
 - Earphones
 - Piezo Electric Elements
