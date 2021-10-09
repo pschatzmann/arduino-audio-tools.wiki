@@ -25,5 +25,5 @@ In order to drive some speakers you will need an
 
 - Audio Amplifier Module (e.g. a class D Audio Amplifier)
 
-If you do do have an amplifier at hand you could try to use a simple [motor controller](https://www.pschatzmann.ch/home/2021/10/09/driving-speakers-with-a-hw-627-motor-controller/) or some MOSFETs.
+If you do do have an amplifier at hand you could try to use a simple [motor controller](https://www.pschatzmann.ch/home/2021/10/09/driving-speakers-with-a-hw-627-motor-controller/) or build your own amplifier using some MOSFETs.
 
