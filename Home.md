@@ -3,6 +3,7 @@
 - [Audio Decoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Decoding-of-Audio)
 - [Microcontrollers and Sound](https://github.com/pschatzmann/arduino-audio-tools/wiki/Microcontrollers-and-Sound)
 - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
+- [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
 - [Cmake Integration](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Project-as-library-with-cmake)
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
