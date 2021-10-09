@@ -6,9 +6,9 @@ __Sound Generation__
 - __AnalogAudioStream__: Some processors are providing an analog output, this is usually an easy and good approach: The number of pins (and herewith output channels) however is usually very limited.
 - __PWMAudioStream__: The last possibility is to simulate an analog output with the help of PWM by using a frequency which is beyond the audible range of 20 KHz. This method is supported by all processors and usually supports a bigger number of output pins. In terms of audio quality this is usually the worst option and it is recommended to use a low pass filter to transform the digital signal into an analog one.
 
-__Output Devices__
+__Direct Output Devices__
 
-The analog output is not powerfull enough to drive a speaker, but it is sufficient for some 
+The analog output is not powerful enough to drive a speaker, but it is sufficient for some 
 - Earphones
 
 ![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/earphones.jpg)
@@ -19,3 +19,8 @@ The analog output is not powerfull enough to drive a speaker, but it is sufficie
 
 ![Piezo Element](https://pschatzmann.github.io/arduino-audio-tools/resources/piezo.jpeg)
 
+__Speakers__
+In order to drive a speaker you will need an
+
+- Audio Amplifier Module (e.g. a class D Audio Amplifier)
+- If you do do have an amplifier at hand you could try to use a simple [motor controller](https://www.pschatzmann.ch/home/2021/10/09/driving-speakers-with-a-hw-627-motor-controller/)
