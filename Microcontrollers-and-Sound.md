@@ -11,7 +11,7 @@ __Output Devices__
 The analog output is not powerfull enough to drive a speaker, but it is sufficient for some 
 - Earphones
 
-![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/earphones.jpeg)
+![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/earphones.jpg)
 
 
 
