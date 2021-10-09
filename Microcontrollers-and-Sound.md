@@ -16,3 +16,6 @@ The analog output is not powerfull enough to drive a speaker, but it is sufficie
 
 
 - Piezo Electric Elements
+
+![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/piezo.jpeg)
+)
