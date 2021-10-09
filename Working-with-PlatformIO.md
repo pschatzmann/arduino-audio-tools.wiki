@@ -20,7 +20,6 @@ monitor_speed = 115200
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
 #include "AudioTools.h"
-#include "AudioA2DP.h"
 
 using namespace audio_tools;  
 
