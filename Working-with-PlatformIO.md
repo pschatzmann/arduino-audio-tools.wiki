@@ -88,7 +88,8 @@ GPIO12 | TDI (Test Data In)
 GPIO15 | TDO (Test Data Out)
 GPIO13 | TCK (Test Clock)
 GPIO14 | TMS (Test Mode Select)
--      | TRST (Test Reset) optional
+n/a    | TRST (Test Reset) optional
+
 
 
 
