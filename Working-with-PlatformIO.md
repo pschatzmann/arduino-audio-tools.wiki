@@ -74,8 +74,24 @@ This step also automatically installs the ESP32-A2DP project into the __.pio/lib
 - You could replace the sketch with any other example that can be found in __.pio/libdeps/esp32dev/ESP32-A2DP/examples__
 - After you confirmed that everything is working you should consider to lower the debug level in platformio.ini because a high log level might impact the sound quality!
 
-### Final Comments
+### Final Deployment Comments
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools``` and do a git clone ```https://github.com/pschatzmann/arduino-audio-tools``` into the __lib folder__ 
+
+## Debugging
+In oder to debug you need to have some additional adapter which needs to be connected to the microcontroller. 
+
+### ESP32
+
+ESP32  | Adapter
+-------|-----------------------------
+GPIO12 | TDI (Test Data In)
+GPIO15 | TDO (Test Data Out)
+GPIO13 | TCK (Test Clock)
+GPIO14 | TMS (Test Mode Select)
+-      | TRST (Test Reset) optional
+
+
+
 
 
 
