@@ -14,9 +14,13 @@ platform = espressif32
 board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/arduino-audio-tools
-build_flags = -DCORE_DEBUG_LEVEL=5
+build_flags = -DCORE_DEBUG_LEVEL=5 -Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-function -Wno-format-extra-args 
 monitor_speed = 115200
 ```
+Please note that you might need to add additional dependencies e.g. ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/greiman/SdFat
+```
+
+
 3. Add your desired Arduino sketch into the __src directory__ e.g.
 ```
 #include <Arduino.h>
