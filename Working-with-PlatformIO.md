@@ -82,7 +82,7 @@ In oder to debug you need to have some additional adapter which needs to be conn
 
 ### ESP32
 
-ESP32  | Adapter
+ESP32  | JTAG Adapter
 -------|-----------------------------
 GPIO12 | TDI (Test Data In)
 GPIO15 | TDO (Test Data Out)
