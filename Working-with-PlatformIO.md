@@ -78,7 +78,7 @@ This step also automatically installs the ESP32-A2DP project into the __.pio/lib
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools``` and do a git clone ```https://github.com/pschatzmann/arduino-audio-tools``` into the __lib folder__ 
 
 ## Debugging
-In oder to debug you need to have some additional adapter which needs to be connected to the microcontroller. 
+In oder to debug you need to have am USB JTAG adapter which needs to be connected to the microcontroller. 
 
 ### ESP32
 
