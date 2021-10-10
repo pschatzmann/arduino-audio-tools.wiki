@@ -63,7 +63,7 @@ The file name  does not matter but is should have a __cpp__ or __ino__ extension
 
 4. Compile the project
 
-This step also automatically installs the ESP32-A2DP project into the __.pio/libdeps/esp32dev/ESP32-A2DP/__ directory.
+This step also automatically installs the dependencies into the __.pio/libdeps/esp32dev/ directory.
 
 5. Upload the binary
 
@@ -71,13 +71,14 @@ This step also automatically installs the ESP32-A2DP project into the __.pio/lib
 
 7. Make adjustments
 - You can extend the sketch with your own logic
-- You could replace the sketch with any other example that can be found in __.pio/libdeps/esp32dev/ESP32-A2DP/examples__
+- You could replace the sketch with any other example 
 - After you confirmed that everything is working you should consider to lower the debug level in platformio.ini because a high log level might impact the sound quality!
 
 ### Final Deployment Comments
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools``` and do a git clone ```https://github.com/pschatzmann/arduino-audio-tools``` into the __lib folder__ 
 
 ## Debugging
+
 In oder to debug you need to have am USB JTAG adapter which needs to be connected to the microcontroller. 
 
 ### ESP32
