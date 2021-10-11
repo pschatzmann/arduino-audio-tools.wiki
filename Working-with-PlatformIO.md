@@ -85,6 +85,7 @@ In oder to debug you need to have am USB JTAG adapter which needs to be connecte
 
 ESP32  | JTAG Adapter
 -------|-----------------------------
+GND    | GND
 GPIO12 | TDI (Test Data In)
 GPIO15 | TDO (Test Data Out)
 GPIO13 | TCK (Test Clock)
