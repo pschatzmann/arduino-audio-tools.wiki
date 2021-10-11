@@ -92,6 +92,7 @@ GPIO13 | TCK (Test Clock)
 GPIO14 | TMS (Test Mode Select)
 n/a    | TRST (Test Reset) optional
 
+For further information please consult [Low-cost ESP32 In-circuit Debugging](https://medium.com/@manuel.bl/low-cost-esp32-in-circuit-debugging-dbbee39e508b) from Manuel Bl.
 
 
 
