@@ -18,7 +18,9 @@ Here are a couple of simple test sketches to demo different output destinations:
 - [streams-memory_wav-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_wav-serial) Decoding of WAV from Flash memory and display on the Serial Plotter
 
 And some more useful examples:
-
+- [streams-sd_mp3-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-sd_mp3-i2s)
+- [streams-url_mp3-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_mp3-i2s)
+- [streams-url_mp3-analog](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_mp3-analog)
 - [streams-memory_raw-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_raw-i2s) - Play music form Flash Memory via I2S to External DAC
 - [streams-url_raw-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_raw-serial) Displaying a music file from the internet on the Serial Plotter
 - [streams-url_raw-I2S.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_raw-i2s) Streaming a File from the Internet to on external DAC via I2S
