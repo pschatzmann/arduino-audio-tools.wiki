@@ -33,10 +33,10 @@ And some more useful examples:
 I am also providing a simple webserver which can render the audio data as wav result. 
 Here are some examples:
 
-- [streams-generator-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-webserver_wav) A Webserver which renders some generated sound
-- [streams-sam-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-sam-webserver_wav) A Webserver which renders the result from the SAM TTS engine
-- [streams-tts-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-tts-webserver_wav) A Webserver which renders the result from the Arduino TTS engine
-- [streams-flite-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
+- [streams-generator-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-generator-webserver_wav) A Webserver which renders some generated sound
+- [streams-sam-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-sam-webserver_wav) A Webserver which renders the result from the SAM TTS engine
+- [streams-tts-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-tts-webserver_wav) A Webserver which renders the result from the Arduino TTS engine
+- [streams-flite-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
 
 #### Building an executable for the Desktop
 
