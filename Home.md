@@ -1,3 +1,4 @@
+- [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [Volume Control](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
 - [Audio Decoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Decoding-of-Audio)
