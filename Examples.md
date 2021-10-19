@@ -40,6 +40,15 @@ Here are some examples:
 - [streams-tts-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-tts-webserver_wav) A Webserver which renders the result from the Arduino TTS engine
 - [streams-flite-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
 
+#### Using the AudioPlayer Class
+
+Here are a couple of examples that demonstrate how to use the AudioPlayer class:
+
+- [A Simple SdFat Audio Player](examples/examples-player/player-sd-i2s)
+- [A Simple Network Streaming Audio Player](examples/examples-player/player-url-i2s)
+- [A Simple Callback Audio Player](examples/examples-player/player-callback-i2s)
+
+
 #### Building an executable for the Desktop
 
 We provide some generic output which will also work on Linux, Windows and OS/X The cmake is downloading all dependencies and builds an executable from the sketch.
