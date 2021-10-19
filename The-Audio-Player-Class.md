@@ -1,0 +1,20 @@
+It was pretty simple to build a simple audio player with the help of the Stream API. E.g. a SD file is a subclass of an Arduino Stream, so all you need to do is to copy from the file stream to the desired output stream. Finally you need to add some logic which handles the end of file to automatically process the next file and maybe a status flag to halt and continue the processing. In addition it adds only a little bit of additional complexity to add volume control and meta data support.
+
+In order to simplify things, I decided to provide this functionality as well and to prove the point: The [AudioPlayer class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_player.html) took only 120 lines of code to implement!
+
+The AudioPlayer supports 
+
+- __multiple audio data sources__ (AudioSourceSdFat, AudioSourceURL, AudioSourceCallback)
+- __different Output__ Scenarios (I2S, PWM, A2DP etc). Just pass the desired output stream object to the constructor.
+- __different Decoders__ for MP3, AAC, WAV. Just pass the desired decoder object to the constructor.
+- __Volume Control__ (by calling player.setVolume())
+- __Stopping and Resuming__ the processing (by calling player.stop() and player.play())
+- __Navigation__: You can move to the next file by calling player.next();
+- __Metadata__
+- __multiple processor architectures__
+
+Here are a couple of examples that demonstrate how to use the AudioPlayer class:
+
+- [A Simple SdFat Audio Player](examples/examples-player/player-sd-i2s)
+- [A Simple Network Streaming Audio Player](examples/examples-player/player-url-i2s)
+- [A Simple Callback Audio Player](examples/examples-player/player-callback-i2s)
