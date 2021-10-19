@@ -44,8 +44,8 @@ Here are some examples:
 
 We provide some generic output which will also work on Linux, Windows and OS/X The cmake is downloading all dependencies and builds an executable from the sketch.
 
-- [generator](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-desktop/generator)
-- [mp3](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-desktop/mp3)
+- [generator](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/generator)
+- [mp3](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/mp3)
 
 
 #### Basic API
