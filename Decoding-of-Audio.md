@@ -86,4 +86,6 @@ Project  | Class           | Include                     |
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h |
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   |
 
+## Volume Control
+[see Volume Control](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
 
