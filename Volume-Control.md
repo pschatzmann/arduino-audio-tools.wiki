@@ -4,7 +4,9 @@ When talking about sound waves, the __volume__ is the __perception of loudness__
 
 If you represent the sound with an int16_t then at maximum volume the values as oscillating between +-32767. To decrease the volume you can just decrease the amplitude e.g. by multiplying it with a value < 1.0.  If you multiply with 0.0 you have no sound - if you multiply by 0.5 you have halve the volume.
 
-You can use the [ConverterScaler](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_converter_scaler.html) class to set the volume. Here is an example sketch which just sends some generated output to the serial monitor :
+## Handling Simple PCM Data
+
+If the input is simple PCM data you can use the [ConverterScaler](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_converter_scaler.html) class to set the volume. Here is an example sketch which just sends some generated output to the serial monitor :
 
 ```
 #include "AudioTools.h"
@@ -36,3 +38,45 @@ void loop() {
 
 ```
 You can adjust the volume now dynamically by calling ```volume.setFactor(0.0)``` to mute the output or ```volume.setFactor(0.5)``` to halve the volume...
+
+## Handling Encoded Data
+
+In order to be able to handle the volume for encoded data properly, I have created the [VolumeOutput class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_volume_output.html). You can just wrap your final PCM output class that should be controlled: 
+
+```
+// set this in AudioConfig.h or here after installing https://github.com/pschatzmann/arduino-libhelix.git
+#define USE_HELIX 
+
+#include "AudioTools.h"
+#include "AudioCodecs/CodecMP3Helix.h"
+
+using namespace audio_tools;  
+
+URLStream url("ssid","password");
+I2SStream i2s; // final output of decoded stream
+VolumeOutput vol(i2s);
+EncodedAudioStream dec(vol, new MP3DecoderHelix()); // Decoding stream
+StreamCopy copier(dec, url); // copy url to decoder
+
+void setup(){
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+
+  // setup i2s
+  auto config = i2s.defaultConfig(TX_MODE);
+  i2s.begin(config);
+
+  // setup I2S based on sampling rate provided by decoder
+  dec.setNotifyAudioChange(i2s);
+  dec.begin();
+
+// mp3 radio
+  url.begin("https://centralcharts.ice.infomaniak.ch/centralcharts-128.mp3","audio/mp3");
+}
+
+void loop(){
+  copier.copy();
+}
+
+```
+
