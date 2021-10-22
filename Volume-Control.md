@@ -70,6 +70,9 @@ void setup(){
   dec.setNotifyAudioChange(i2s);
   dec.begin();
 
+// set initial volume
+  volume.setVolume(0.5);
+
 // mp3 radio
   url.begin("https://centralcharts.ice.infomaniak.ch/centralcharts-128.mp3","audio/mp3");
 }
