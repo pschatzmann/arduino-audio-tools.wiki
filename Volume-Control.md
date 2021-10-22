@@ -54,8 +54,8 @@ using namespace audio_tools;
 
 URLStream url("ssid","password");
 I2SStream i2s; // final output of decoded stream
-VolumeOutput vol(i2s);
-EncodedAudioStream dec(vol, new MP3DecoderHelix()); // Decoding stream
+VolumeOutput volume(i2s);
+EncodedAudioStream dec(volume, new MP3DecoderHelix()); // Decoding stream
 StreamCopy copier(dec, url); // copy url to decoder
 
 void setup(){
@@ -79,4 +79,7 @@ void loop(){
 }
 
 ```
+
+You can adjust the volume now dynamically by calling volume.setFactor(0.0) to mute the output or volume.setFactor(0.5) to halve the volume...
+
 
