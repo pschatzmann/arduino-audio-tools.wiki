@@ -55,7 +55,7 @@ using namespace audio_tools;
 URLStream url("ssid","password");
 I2SStream i2s; // final output of decoded stream
 VolumeOutput volume(i2s);
-EncodedAudioStream dec(volume, new MP3DecoderHelix()); // Decoding stream
+EncodedAudioStream dec(&volume, new MP3DecoderHelix()); // Decoding stream
 StreamCopy copier(dec, url); // copy url to decoder
 
 void setup(){
