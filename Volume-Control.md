@@ -87,7 +87,7 @@ You can adjust the volume now dynamically by calling ```volume.setVolume(0.0)```
 
 ## VolumeControl Yield Curves
 
-Sound is not perceived in a linear way. Therefore the potentiometers which are used in audio are approximating a logarithmic curve. I am providing different [VolumeControl]() implementations which try to represent different yield curves:
+Sound is not perceived in a linear way. Therefore the potentiometers that are used in audio are approximating a logarithmic curve. I am providing different [VolumeControl]() implementations which try to represent different yield curves:
 
 ![DAC](https://pschatzmann.github.io/arduino-audio-tools/resources/VolumeControl.png)
 
