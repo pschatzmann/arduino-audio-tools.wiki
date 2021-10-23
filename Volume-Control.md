@@ -85,4 +85,25 @@ void loop(){
 
 You can adjust the volume now dynamically by calling ```volume.setVolume(0.0)``` to mute the output or ```volume.setVolume(0.5)``` to halve the volume...
 
+## VolumeControl Yield Curves
+
+Sound is not perceived in a linear way. Therefore the potentiometers which are used in audio are approximating a logarithmic curve. I am providing different [VolumeControl]() implementations which try to represent different yield curves:
+
+![DAC](https://pschatzmann.github.io/arduino-audio-tools/resources/VolumeControl.png)
+
+By default we are using the __SimulatedAudioPot__, but you can select a different implementation of a Simulated Pot with different parameter values
+
+```
+
+VolumeOutput volume(i2s);
+LogarithmicVolumeControl lvc;
+
+void setup(){
+   ...
+   volume.setVolumeControl(lvc);
+   ...
+}
+
+```
+
 
