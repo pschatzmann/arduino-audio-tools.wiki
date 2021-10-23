@@ -98,7 +98,7 @@ By default we are using the __SimulatedAudioPot__, but you can select a differen
 ```
 
 VolumeOutput volume(i2s);
-LogarithmicVolumeControl lvc;
+LogarithmicVolumeControl lvc(0.1);
 
 void setup(){
    ...
