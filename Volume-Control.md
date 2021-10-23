@@ -91,6 +91,8 @@ Sound is not perceived in a linear way. Therefore the potentiometers that are us
 
 ![DAC](https://pschatzmann.github.io/arduino-audio-tools/resources/VolumeControl.png)
 
+The x axis represents the provided input value and the y axis the resulting multiplication factor.
+
 By default we are using the __SimulatedAudioPot__, but you can select a different implementation of a Simulated Pot with different parameter values
 
 ```
