@@ -107,6 +107,6 @@ void setup(){
 }
 
 ```
-If you already use an __physical Audio Potentiometer__, you would use the [LinearVolumeControl](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_linear_volume_control.html) class!
+Last, but not least: if you already use an __physical Audio Potentiometer__, you would use the [LinearVolumeControl](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_linear_volume_control.html) class!
 
 
