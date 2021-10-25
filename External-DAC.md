@@ -4,7 +4,15 @@ The best sound quality can be achieved with an external DAC. Here is a quick ove
 - PIN_I2S_WS = 15
 - PIN_I2S_DATA_OUT = 22
 
-Please double check the actual settings in AudioConfig.h 
+Please double check the actual settings in AudioConfig.h. You can also change the pins in your sketch: 
+```
+  auto config = i2sStream.defaultConfig(TX_MODE);
+  config.pin_bck = 14;
+  config.pin_ws = 15;
+  config.pin_data = 22;
+  i2sStream.begin(config);
+
+```
 
 
 ### Pcm5102-Dac-Decoder
@@ -30,6 +38,7 @@ It seems that most DACs from Adafruit have a different byte order then what the 
 ```
   auto config = i2sStream.defaultConfig(TX_MODE);
   config.i2s_mode = I2S_LSB_MODE;
+  i2sStream.begin(config);
 
 ```
 DAC  |	ESP32
