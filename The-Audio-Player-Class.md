@@ -18,3 +18,4 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 - [A Simple SdFat Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-sd-i2s)
 - [A Simple Network Streaming Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-url-i2s)
 - [A Simple Callback Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-callback-i2s)
+- [A Simple A2DP Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-a2dp-i2s)
