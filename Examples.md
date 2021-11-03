@@ -9,23 +9,23 @@ Here is the list of examples:
 
 Here are a couple of simple test sketches to demo different output destinations:
 
-- [streams-generator-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-serial) Displaying generated sound on the Serial Plotter
-- [streams-generator-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-i2s) Output of generated sound on external DAC via I2S
-- [streams-generator-dac](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-dac) Output of generated sound on ESP32 internal DAC via I2S
-- [streams-generator-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-a2dp) Output of generated sound on Bluetooth Speaker using A2DP
-- [streams-generator-pwm](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-generator-pwm) Output of generated sound with PWM
-- [streams-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-adc-serial) Displaying input from analog microphone on the Serial Plotter
-- [streams-memory_wav-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_wav-serial) Decoding of WAV from Flash memory and display on the Serial Plotter
+- [streams-generator-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-generator-serial) Displaying generated sound on the Serial Plotter
+- [streams-generator-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-generator-i2s) Output of generated sound on external DAC via I2S
+- [streams-generator-dac](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-generator-dac) Output of generated sound on ESP32 internal DAC via I2S
+- [streams-generator-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-generator-a2dp) Output of generated sound on Bluetooth Speaker using A2DP
+- [streams-generator-pwm](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-generator-pwm) Output of generated sound with PWM
+- [streams-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-adc-serial) Displaying input from analog microphone on the Serial Plotter
+- [streams-memory_wav-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-memory_wav-serial) Decoding of WAV from Flash memory and display on the Serial Plotter
 
 And some more useful examples:
-- [streams-sd_mp3-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-sd_mp3-i2s) - Playing an mp3 file from a SD disk and output to external DAC via I2S
-- [streams-url_mp3-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_mp3-i2s) - Streaming mp3 and output to external DAC via I2S
-- [streams-url_mp3-analog](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_mp3-analog) - Streaming mp3 with analog output
-- [streams-memory_raw-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_raw-i2s) - Play music form Flash Memory via I2S to External DAC
-- [streams-url_raw-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_raw-serial) Displaying a music file from the internet on the Serial Plotter
-- [streams-url_raw-I2S.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_raw-i2s) Streaming a File from the Internet to on external DAC via I2S
-- [streams-url_wav-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-url_wav-i2s) Text to Speach example using Rhasspy
-- [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-metadata) Decoding Metadata from a MP3 file
+- [streams-sd_mp3-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-sd_mp3-i2s) - Playing an mp3 file from a SD disk and output to external DAC via I2S
+- [streams-url_mp3-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-url_mp3-i2s) - Streaming mp3 and output to external DAC via I2S
+- [streams-url_mp3-analog](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-url_mp3-analog) - Streaming mp3 with analog output
+- [streams-memory_raw-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-memory_raw-i2s) - Play music form Flash Memory via I2S to External DAC
+- [streams-url_raw-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-url_raw-serial) Displaying a music file from the internet on the Serial Plotter
+- [streams-url_raw-I2S.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-url_raw-i2s) Streaming a File from the Internet to on external DAC via I2S
+- [streams-url_wav-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-url_wav-i2s) Text to Speach example using Rhasspy
+- [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-streams/streams-memory_mp3-metadata) Decoding Metadata from a MP3 file
 
 ... these are just a few examples, but you can combine any Input Stream with any Output Stream as you like...
 
