@@ -39,6 +39,7 @@ Here are some examples:
 - [streams-sam-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-sam-webserver_wav) A Webserver which renders the result from the SAM TTS engine
 - [streams-tts-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-tts-webserver_wav) A Webserver which renders the result from the Arduino TTS engine
 - [streams-flite-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
+- [streams-effect-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-effect-webserver_wav.) A Webserver which Demonstrates the Audio Effects:Boost, Distortion,Fuzz,Tremolo
 
 #### Building an executable for the Desktop
 
