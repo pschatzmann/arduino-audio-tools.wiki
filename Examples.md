@@ -40,7 +40,8 @@ Here are some examples:
 - [streams-tts-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-tts-webserver_wav) A Webserver which renders the result from the Arduino TTS engine
 - [streams-flite-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
 - [streams-effect-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-effect-webserver_wav) A Webserver which Demonstrates the Audio Effects:Boost, Distortion,Fuzz,Tremolo
-
+- [streams-i2s-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-i2s-webserver_wav) Streaming an I2S microphone to the browser
+ 
 #### Building an executable for the Desktop
 
 We provide some generic output which will also work on Linux, Windows and OS/X The cmake is downloading all dependencies and builds an executable from the sketch.
