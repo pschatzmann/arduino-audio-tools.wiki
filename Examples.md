@@ -11,7 +11,7 @@ Here are a couple of simple test sketches to demo different output destinations:
 
 - [streams-generator-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-generator-serial) Displaying generated sound on the Serial Plotter
 - [streams-generator-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-generator-i2s) Output of generated sound on external DAC via I2S
-- [streams-generator-analog](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-generator-dac) Output of generated sound on ESP32 internal DAC via I2S
+- [streams-generator-analog](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-generator-analog) Output of generated sound on ESP32 internal DAC via I2S
 - [streams-generator-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-generator-a2dp) Output of generated sound on Bluetooth Speaker using A2DP
 - [streams-generator-pwm](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-generator-pwm) Output of generated sound with PWM
 - [streams-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-adc-serial) Displaying input from analog microphone on the Serial Plotter
