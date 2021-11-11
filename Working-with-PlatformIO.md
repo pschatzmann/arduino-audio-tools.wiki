@@ -18,7 +18,9 @@ build_flags = -DCORE_DEBUG_LEVEL=5 -Wno-unused-variable -Wno-unused-but-set-vari
 monitor_speed = 115200
 ```
 
-Please note that you might need to add additional dependencies e.g. ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/greiman/SdFat```
+Please note that: 
+- you might need to add additional dependencies e.g. ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/greiman/SdFat```
+- to get the best sound quality, I suggest to set build_flags = -DCORE_DEBUG_LEVEL=2 // stands for Warning
 
 
 3. Add your desired Arduino sketch into the __src directory__ e.g.
