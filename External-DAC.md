@@ -49,22 +49,6 @@ WSEL |	WS (GPIO15)
 DIN  |	OUT (GPIO22)
 BCLK |	BCK (GPIO16)
 
-### HiLetgo PCM5102 I2S IIS Lossless Digital Audio DAC Decoder
-
-![](https://m.media-amazon.com/images/I/61PIfWJbQ0L._SL1100_.jpg)
-
-This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!  SCK to ground seems to reduce noise.
-
-DAC  |	ESP32
------|----------------
-SCK  |	GND
-BCK  |	BCK (GPIO26)
-DIN  |	OUT (GPIO22)
-LCK  |	WS (GPIO25)
-GND  |	GND
-VIN  |	5V
-
-
 
 ### 24-bit PCM5102 PCM5102A Stereo DAC Digital-to-analog Converter PLL Voice Module pHAT
 ![](https://camo.githubusercontent.com/32b39f1dbbc0185d779de29d0aa3b94579e4004c7b6a9c32d7244de4ac762ef6/68747470733a2f2f7073636861747a6d616e6e2e6769746875622e696f2f61726475696e6f2d617564696f2d746f6f6c732f7265736f75726365732f6461632e6a706567)
@@ -87,5 +71,21 @@ XSMT |	3V (or another GPIO PIN which is set to high)
 - SCK - System clock input (probably SCL on your board).
 - FMT - Audio format selection : I2S (Low) / Left justified (High)
 - XSMT - Soft mute control(1): Soft mute (Low) / soft un-mute (High)
+
+### HiLetgo PCM5102 I2S IIS Lossless Digital Audio DAC Decoder
+
+![](https://m.media-amazon.com/images/I/61PIfWJbQ0L._SL1100_.jpg)
+
+This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!  SCK to ground seems to reduce noise.
+
+DAC  |	ESP32
+-----|----------------
+SCK  |	GND
+BCK  |	BCK (GPIO26)
+DIN  |	OUT (GPIO22)
+LCK  |	WS (GPIO25)
+GND  |	GND
+VIN  |	5V
+
 
 
