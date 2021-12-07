@@ -61,3 +61,12 @@ Just some examples using the basic API. Though this continues to work, we recomm
 - [base-file_mp3-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-file_mp3-a2dp) - Stream MP3 File from SD card to A2DP Bluetooth using the ESP8266Audio library
 - [base-i2s-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-i2s-serial) - Sample digital sound and write it to Serial
 - [base-i2s-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-i2s-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
+
+#### The AI Thinker Audio Kit
+With most of the examples above you needed to make sure that you connect the right pins to the corresponding modules. If you use a Audio Kit which comes with all microphones, DACs and ADCs included, things get quite easy. Here are a couple of examples:
+- [base-a2dp-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/basic-a2dp-audiokit) - A bluetooth speaker
+- [player-url_icy-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-url_icy-audiokit) - An Internet MP3 Radio
+- [player-sd-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-sd-audiokit) - A mp3 file player
+
+
+
