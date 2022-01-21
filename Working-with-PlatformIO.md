@@ -91,6 +91,7 @@ build_flags =  -DCORE_DEBUG_LEVEL=5 -DAUDIOKIT_BOARD=5 -DUSE_SDFAT -DUSE_HELIX
 monitor_speed = 115200
 ```
 
+Finally, do not forget to replace the I2SStream with the AudioKitStream class!
 
 ### Final Deployment Comments
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools``` and do a git clone ```https://github.com/pschatzmann/arduino-audio-tools``` into the __lib folder__ 
