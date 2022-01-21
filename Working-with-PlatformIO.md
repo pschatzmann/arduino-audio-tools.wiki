@@ -78,7 +78,7 @@ This step also automatically installs the dependencies into the __.pio/libdeps/e
 
 
 ### Audiokit
-In order to use the Audiokit with PlatformIO you need to add the arduino-audiokit library and define the AUDIOKIT_BOARD. Here is a platformio.cfg example:
+In order to use the Audiokit with PlatformIO you need to add the arduino-audiokit library and define the AUDIOKIT_BOARD. Here is a platformio.ini example:
 
 ```
 [env:esp32dev]
