@@ -76,6 +76,22 @@ This step also automatically installs the dependencies into the __.pio/libdeps/e
 - You could replace the sketch with any other example 
 - After you confirmed that everything is working you should consider to lower the debug level in platformio.ini because a high log level might impact the sound quality!
 
+
+### Audiokit
+In order to use the Audiokit with PlatformIO you need to add the arduino-audiokit library and define the AUDIOKIT_BOARD. Here is a platromio.ino example:
+
+```
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
+lib_deps =  https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/pschatzmann/arduino-audiokit, https://github.com/greiman/SdFat
+lib_ldf_mode = deep+
+build_flags =  -DCORE_DEBUG_LEVEL=5 -DAUDIOKIT_BOARD=5 -DUSE_SDFAT -DUSE_HELIX
+monitor_speed = 115200
+```
+
+
 ### Final Deployment Comments
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools``` and do a git clone ```https://github.com/pschatzmann/arduino-audio-tools``` into the __lib folder__ 
 
