@@ -1,4 +1,4 @@
-- [Microcontrollers and Sound](https://github.com/pschatzmann/arduino-audio-tools/wiki/Microcontrollers-and-Sound)
+- [Audio Output with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Microcontrollers-and-Audio-Output)
 - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [Volume Control](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
