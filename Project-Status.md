@@ -11,7 +11,7 @@ Most of the functionality which I planned to provide is available:
 | WAV encoding/deconding | tested  |          
 | AAC deconding          | tested  |          
 | MP3 deconding          | tested  |          
-| AAC encoding           | open    |          
+| AAC encoding           | tested  |          
 | MP3 encoding           | open    |          
-| Audio Player           | testing |           
+| Audio Player           | tested  |           
 
