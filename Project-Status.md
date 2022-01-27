@@ -8,7 +8,7 @@ Most of the functionality which I planned to provide is available:
 | PWM Output             | tested  |
 | Files (RAW, MP3...)    | tested  |
 | Streams                | tested  |
-| WAV encoding/deconding | tested  |          
+| WAV encoding/decoding  | tested  |          
 | AAC deconding          | tested  |          
 | MP3 deconding          | tested  |          
 | AAC encoding           | tested  |          
