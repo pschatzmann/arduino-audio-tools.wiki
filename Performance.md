@@ -1,6 +1,6 @@
 ## Overview
 
-You have quite a few options to tweak the performance. A good starting point are the settings in the AudioConfig.h. You either can change them in the AudioConfig.h directly or create a local AudioConfigLocal.h file. The most relevant settings are
+You have quite a few options to tweak the performance. A good starting point are the settings in the AudioConfig.h. You either can change the values directly in the AudioConfig.h or create a local AudioConfigLocal.h file. The most relevant settings are
 
 - DEFAULT_BUFFER_SIZE
 - I2S_BUFFER_SIZE
