@@ -1,0 +1,25 @@
+## Overview
+
+You have quite a few options to tweak the performance. A good starting point are the settings in the AudioConfig.h. You either can change them in the AudioConfig.h directly or create a local AudioConfigLocal.h file. The most relevant settings are
+
+- DEFAULT_BUFFER_SIZE
+- I2S_BUFFER_SIZE
+- I2S_BUFFER_COUNT
+
+## StreamCopy
+
+When you define the StreamCopy you can specify the buffer size in the constructor
+
+```
+StreamCopy(Print &to, Stream &from, int buffer_size=DEFAULT_BUFFER_SIZE);
+```
+
+## AudioPlayer
+
+When you define the AudioSourceSdFat you can define the speed in MHz in the constructor:
+
+```
+AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int chipSelect = PIN_CS, int speedMHz = 2);
+```
+
+
