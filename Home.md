@@ -1,6 +1,7 @@
 - [Audio Output with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Microcontrollers-and-Audio-Output)
 - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
 - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
+- [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [Volume Control](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
 - [Audio Decoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Decoding-of-Audio)
