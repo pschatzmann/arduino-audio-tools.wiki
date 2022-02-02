@@ -3,6 +3,7 @@ There are different mechanisms to output sound with __Microcontrollers__:
 __Sound Generation__
 
 - __I2SStream__: The __best quality__ can be achieved with the help of I2S and an [external DAC](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC).  I2S is supporting 2 channels only. ([example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_raw-i2s))
+- __ SPDIFStream__: If your audio equipment provides an digital input via SPDIF or Toslink you can feed the digital signal directly. 
 - __AnalogAudioStream__: Some processors are providing an analog output, this is usually an easy and good approach: The number of pins (and herewith output channels) however is usually very limited. ([example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-analog))
 - __PWMAudioStream__: The last possibility is to simulate an analog output with the help of PWM by using a frequency which is beyond the audible range of 20 KHz. This method is supported by all processors and usually supports a bigger number of output pins. In terms of audio quality this is usually the worst option and it is recommended to use a low pass filter to transform the digital signal into an analog one. ([example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-pwm))
 
