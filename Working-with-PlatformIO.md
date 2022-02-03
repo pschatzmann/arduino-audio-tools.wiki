@@ -16,6 +16,8 @@ framework = arduino
 lib_deps = https://github.com/pschatzmann/arduino-audio-tools
 build_flags = -DCORE_DEBUG_LEVEL=5 -Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-function -Wno-format-extra-args 
 monitor_speed = 115200
+monitor_filters = esp32_exception_decoder
+
 ```
 
 Please note that: 
@@ -89,6 +91,7 @@ lib_deps =  https://github.com/pschatzmann/arduino-audio-tools, https://github.c
 lib_ldf_mode = deep+
 build_flags =  -DCORE_DEBUG_LEVEL=5 -DAUDIOKIT_BOARD=5 -DUSE_SDFAT -DUSE_HELIX
 monitor_speed = 115200
+monitor_filters = esp32_exception_decoder
 ```
 
 Finally, do not forget to replace the I2SStream with the AudioKitStream class!
