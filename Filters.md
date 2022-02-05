@@ -115,7 +115,7 @@ const double gainarray[] = {1, 1};
 inFiltered.setFilter(0, new SOSFilter<float,2> filter(sosmatrix, gainarray));
 ```
 
-## Chained Filter 
+## Chained Filters 
 
 We can chain multiple filters, so that they are processed in sequence.
 ```
