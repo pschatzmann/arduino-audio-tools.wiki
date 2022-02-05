@@ -6,7 +6,7 @@ I am providing the follwing Filter implementations:
 
 Here is the [link to the documentation](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filter.html) 
 
-You can usually use these classes together with the FilteredStream class.
+You can usually use these filter classes together with the FilteredStream class.
 Here is an example using the AudioKit with supports both I2S input and I2S output on the same channel:
 
 ```
