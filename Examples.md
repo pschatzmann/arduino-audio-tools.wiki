@@ -27,7 +27,8 @@ And some more useful examples:
 - [streams-url_wav-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-url_wav-i2s) Text to Speach example using Rhasspy
 - [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-memory_mp3-metadata) Decoding Metadata from a MP3 file
 - [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream)
-... these are just a few examples, but you can combine any Input Stream with any Output Stream as you like...
+
+These are just a few examples, but you can combine any Input Stream with any Output Stream as you like...
 
 
 #### Listening to the Result with a Webbrowser
