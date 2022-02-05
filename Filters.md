@@ -56,7 +56,7 @@ void loop() {
 }
 
 ```
-The first __type parameter__ of the FilteredStream specifies the data format of the audio data. On the ESP32 we usually deal with 16 bit signed integers hence we use int16_t. The second data type specifies the data type that is used to do the filter calculations: float might be a good choice here. Then we pass the stream on which we want to apply the filter to.
+The first __type parameter__ of the FilteredStream specifies the data format of the audio data. On the ESP32 we usually deal with 16 bit signed integers hence we use int16_t. The second data type specifies the data type, that is used to do the filter calculations: float might be a good choice here. Then we pass the stream on which we want to apply the filter to.
 
 We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0.
 
