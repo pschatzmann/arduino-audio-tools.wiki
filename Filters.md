@@ -3,6 +3,7 @@ I am providing the following Filter implementations:
 - FIR Filter
 - Bi-Quad Filter (first and second order)
 - Second Order Filter
+- A Chain of Filters
 
 Here is the [link to the documentation](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filter.html) 
 
@@ -113,6 +114,18 @@ const double gainarray[] = {1, 1};
 ...
 inFiltered.setFilter(0, new SOSFilter<float,2> filter(sosmatrix, gainarray));
 ```
+
+## Chained Filter 
+
+We can chain multiple filters, so that they are processed in sequence.
+```
+const float coef[] = { b_0, b_1, b_2, ... , b_N };
+const float coef1[] = { b_10, b_11, b_12, ... , b_1N };
+...
+inFiltered.setFilter(0, new FilterChain<float, 2>({new FIR<float>(coef),new FIR<float>(coef1)}));
+
+```
+
 
 
 
