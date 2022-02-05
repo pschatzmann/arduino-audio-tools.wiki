@@ -26,7 +26,7 @@ And some more useful examples:
 - [streams-url_raw-I2S.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-url_raw-i2s) Streaming a File from the Internet to on external DAC via I2S
 - [streams-url_wav-i2s](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-url_wav-i2s) Text to Speach example using Rhasspy
 - [streams-memory_mp3-metadata](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-memory_mp3-metadata) Decoding Metadata from a MP3 file
-[...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream)
+- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream)
 ... these are just a few examples, but you can combine any Input Stream with any Output Stream as you like...
 
 
@@ -41,7 +41,8 @@ Here are some examples:
 - [streams-flite-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
 - [streams-effect-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-effect-webserver_wav) A Webserver which Demonstrates the Audio Effects:Boost, Distortion,Fuzz,Tremolo
 - [streams-i2s-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-i2s-webserver_wav) Streaming an I2S microphone to the browser
-[...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
+- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
+
 #### Building an executable for the Desktop
 
 We provide some generic output which will also work on Linux, Windows and OS/X The cmake is downloading all dependencies and builds an executable from the sketch.
@@ -61,14 +62,15 @@ Just some examples using the basic API. Though this continues to work, we recomm
 - [base-file_mp3-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-file_mp3-a2dp) - Stream MP3 File from SD card to A2DP Bluetooth using the ESP8266Audio library
 - [base-i2s-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-i2s-serial) - Sample digital sound and write it to Serial
 - [base-i2s-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-i2s-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
-[...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api)
+- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api)
 
 #### The AI Thinker Audio Kit
+
 With most of the examples above you needed to make sure that you connect the right pins to the corresponding modules. If you use a Audio Kit which comes with all microphones, DACs and ADCs included, things get quite easy. Here are a couple of examples:
 - [base-a2dp-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/basic-a2dp-audiokit) - A bluetooth speaker
 - [player-url_icy-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-url_icy-audiokit) - An Internet MP3 Radio
 - [player-sd-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-sd-audiokit) - A mp3 file player
 - [streams-pins-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-pins-audiokit) - FLITE Text to Speach Engine and Button Support
-[...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
+- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
 
