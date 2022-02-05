@@ -20,8 +20,6 @@ uint16_t sample_rate=44100;
 uint16_t channels = 2;
 AudioKitStream kit;
 
-So this example reads the audio data from the 
-
 // copy filtered values
 FilteredStream<int16_t, float> inFiltered(kit, channels);  // Defiles the filter as BaseConverter
 StreamCopy copier(kit, inFiltered);  // copies filtered audio to output
