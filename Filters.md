@@ -1,0 +1,64 @@
+I am providing the follwing Filter implementations:
+- IIR Filter
+- FIR Filter
+- Bi-Quad Filter (first and second order)
+- Second Order Filter
+
+Here is the [link to the documentation](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filter.html) 
+
+You can usually use these classes together with the FilteredStream class.
+Here is an example using the AudioKit with supports both I2S input and I2S output on the same channel:
+
+```
+#include "AudioTools.h"
+#include "AudioLibs/AudioKit.h"
+ 
+uint16_t sample_rate=44100;
+uint16_t channels = 2;
+AudioKitStream kit;
+
+// copy filtered values
+FilteredStream<int16_t, float> inFiltered(kit, channels);  // Defiles the filter as BaseConverter
+StreamCopy copier(kit, inFiltered);               // copies sound into i2s
+
+// define FIR filter
+float coef[] = { 0.021, 0.096, 0.146, 0.096, 0.021};
+
+// Arduino Setup
+void setup(void) {  
+  // Open Serial 
+  Serial.begin(115200);
+  // change to Warning to improve the quality
+  AudioLogger::instance().begin(Serial, AudioLogger::Info); 
+
+  // setup filters for all available channels
+  inFiltered.setFilter(0, new FIR<float>(coef));
+  inFiltered.setFilter(1, new FIR<float>(coef));
+
+  // start I2S in
+  Serial.println("starting KIT...");
+  auto config = kit.defaultConfig(RX_TX_MODE);
+  config.sample_rate = sample_rate; 
+  config.sd_active = false;
+  config.input_device = AUDIO_HAL_ADC_INPUT_LINE2;
+  kit.begin(config);
+
+  Serial.println("KIT started...");
+}
+
+// Arduino loop - copy sound to out 
+void loop() {
+  copier.copy();
+}
+
+```
+The first __type parameter__ of the FilteredStream specifies the data format of the audio data. On the ESP32 we usually deal with 16 bit signed integers hence we use int16_t. The second data type specifies the data type that is used to do the filter calculations: float might be a good choice here. Then we pass the stream on which we want to apply the filter to.
+
+We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0.
+
+
+
+
+
+
+
