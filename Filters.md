@@ -64,3 +64,4 @@ So this example is reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, applie
 
 
 
+
