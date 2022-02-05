@@ -62,7 +62,9 @@ We need to define separate filters for each channel: so ```inFiltered.setFilter(
 
 So this example is reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, applies a FIR filter on each of the 2 channels and writes the output to the built in amplifier.
 
-## FIR Filter
+## FIR Filter 
+
+We provide a finite impulse response (FIR) filter
 
 ```
 const float b_coefficients[] = { b_0, b_1, b_2, ... , b_N };
@@ -73,6 +75,7 @@ inFiltered.setFilter(0, new FIR<float>(b_coefficients));
 
 ## IIR Filter
 
+We also support a infinite impulse response (IIR) filter
 ```
 const float b_coefficients[] = { b_0, b_1, b_2, ... , b_P };
 const float a_coefficients[] = { a_0, a_1, a_2, ... , a_Q };
@@ -80,7 +83,7 @@ const float a_coefficients[] = { a_0, a_1, a_2, ... , a_Q };
 inFiltered.setFilter(0, new IIR<float>(b_coefficients, a_coefficients));
 ```
 ## BiQuadDF1 
-
+A first order BiQuadratic filter implementation.
 ```
 const double b_coefficients[] = { b_0, b_1, b_2 };
 const double a_coefficients[] = { a_0, a_1, a_2 };
@@ -89,6 +92,7 @@ inFiltered.setFilter(0, new BiQuadDF1<float>(b_coefficients, a_coefficients));
 ```
 
 ## BiQuadDF2
+When dealing with high-order IIR filters, they can get unstable. To prevent this, BiQuadratic filters (second order) are used.
 
 ```
 const double b_coefficients[] = { b_0, b_1, b_2 };
@@ -98,6 +102,7 @@ inFiltered.setFilter(0, new BiQuadDF2<float>(b_coefficients, a_coefficients));
 ```
 
 ## SOSFilter
+Instead of manually cascading BiQuad filters, you can use a Second Order Sections filter (SOS).
 
 ```
 const double sosmatrix[][6] = {
