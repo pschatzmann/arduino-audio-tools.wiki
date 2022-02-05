@@ -8,7 +8,7 @@ Here is the [link to the documentation](https://pschatzmann.github.io/arduino-au
 
 You will usually use these filter classes together with the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filtered_stream.html) class.
 
-## FIR Filter
+## Filter Example
 Here is an example using the [AudioKit](https://github.com/pschatzmann/arduino-audiokit) which supports both I2S input and output on the same channel:
 
 ```
@@ -62,6 +62,52 @@ We need to define separate filters for each channel: so ```inFiltered.setFilter(
 
 So this example is reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, applies a FIR filter on each of the 2 channels and writes the output to the built in amplifier.
 
+## FIR Filter
+
+```
+const float b_coefficients[] = { b_0, b_1, b_2, ... , b_N };
+...
+inFiltered.setFilter(0, new FIR<float>(b_coefficients));
+
+```
+
+## IIR Filter
+
+```
+const float b_coefficients[] = { b_0, b_1, b_2, ... , b_P };
+const float a_coefficients[] = { a_0, a_1, a_2, ... , a_Q };
+...
+inFiltered.setFilter(0, new IIR<float>(b_coefficients, a_coefficients));
+```
+## BiQuadDF1 
+
+```
+const double b_coefficients[] = { b_0, b_1, b_2 };
+const double a_coefficients[] = { a_0, a_1, a_2 };
+...
+inFiltered.setFilter(0, new BiQuadDF1<float>(b_coefficients, a_coefficients));
+```
+
+## BiQuadDF2
+
+```
+const double b_coefficients[] = { b_0, b_1, b_2 };
+const double a_coefficients[] = { a_0, a_1, a_2 };
+...
+inFiltered.setFilter(0, new BiQuadDF2<float>(b_coefficients, a_coefficients));
+```
+
+## SOSFilter
+
+```
+const double sosmatrix[][6] = {
+    {b1_0, b1_1, b1_2,  a1_0, a1_1, a1_2 },
+    {b2_0, b2_1, b2_2,  a2_0, a2_1, a2_2 }
+};
+const double gainarray[] = {1, 1};
+...
+inFiltered.setFilter(0, new SOSFilter<float,2> filter(sosmatrix, gainarray));
+```
 
 
 
