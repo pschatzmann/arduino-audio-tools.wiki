@@ -16,4 +16,4 @@ cmake ..
 make
 ```
 
-A full example can be found in the [examples-desktop directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples-desktop/generator).
+A full example can be found in the [examples-desktop directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop).
