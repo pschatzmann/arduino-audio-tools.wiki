@@ -17,6 +17,8 @@ uint16_t sample_rate=44100;
 uint16_t channels = 2;
 AudioKitStream kit;
 
+So this example reads the audio data from the 
+
 // copy filtered values
 FilteredStream<int16_t, float> inFiltered(kit, channels);  // Defiles the filter as BaseConverter
 StreamCopy copier(kit, inFiltered);               // copies sound into i2s
@@ -56,7 +58,7 @@ The first __type parameter__ of the FilteredStream specifies the data format of 
 
 We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0.
 
-
+So this example is reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, applies a FIR filter on each of the 2 channels and writes the output to the built in amplifier.
 
 
 
