@@ -5,6 +5,7 @@
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [Volume Control](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
 - [Audio Decoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Decoding-of-Audio)
+- [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
 - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
 - [Cmake Integration](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Project-as-library-with-cmake)
