@@ -39,7 +39,7 @@ void setup(void) {
   inFiltered.setFilter(0, new FIR<float>(coef));
   inFiltered.setFilter(1, new FIR<float>(coef));
 
-  // start I2S in
+  // start I2S input and output
   Serial.println("starting KIT...");
   auto config = kit.defaultConfig(RX_TX_MODE);
   config.sample_rate = sample_rate; 
