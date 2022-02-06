@@ -20,7 +20,6 @@ void setup() {
 
   // Setup output
   auto cfg = i2s.defaultConfig(TX_MODE);
-  cfg.sd_active = false;
   i2s.begin(cfg);
 
   // Setup sound generation based on AudioKit settins
