@@ -3,7 +3,6 @@
 ```
 SineWaveGenerator<int16_t> sine;
 AudioEffects<SineWaveGenerator<int16_t>> effects(sine);
-ADSRGain adsr(0.0001,0.0001, 0.9 , 0.0002);
 GeneratedSoundStream<int16_t> in(effects); 
 I2SStream out;
 StreamCopy copier(out, in); 
@@ -12,6 +11,8 @@ StreamCopy copier(out, in);
 In the setup() we then assign one or multiple [Effect implementations](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_effect.html). 
 
 ```
+ADSRGain adsr(0.0001,0.0001, 0.9 , 0.0002);
+
 void setup() {
 ...
   // setup effects
