@@ -31,7 +31,8 @@ void setup() {
 
 ## Apply Effects on Input Stream
 
-We might want to apply effects on an input stream of audio data. We can do this by converting the input stream into a Generator with the help of the [GeneratorFromStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_generator_from_stream.html) class.
+We might want to apply effects on an input stream of audio data that we e.g. get from a microphone. 
+We can do this by converting the input stream into a Generator with the help of the [GeneratorFromStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_generator_from_stream.html) class.
 
 You need to make sure that the source stream contains one audio channel only!
 
