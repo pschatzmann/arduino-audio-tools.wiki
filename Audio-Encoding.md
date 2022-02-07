@@ -32,4 +32,4 @@ void loop(){
     copier.copy();  
 }
 ```
-We create an input stream which is based on some sound generator. In the out_stream we indicate the final output stream and the encoder that is used when the data is written.
+We create an input stream which is based on some sound generator. In the out_stream we indicate the final output stream (which is a file in the example) and the encoder that is used when the data is written.
