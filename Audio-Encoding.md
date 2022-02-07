@@ -3,11 +3,13 @@ The encoding of audio data to a different format is also done with the help of t
 Here is the related Arduino sketch:
 ```
 #include "AudioTools.h"
+#include "SdFat.h"
 
-uint16_t sample_rate=44100;
+uint16_t sample_rate = 44100;
 uint8_t channels = 2;                                             // The stream will have 2 channels 
 NoiseGenerator<int16_t> noise(32000);                             // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(noise);                   // Stream generated from sine wave
+SdFat SD;
 File audioFile;                                                   // final output stream
 EncodedAudioStream out_stream(&audioFile, new WAVEncoder());             // encode as wav file
 StreamCopy copier(out_stream, in_stream);                                // copies sound to out
@@ -24,9 +26,7 @@ void setup(){
   in_stream.begin();
 
   // we need to provide the audio information to the encoder
-  out_stream.encoder().setAudioInfo(cfg);
-  out_stream.begin();
-
+  out_stream.begin(cfg);
   SD.begin(SdSpiConfig(PIN_CS, DEDICATED_SPI, SD_SCK_MHZ(2)));
   audioFile = SD.open("/test/002.mp3", O_WRITE | O_CREAT);
 }
