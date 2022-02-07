@@ -1,7 +1,7 @@
 The encoding of pcm data to a different format is also done with the help of the EncodedAudioStream class. The only difference (to the decoding examples) is that we pass an Encoder as argument. 
 
 Here is the related Arduino sketch:
-
+```
 #include "Arduino.h"
 #include "AudioTools.h"
 uint16_t sample_rate=44100;
@@ -36,5 +36,5 @@ void setup(){
 void loop(){
     copier.copy();  
 }
-
+```
 
