@@ -9,8 +9,8 @@ uint8_t channels = 2;                                             // The stream 
 NoiseGenerator<int16_t> noise(32000);                             // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(noise);                   // Stream generated from sine wave
 File audioFile;                                                   // final output stream
-EncodedAudioStream out(&audioFile, new WAVEncoder());             // encode as wav file
-StreamCopy copier(out, in_stream);                                // copies sound to out
+EncodedAudioStream out_stream(&audioFile, new WAVEncoder());             // encode as wav file
+StreamCopy copier(out_stream, in_stream);                                // copies sound to out
 
 void setup(){
   Serial.begin(115200);
@@ -32,4 +32,4 @@ void loop(){
     copier.copy();  
 }
 ```
-
+We create an input stream which is based on some sound generator. In the out_stream we indicate the final output stream and the encoder that is used when the data is written.
