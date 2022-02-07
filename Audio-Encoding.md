@@ -23,6 +23,9 @@ void setup(){
   noise.begin(cfg);
   in_stream.begin();
 
+  // we need to provide the audio information to the encoder
+  out_stream.encoder().setAudioInfo(cfg);
+
   SD.begin(SdSpiConfig(PIN_CS, DEDICATED_SPI, SD_SCK_MHZ(2)));
   audioFile = SD.open("/test/002.mp3", O_WRITE | O_CREAT);
   out.begin();
