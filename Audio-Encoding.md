@@ -8,8 +8,8 @@ uint16_t sample_rate=44100;
 uint8_t channels = 2;                                             // The stream will have 2 channels 
 NoiseGenerator<int16_t> noise(32000);                             // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(noise);                   // Stream generated from sine wave
-File audioFile;
-EncodedAudioStream out(&audioFile, new WAVEncoder());                   // encode as wav file
+File audioFile;                                                   // final output stream
+EncodedAudioStream out(&audioFile, new WAVEncoder());             // encode as wav file
 StreamCopy copier(out, in_stream);                                // copies sound to out
 
 void setup(){
