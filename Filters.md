@@ -130,7 +130,7 @@ To test the filters, I came up with the following approach. In an Arduino Sketch
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/FreqUnfiltered.png" alt="unfiltered" />
 
 - Frequencies after Filter:
-<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/FreqGiltered.png" alt="filtered" />
+<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/FreqFiltered.png" alt="filtered" />
 
 
 
