@@ -126,7 +126,7 @@ inFiltered.setFilter(0, new FilterChain<float, 2>({new FIR<float>(coef),new FIR<
 
 # Your Custom Filter
 
-There are plenty of internet sites that help you generate your custom filter code. To use this in this framework all you need to do is to integrate the logic into the following. In this example we create a filter based on int: 
+There are plenty of internet sites that help you generate your custom filter code. To use this in this framework all you need to do is to implement a subclass of Filter<T>. In this example we create a filter based on int: 
 
 ```
 class MyFilter : public Filter<int> {
@@ -143,16 +143,17 @@ class MyFilter : public Filter<int> {
 Here is a complete example which is based on code that was generated from http://t-filter.engineerjs.com/
 
 ```
-class MyFilter : public Filter<int16_t> {
+class MyFilter : public Filter<int> {
  public:
   Filter() {
      SampleFilter_init(&SampleFilter);
   };
   virtual ~Filter() = default;
-  virtual int16_t process(int16_t in) {
+  virtual int process(int in) {
      SampleFilter_put(&SampleFilter, in);
      return SampleFilter_get(&SampleFilter) 
   };
+
  protected:
 
  struct {
