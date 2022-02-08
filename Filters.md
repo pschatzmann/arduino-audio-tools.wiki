@@ -143,6 +143,8 @@ class MyFilter : public Filter<int> {
 Here is a complete example which is based on code that was generated from http://t-filter.engineerjs.com/
 
 ```
+#include "AudioTools.h"
+
 class MyFilter : public Filter<int> {
  public:
   Filter() {
