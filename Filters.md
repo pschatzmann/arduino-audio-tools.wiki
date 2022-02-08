@@ -124,6 +124,99 @@ inFiltered.setFilter(0, new FilterChain<float, 2>({new FIR<float>(coef),new FIR<
 
 ```
 
+# Your Custom Filter
+There are plenty of internet sites that help you generate your custom filter code. To use this in this framework all you need to do is to integrate the logic into the following. In this example we create a filter based on int: 
+
+```
+class MyFilter : public Filter<int> {
+ public:
+  Filter() {
+     // your initialization
+  };
+  virtual ~Filter() = default;
+  virtual int process(int in) {
+     // add your logic 
+  };
+};
+```
+Here is a complete example which was generated from http://t-filter.engineerjs.com/
+
+```
+class MyFilter : public Filter<int16_t> {
+ public:
+  Filter() {
+     SampleFilter_init(&SampleFilter);
+  };
+  virtual ~Filter() = default;
+  virtual int16_t process(int16_t in) {
+     SampleFilter_put(&SampleFilter, in);
+     return SampleFilter_get(&SampleFilter) 
+  };
+ protected:
+
+ struct {
+  int history[SAMPLEFILTER_TAP_NUM];
+  unsigned int last_index;
+ } SampleFilter;
+
+static int filter_taps[SAMPLEFILTER_TAP_NUM] = {
+  272,
+  449,
+  -266,
+  -540,
+  -55,
+  -227,
+  -1029,
+  745,
+  3927,
+  1699,
+  -5616,
+  -6594,
+  2766,
+  9228,
+  2766,
+  -6594,
+  -5616,
+  1699,
+  3927,
+  745,
+  -1029,
+  -227,
+  -55,
+  -540,
+  -266,
+  449,
+  272
+};
+
+void SampleFilter_init(SampleFilter* f) {
+  int i;
+  for(i = 0; i < SAMPLEFILTER_TAP_NUM; ++i)
+    f->history[i] = 0;
+  f->last_index = 0;
+}
+
+void SampleFilter_put(SampleFilter* f, int input) {
+  f->history[f->last_index++] = input;
+  if(f->last_index == SAMPLEFILTER_TAP_NUM)
+    f->last_index = 0;
+}
+
+int SampleFilter_get(SampleFilter* f) {
+  long long acc = 0;
+  int index = f->last_index, i;
+  for(i = 0; i < SAMPLEFILTER_TAP_NUM; ++i) {
+    index = index != 0 ? index-1 : SAMPLEFILTER_TAP_NUM-1;
+    acc += (long long)f->history[index] * filter_taps[i];
+  };
+  return acc >> 16;
+}
+
+};
+```
+
+
+
 
 
 
