@@ -124,7 +124,7 @@ const float coef1[] = { b_10, b_11, b_12, ... , b_1N };
 inFiltered.setFilter(0, new FilterChain<float, 2>({new FIR<float>(coef),new FIR<float>(coef1)}));
 ```
 # Testing Filters
-To test the filters, I came up with the following approach. In an Arduino Sketch I generate tones musical notes from low to high on 2 channels. One channel is unprocessed and the second channel will go thru the filter. The result is stored in a wav file. [Here you can find the related sketch](https://github.com/pschatzmann/arduino-audio-tools/blob/main/tests/filter-wav/filter-wav.cpp). The I can do a frequency analysis on each channels in Audicity.
+To test the filters, I came up with the following approach. In an Arduino Sketch I generate tones from musical notes from low to high on 2 channels. One channel is unprocessed and the second channel will go thru the filter. The result is stored in a wav file. [Here you can find the related sketch](https://github.com/pschatzmann/arduino-audio-tools/blob/main/tests/filter-wav/filter-wav.cpp). The I can do a frequency analysis on each channels in Audicity.
 
 - Unprocessed Frequencies:
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/FreqUnfiltered.png" alt="unfiltered" />
