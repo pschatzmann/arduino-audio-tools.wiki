@@ -147,8 +147,6 @@ Here is a complete example which is based on code that was generated from http:/
 ```
 #include "AudioTools.h"
 
-#define SAMPLEFILTER_TAP_NUM 27
-
 class MyFilter : public Filter<int> {
  public:
   MyFilter() {
@@ -161,6 +159,7 @@ class MyFilter : public Filter<int> {
   };
 
  protected:
+ static const int SAMPLEFILTER_TAP_NUM = 27;
 
  struct SampleFilter {
   int history[SAMPLEFILTER_TAP_NUM];
