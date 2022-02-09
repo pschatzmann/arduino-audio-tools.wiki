@@ -136,7 +136,7 @@ To test the filters, I came up with the following approach. In an Arduino Sketch
 
 # Your Custom Filter
 
-There are plenty of internet sites that help you generate your custom filter code. To use this in this framework all you need to do is to implement a subclass of Filter<T>. In this example we create a filter based on int: 
+There are plenty of internet sites that help you generate your custom filter code. To use this in our framework all you need to do is to implement a subclass of Filter<T>. In this example we create a filter based on int: 
 
 ```
 class MyFilter : public Filter<int> {
