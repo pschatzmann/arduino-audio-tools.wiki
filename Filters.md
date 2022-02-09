@@ -70,7 +70,7 @@ float coef[] = { 0.0209967345, 0.0960112308, 0.1460005493, 0.0960112308, 0.02099
 inFiltered.setFilter(0, new FIR<float>(coef));
 ```
 
-When moving to an integer data type you could potentially run into calculation overflows. So you could start with a integer type which is bigger then the audio data. Because the parameters will need to be provided as integers we apply a factor: 32767.
+When moving to an integer data type you could potentially run into calculation overflows. So you would start with a integer type which is bigger then the audio data. Because the parameters will need to be provided as integers we apply a factor: 32767.
 
 ```
 FilteredStream<int16_t, int32_t> inFiltered(kit, channels); 
