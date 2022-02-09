@@ -25,7 +25,7 @@ FilteredStream<int16_t, int16_t> inFiltered(kit, channels);  // Defiles the filt
 StreamCopy copier(kit, inFiltered);  // copies filtered audio to output
 
 // define FIR filter
-int16_t coef[] = { 688, 3146, 4784, 3146, 688};
+float coef[] = { 0.0209967345, 0.0960112308, 0.1460005493, 0.0960112308, 0.0209967345};
 
 // Arduino Setup
 void setup(void) {  
@@ -35,8 +35,8 @@ void setup(void) {
   AudioLogger::instance().begin(Serial, AudioLogger::Info); 
 
   // setup filters for all available channels
-  inFiltered.setFilter(0, new FIR<int16_t>(coef, 32767));
-  inFiltered.setFilter(1, new FIR<int16_t>(coef, 32767));
+  inFiltered.setFilter(0, new FIR<float>(coef));
+  inFiltered.setFilter(1, new FIR<float>(coef));
 
   // start I2S input and output
   Serial.println("starting KIT...");
