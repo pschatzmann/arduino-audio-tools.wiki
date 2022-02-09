@@ -21,7 +21,7 @@ uint16_t channels = 2;
 AudioKitStream kit;
 
 // copy filtered values
-FilteredStream<int16_t, int16_t> inFiltered(kit, channels);  // Defiles the filter as BaseConverter
+FilteredStream<int16_t, float> inFiltered(kit, channels);  // Defiles the filter as BaseConverter
 StreamCopy copier(kit, inFiltered);  // copies filtered audio to output
 
 // define FIR filter
