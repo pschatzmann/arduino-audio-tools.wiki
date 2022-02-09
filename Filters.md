@@ -35,8 +35,8 @@ void setup(void) {
   AudioLogger::instance().begin(Serial, AudioLogger::Info); 
 
   // setup filters for all available channels
-  inFiltered.setFilter(0, new FIR<int16_t>(coef));
-  inFiltered.setFilter(1, new FIR<int16_t>(coef));
+  inFiltered.setFilter(0, new FIR<int16_t>(coef, 32767));
+  inFiltered.setFilter(1, new FIR<int16_t>(coef, 32767));
 
   // start I2S input and output
   Serial.println("starting KIT...");
@@ -60,6 +60,26 @@ The __first type parameter__ of the [FilteredStream](https://pschatzmann.github.
 We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0.
 
 This example is reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, applies a FIR filter on each of the 2 channels and writes the output to the built in amplifier.
+
+## Filter Data Type and Filter Values
+Usually the filter values are proposed as real numbers (<0 with decimals). To keep things simple I recommend that you use floats as a starting point when designing your filter and move to integers only if you have performance problems:
+
+```
+FilteredStream<int16_t, float> inFiltered(kit, channels); 
+float coef[] = { 0.0209967345, 0.0960112308, 0.1460005493, 0.0960112308, 0.0209967345};
+inFiltered.setFilter(0, new FIR<float>(coef));
+```
+
+When moving to an integer data type you would potentially run into calculation overflows. So you could start with a integer type which is bigger then the audio data. Because the parameters will need to be provided as integers we apply a factor: 32767.
+
+```
+FilteredStream<int16_t, int32_t> inFiltered(kit, channels); 
+int32_t coef[] = { 688, 3146, 4784, 3146, 688};
+inFiltered.setFilter(0, new FIR<int32>(coef, 32767));
+```
+
+
+
 
 ## FIR Filter 
 
