@@ -86,6 +86,7 @@ Here is an overview of the processing times of 44100 samples with a 10 TAP (para
 |float   | 348
 |double  | 1392
 
+Please note that many online filter generators are generating code with doubles!
 
 ## FIR Filter 
 
