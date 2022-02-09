@@ -4,6 +4,7 @@ I am providing the following Filter implementations:
 - Bi-Quad Filter (first and second order)
 - Second Order Filter
 - A Chain of Filters
+- Any Custom Filter Implementation
 
 Here is the [link to the documentation](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filter.html) 
 
