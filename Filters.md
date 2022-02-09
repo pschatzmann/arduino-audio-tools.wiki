@@ -11,7 +11,8 @@ Here is the [link to the documentation](https://pschatzmann.github.io/arduino-au
 You will usually use these filter classes together with the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filtered_stream.html) class.
 
 ## Filter Example
-Here is an example using the [AudioKit](https://github.com/pschatzmann/arduino-audiokit) which supports both I2S input and output on the same channel:
+Here is an example using the [AudioKit](https://github.com/pschatzmann/arduino-audiokit) which supports both I2S input and output on the same channel. This example is reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, applies a FIR filter on each of the 2 channels and writes the output to the built in amplifier:
+
 
 ```
 #include "AudioTools.h"
@@ -59,8 +60,6 @@ void loop() {
 The __first type parameter__ of the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filtered_stream.html) specifies the data format of the audio data. On the ESP32 we usually deal with 16 bit signed integers hence we use __int16_t__. The __second typed parameter__ specifies the data type, that is used to do the filter calculations: float might be a good choice here. Then we pass the stream on which we want to apply the filter to as the __first parameter__ to the constructor. The __second parameter__ specifies the __number of channels__. When we use I2S we always get 2 channels!
 
 We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0.
-
-This example is reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, applies a FIR filter on each of the 2 channels and writes the output to the built in amplifier.
 
 ## Filter Data Type and Filter Values
 Usually the filter values are proposed as real numbers (<0 with decimals). To keep things simple I recommend that you use floats as a starting point when designing your filter and move to integers only if you have performance problems:
