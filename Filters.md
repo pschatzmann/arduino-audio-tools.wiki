@@ -77,8 +77,13 @@ FilteredStream<int16_t, int32_t> inFiltered(kit, channels);
 int32_t coef[] = { 688, 3146, 4784, 3146, 688};
 inFiltered.setFilter(0, new FIR<int32>(coef, 32767));
 ```
+Here is an overview of the processing times of 44100 samples with a 10 TAP (parameter) FIR filter by data type:
 
-
+--------|--------
+int16_t | 50 ms
+int32_t | 50 ms
+float   | 348ms
+double  | 1392ms
 
 
 ## FIR Filter 
