@@ -73,6 +73,7 @@ void loop() {
   copier.copy();
 }
 ```
+The generated sound data will be displayed as csv on the serial monitor.
 The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
 
