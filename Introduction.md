@@ -12,6 +12,7 @@ So a typical stream of data looks as follows:
 ![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/audio-layout.jpg)
 
 ## Logging
+
 Logging is important to figure out what the program is actually doing. I recommend that you start with the log level Info.
 ```
 AudioLogger::instance().begin(Serial, AudioLogger::Info);
@@ -59,6 +60,16 @@ void loop() {
    out.write(buffer, read);
 }
 ```
+There is one slight complication: In some cases the write might not write out all data and we would need to implement some logic which is re-writing the remainder. To simplify things we can use the StreamCopy class:
+
+```
+StreamCopy copier(out, sound);                             
+void loop() {
+  copier.copy();
+}
+```
+
+
 
 
 
