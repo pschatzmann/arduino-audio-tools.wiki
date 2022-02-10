@@ -78,17 +78,20 @@ FilteredStream<int16_t, int32_t> inFiltered(kit, channels);
 int32_t coef[] = { 688, 3146, 4784, 3146, 688};
 inFiltered.setFilter(0, new FIR<int32>(coef, 32767));
 ```
-Here is an overview of the processing times of 44100 samples with a 138 TAP (parameter) FIR filter by data type using an ESP32:
+Here is an overview of the processing times of 44100 samples with a 137 TAP (parameter) FIR filter by data type:
 
+        
+|        | ESP32
 |Type    | Time ms
 |--------|--------
-|int16_t | 526
-|int32_t | 526
-|float   | 263
-|double  | 4595
+|int32_t | 318
+|int64_t | 526
+|float   | 788
+|double  | 4607
 
-With the current filter implementation we recommend to use floats on an ESP32. Doubles are too slow to be useful for real time processing.
-Please note that many online filter generators are generating code with doubles!
+With the current filter implementation we recommend to use floats on an ESP32. Doubles are too slow to be useful for real time processing. And ints are not providing any advantage and having potential rounding issues. Please note that many online filter generators are generating code with doubles! 
+
+The related test sketch can be found [here](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/tests/test-filter/test-filter.ino).
 
 ## FIR Filter 
 
