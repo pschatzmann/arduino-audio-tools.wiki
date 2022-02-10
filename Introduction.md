@@ -1,0 +1,64 @@
+## Audio Data
+Audio data on microcontrollers is usually represented as stream of integers.  
+
+To specify the format of an audio stream we need to know:
+
+- how many bits are used to represent the integer (e.g. 16 bits)
+- how many channels are available (e.g. 2 channels with left and right data)
+- the sample rate (e.g. 44,1 kHz)
+
+So a typical stream of data looks as follows
+
+![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/audio-layout.jpg)
+
+## Logging
+Logging is important to figure out what the program is actually doing. I recommend that you start with the log level Info.
+```
+AudioLogger::instance().begin(Serial, AudioLogger::Info);
+```
+If you need to see more details you can use the log level Debug and after things work you need to switch to Warning to avoid any negative impact on the audio quality.
+
+## Arduino Audio Streams
+
+Both the input and output of audio are handled via streams. It is important, that the format of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
+
+### Generating a Test Tone
+Here is a sample sketch that sets up the input from a SineWaveGenerator and writes the output to a CsvStream.
+```
+#include "AudioTools.h"
+
+uint16_t sample_rate=44100;
+uint8_t channels = 2;                                      // The stream will have 2 channels 
+SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
+GeneratedSoundStream<int16_t> in(sineWave);                // Stream generated from sine wave
+CsvStream<int16_t> out(Serial); 
+
+// Arduino Setup
+void setup(void) {  
+  // Open Serial 
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);
+
+  // Define CSV Output
+  auto config = out.defaultConfig();
+  config.sample_rate = sample_rate; 
+  config.channels = channels;
+  out.begin(config);
+
+  // Setup sine wave
+  sineWave.begin(channels, sample_rate, N_B4);
+}
+
+```
+So far we have set up an audio source and an audio target and all we need to do is to copy the data in the loop.
+
+```
+void loop() {
+   static buffer[1024];
+   size_t read = in.readBytes(1024);
+   out.write(buffer, read);
+}
+```
+
+
+
