@@ -13,7 +13,7 @@ So a typical stream of data looks as follows:
 
 ## Logging
 
-Logging is important to figure out what the program is actually doing. I recommend that you start with the log level Info.
+Logging is important to figure out what the program is actually doing. I recommend that you start with the log level __Info__.
 ```
 AudioLogger::instance().begin(Serial, AudioLogger::Info);
 ```
