@@ -79,7 +79,7 @@ The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
 ## Building your own Sketch
 
-You can build your own sketch by replacing the input and/or the output stream with an alternative implementation. But before you start with any complicated combination I suggest that you test first
+You can build your own sketch by replacing the input (source) and/or the output (sink) with an alternative implementation. But before you start with any complicated combination I suggest that you test first
 - a new input together with the CsvStream
 - a new output together with the GeneratedSoundStream
 
