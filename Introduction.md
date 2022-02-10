@@ -24,6 +24,7 @@ If you need to see more details you can use the log level Debug and after things
 Both the input and output of audio are handled via Arduino streams. However we should avoid the single byte operations and use the methods which use a block of memory. It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
 
 ### Generating a Test Tone
+
 Here is a sample sketch that sets up the input from a SineWaveGenerator and writes the output to a CsvStream.
 ```
 #include "AudioTools.h"
@@ -44,10 +45,11 @@ void setup(void) {
   auto config = out.defaultConfig();
   config.sample_rate = sample_rate; 
   config.channels = channels;
+  config.bits_per_sample = sizeof(int16_t)*8; 
   out.begin(config);
 
   // Setup sine wave
-  sineWave.begin(channels, sample_rate, N_B4);
+  sineWave.begin(config, N_B4);
 }
 
 ```
@@ -60,7 +62,7 @@ void loop() {
    out.write(buffer, read);
 }
 ```
-There is one slight complication: In some cases the write might not write out all data and we would need to implement some logic which is re-writing the remainder. To simplify things we can use the StreamCopy class:
+There is one slight complication however: For some Stream implementations a write might not write out all data and we would need to implement some logic which is re-writing the remainder. To simplify things we can use the ```StreamCopy``` class, which will take care of this:
 
 ```
 StreamCopy copier(out, sound);                             
@@ -69,7 +71,11 @@ void loop() {
 }
 ```
 
+### Building your own Sketch
 
+You can build your own sketch by replacing the input and/or the output stream with an alternative implementation. But before you start with any complicated combination I suggest that you test first
+- a new input stream together with the CsvStream
+- a new output stream together with the GeneratedSoundStream
 
 
 
