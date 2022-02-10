@@ -63,7 +63,7 @@ The __first type parameter__ of the [FilteredStream](https://pschatzmann.github.
 We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0 and ```inFiltered.setFilter(1, new FIR<float>(coef));``` is assigning a FIR filter to the channel 1.
 
 ## Filter Data Type and Filter Values
-Usually the filter values are proposed as real numbers (in the range between 0.0 and 1.0). To keep things simple I recommend that you use floats as a starting point when designing your filter and move to integers only if you have performance problems:
+Usually the filter values are proposed as real numbers (in the range between 0.0 and 1.0). To keep things simple I recommend that you use floats as a starting point when designing your filter:
 
 ```
 FilteredStream<int16_t, float> inFiltered(kit, channels); 
