@@ -58,8 +58,8 @@ void setup(void) {
 So far we have set up an audio source and an audio target and all we need to do is to copy the data in the loop.
 
 ```
+uint8_t buffer[1024];
 void loop() {
-   static buffer[1024];
    size_t read = in.readBytes(1024);
    out.write(buffer, read);
 }
