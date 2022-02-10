@@ -1,5 +1,5 @@
 ## Audio Data
-Audio data on microcontrollers is usually represented as stream of integers.  
+Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate between 0.  
 
 To specify the __format__ of an audio stream we need to know:
 
