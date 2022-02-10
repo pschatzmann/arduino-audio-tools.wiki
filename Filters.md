@@ -80,9 +80,7 @@ inFiltered.setFilter(0, new FIR<int32>(coef, 32767));
 ```
 Here is an overview of the processing times of 44100 samples with a 137 TAP (parameter) FIR filter by data type:
 
-        
-|        | ESP32
-|Type    | Time ms
+|Type    | ESP32 ms
 |--------|--------
 |int32_t | 318
 |int64_t | 526
