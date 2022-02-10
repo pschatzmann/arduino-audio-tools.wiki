@@ -83,8 +83,8 @@ Here is an overview of the processing times of 44100 samples with a 137 TAP (par
 |Type    | ESP32
 |--------|--------
 |int32_t | 318 ms
-|int64_t | 526 ms
-|float   | 788 ms
+|int64_t | 788 ms
+|float   | 264 ms
 |double  | 4607 ms
 
 With the current filter implementation we recommend to use floats on an ESP32. Doubles are too slow to be useful for real time processing. And ints are not providing any advantage and having potential rounding issues. Please note that many online filter generators are generating code with doubles! 
