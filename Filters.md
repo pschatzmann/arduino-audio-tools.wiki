@@ -1,4 +1,4 @@
-I am providing the following Filter implementations:
+I am supporting the following Filter implementations:
 - IIR Filter
 - FIR Filter
 - Bi-Quad Filter (first and second order)
