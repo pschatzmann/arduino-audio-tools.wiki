@@ -87,7 +87,7 @@ Here is an overview of the processing times of 44100 samples with a 137 TAP (par
 |float   | 264 ms
 |double  | 4607 ms
 
-With the current filter implementation we recommend to use floats on an ESP32. Doubles are too slow to be useful for real time processing. And ints are not providing any advantage and having potential rounding issues. Please note that many online filter generators are generating code with doubles! 
+With the current filter implementation we recommend to use floats on an ESP32. Doubles are too slow to be useful for real time processing and ints are not providing any advantage and have potentially rounding issues. Please note that many online filter generators are generating code with doubles! 
 
 The related test sketch can be found [here](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/tests/test-filter/test-filter.ino).
 
