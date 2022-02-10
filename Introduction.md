@@ -7,7 +7,7 @@ To specify the format of an audio stream we need to know:
 - how many channels are available (e.g. 2 channels with left and right data)
 - the sample rate (e.g. 44,1 kHz)
 
-So a typical stream of data looks as follows
+So a typical stream of data looks as follows:
 
 ![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/audio-layout.jpg)
 
