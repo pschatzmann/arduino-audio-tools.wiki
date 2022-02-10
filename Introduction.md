@@ -1,5 +1,7 @@
 ## Audio Data
 Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate between 0.  
+![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/serial_plotter.png)
+
 
 To specify the __format__ of an audio stream we need to know:
 
