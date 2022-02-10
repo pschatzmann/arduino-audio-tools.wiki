@@ -1,7 +1,7 @@
 ## Audio Data
 Audio data on microcontrollers is usually represented as stream of integers.  
 
-To specify the format of an audio stream we need to know:
+To specify the __format__ of an audio stream we need to know:
 
 - how many bits are used to represent the integer (e.g. 16 bits)
 - how many channels are available (e.g. 2 channels with left and right data)
@@ -20,7 +20,7 @@ If you need to see more details you can use the log level Debug and after things
 
 ## Arduino Audio Streams
 
-Both the input and output of audio are handled via streams. It is important, that the format of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
+Both the input and output of audio are handled via Arduino streams. However we should avoid the single byte operations and use the methods which use a block of memory. It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
 
 ### Generating a Test Tone
 Here is a sample sketch that sets up the input from a SineWaveGenerator and writes the output to a CsvStream.
