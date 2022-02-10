@@ -70,6 +70,8 @@ void loop() {
   copier.copy();
 }
 ```
+The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
+
 
 ### Building your own Sketch
 
