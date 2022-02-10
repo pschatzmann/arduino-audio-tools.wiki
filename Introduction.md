@@ -27,7 +27,7 @@ Both the input and output of audio are handled via Arduino streams. However we s
 
 ### Generating a Test Tone
 
-Here is a sample sketch that sets up the input from a SineWaveGenerator and writes the output to a CsvStream.
+Here is a sample sketch that sets up the input from a ```SineWaveGenerator``` and writes the output to a ```CsvStream```.
 ```
 #include "AudioTools.h"
 
