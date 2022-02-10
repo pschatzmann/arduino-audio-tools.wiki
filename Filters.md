@@ -80,12 +80,12 @@ inFiltered.setFilter(0, new FIR<int32>(coef, 32767));
 ```
 Here is an overview of the processing times of 44100 samples with a 137 TAP (parameter) FIR filter by data type:
 
-|Type    | ESP32 ms
+|Type    | ESP32
 |--------|--------
-|int32_t | 318
-|int64_t | 526
-|float   | 788
-|double  | 4607
+|int32_t | 318 ms
+|int64_t | 526 ms
+|float   | 788 ms
+|double  | 4607 ms
 
 With the current filter implementation we recommend to use floats on an ESP32. Doubles are too slow to be useful for real time processing. And ints are not providing any advantage and having potential rounding issues. Please note that many online filter generators are generating code with doubles! 
 
