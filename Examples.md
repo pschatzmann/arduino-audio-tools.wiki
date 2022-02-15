@@ -75,6 +75,5 @@ With most of the examples above you needed to make sure that you connect the rig
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
 #### Maximilian DSM
-
-The Maximilian [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
+Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
 
