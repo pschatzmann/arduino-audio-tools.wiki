@@ -72,6 +72,9 @@ With most of the examples above you needed to make sure that you connect the rig
 - [player-url_icy-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-url_icy-audiokit) - An Internet MP3 Radio
 - [player-sd-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-sd-audiokit) - A mp3 file player
 - [streams-pins-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-pins-audiokit) - FLITE Text to Speach Engine and Button Support
-- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
+- [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
+#### Maximilian DSM
+
+The Maximilian [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
 
