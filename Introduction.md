@@ -116,5 +116,7 @@ As “Audio Sinks” we will have e.g:
 - Filtered Output - [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filtered_stream.html)
 - Any other Arduino Classes implementing Streams: SD, Ethernet etc
 
+Happy Coding...
+
 
 
