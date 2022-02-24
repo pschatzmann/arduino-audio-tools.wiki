@@ -1,5 +1,5 @@
 ## Audio Data
-Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate aroune 0.  
+Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate around 0.  
 ![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/serial_plotter.png)
 
 
