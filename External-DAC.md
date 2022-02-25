@@ -49,6 +49,24 @@ WSEL |	WS (GPIO15)
 DIN  |	OUT (GPIO22)
 BCLK |	BCK (GPIO16)
 
+### Adafuit / I2S 3W Class D Amplifier Breakout - MAX98357A
+![](https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A.jpg)
+
+It seems that most DACs from Adafruit have a different byte order then what the ESP32 expects and therefore you need to indicate the communication format as I2S_LSB: 
+```
+  auto config = i2sStream.defaultConfig(TX_MODE);
+  config.i2s_format = I2S_LSB_FORMAT;
+  i2sStream.begin(config);
+
+```
+DAC   |	ESP32
+----- |----------------
+VDD   |	5V (or 3.3V)
+GND   |	GND
+LRCLK |	WS (GPIO15)
+DIN   |	OUT (GPIO22)
+BCLK  |	BCK (GPIO16)
+
 
 ### 24-bit PCM5102 PCM5102A Stereo DAC Digital-to-analog Converter PLL Voice Module pHAT
 ![](https://camo.githubusercontent.com/32b39f1dbbc0185d779de29d0aa3b94579e4004c7b6a9c32d7244de4ac762ef6/68747470733a2f2f7073636861747a6d616e6e2e6769746875622e696f2f61726475696e6f2d617564696f2d746f6f6c732f7265736f75726365732f6461632e6a706567)
