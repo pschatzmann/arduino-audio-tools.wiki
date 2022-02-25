@@ -1,10 +1,11 @@
-The best sound quality can be achieved with an external DAC. Here is a quick overview of the most popular breakout boards that can be found. The framework uses the following default pins:
+The best sound quality can be achieved with an external DAC. Here is a quick overview of the most popular breakout boards that can be found. The framework uses the following default pins for the ESP32:
 
 - PIN_I2S_BCK = 14
 - PIN_I2S_WS = 15
 - PIN_I2S_DATA_OUT = 22
 
-Please double check the actual settings in AudioConfig.h. You can also change the pins in your sketch: 
+Please double check the actual settings in AudioConfig.h for your Processor. You can also change the pins in your sketch: 
+
 ```
   auto config = i2sStream.defaultConfig(TX_MODE);
   config.pin_bck = 14;
@@ -21,14 +22,14 @@ Please double check the actual settings in AudioConfig.h. You can also change th
 
 This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!
 
-DAC  |	ESP32
------|----------------
-BCK  |	BCK (GPIO14)
-DATA |	OUT (GPIO22)
-WS   |	WS (GPIO15)
-GND  |	GND
-GND  |	GND
-VDD  |	5V
+DAC  |	ESP32        | RP2040
+-----|---------------|----------
+BCK  |	BCK (GPIO14) | GPIO26
+DATA |	OUT (GPIO22) | GPIO28
+WS   |	WS (GPIO15)  | GPIO27
+GND  |	GND          | GND
+GND  |	GND          | GND
+VDD  |	5V           | VBUS
 
 
 ### Adafuit / UDA1334A Breakout Board
@@ -41,13 +42,13 @@ It seems that most DACs from Adafruit have a different byte order then what the 
   i2sStream.begin(config);
 
 ```
-DAC  |	ESP32
------|----------------
-VIN  |	5V
-GND  |	GND
-WSEL |	WS (GPIO15)
-DIN  |	OUT (GPIO22)
-BCLK |	BCK (GPIO16)
+DAC  |	ESP32        | RP2040
+-----|---------------|----------
+VIN  |	5V           | VBUS
+GND  |	GND          | GND
+WSEL |	WS (GPIO15)  | GPIO26
+DIN  |	OUT (GPIO22) | GPIO28
+BCLK |	BCK (GPIO16) | GPIO27
 
 ### Adafuit / I2S 3W Class D Amplifier Breakout - MAX98357A
 ![](https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A.jpg)
@@ -59,13 +60,13 @@ It seems that most DACs from Adafruit have a different byte order then what the 
   i2sStream.begin(config);
 
 ```
-DAC   |	ESP32
------ |----------------
-VDD   |	5V (or 3.3V)
-GND   |	GND
-LRCLK |	WS (GPIO15)
-DIN   |	OUT (GPIO22)
-BCLK  |	BCK (GPIO16)
+DAC   |	ESP32         |  RP2040
+----- |---------------|----------
+VDD   |	5V (or 3.3V)  | VBUS 
+GND   |	GND           | GND
+LRCLK |	WS (GPIO15)   | GPIO26
+DIN   |	OUT (GPIO22)  | GPIO28
+BCLK  |	BCK (GPIO16)  | GPIO27
 
 
 ### 24-bit PCM5102 PCM5102A Stereo DAC Digital-to-analog Converter PLL Voice Module pHAT
