@@ -6,7 +6,7 @@ Unfortunately Arduino does not provide an I2S functionality which is standardize
 | ESP32          |  +        |  +       |   +    |   +       |   *   |   +    |
 | ESP8266        |  *        |  *       |        |           |       |   +    |
 | SAMD21         |  *        |          |        |           |       |   +    |
-| Raspberry Pico |  *        |          |        |           |   *   |   +    |
+| Raspberry Pico |  +        |          |        |           |   +   |   +    |
 | Nano BLE(MBED) |  *        |          |        |           |   *   |   +    |
  
 
