@@ -55,16 +55,17 @@ BCLK |	BCK (GPIO16)
 
 I was struggling quite a big to have this one working, because it needs some additional connections:
 
-DAC  |	ESP32
------|----------------
-VCC  |	5V
-GND  |	GND
-BCK  |	BCK (GPIO14)
-DIN  |	OUT (GPIO22)
-LCK  |	BCK (GPIO15)
-FMT  |	GND
-XMT  |	3V (or another GPIO PIN which is set to high)
+DAC  |	ESP32         | RP2040
+-----|----------------|-----------
+VCC  |	5V            |  VBUS
+GND  |	GND           |  GND
+BCK  |	BCK GPIO14    |  GPIO26
+DIN  |	OUT GPIO22    |  GPIO28
+LCK  |	WS GPIO15     |  GPIO27 
+FMT  |	GND           |  GND
+XMT  |	3V (**)       |  VSYS
 
+- **  - or another GPIO PIN which is set to high
 - DMP - De-emphasis control for 44.1kHz sampling rate(1): Off (Low) / On (High)
 - FLT - Filter select : Normal latency (Low) / Low latency (High)
 - SCL - System clock input (probably SCL on your board).
