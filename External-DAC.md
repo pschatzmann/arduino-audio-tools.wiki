@@ -63,7 +63,7 @@ BCK  |	BCK GPIO14    |  GPIO26
 DIN  |	OUT GPIO22    |  GPIO28
 LCK  |	WS GPIO15     |  GPIO27 
 FMT  |	GND           |  GND
-XMT  |	3V (**)       |  VSYS
+XMT  |	3V (**)       |  3V3
 
 - **  - or another GPIO PIN which is set to high
 - DMP - De-emphasis control for 44.1kHz sampling rate(1): Off (Low) / On (High)
