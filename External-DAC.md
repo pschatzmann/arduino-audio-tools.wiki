@@ -70,20 +70,21 @@ XMT  |	3V (or another GPIO PIN which is set to high)
 - SCL - System clock input (probably SCL on your board).
 - FMT - Audio format selection : I2S (Low) / Left justified (High)
 - XMT - Soft mute control(1): Soft mute (Low) / soft un-mute (High)
+
 ### HiLetgo PCM5102 I2S IIS Lossless Digital Audio DAC Decoder
 
 ![](https://m.media-amazon.com/images/I/61PIfWJbQ0L._SL1100_.jpg)
 
 This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!  SCK to ground seems to reduce noise.
 
-DAC  |	ESP32
------|----------------
-SCK  |	GND
-BCK  |	BCK (GPIO26)
-DIN  |	OUT (GPIO22)
-LCK  |	WS (GPIO25)
-GND  |	GND
-VIN  |	5V
+DAC  |	ESP32         |  RP2040
+-----|----------------|------------
+SCK  |	GND           |  GND
+BCK  |	BCK (GPIO26)  |  GPIO26
+DIN  |	OUT (GPIO22)  |  GPIO27
+LCK  |	WS (GPIO25)   |  GPIO28
+GND  |	GND           |  GND
+VIN  |	5V            |  VBUS
 
 
 
