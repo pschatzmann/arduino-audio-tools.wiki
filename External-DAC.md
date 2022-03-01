@@ -64,7 +64,7 @@ DAC   |	ESP32         |  RP2040
 ----- |---------------|----------
 VDD   |	5V (or 3.3V)  | VBUS 
 GND   |	GND           | GND
-LRCLK |	WS (GPIO14)   | GPIO26
+LRC   |	WS (GPIO14)   | GPIO26
 BCLK  |	BCK (GPIO15)  | GPIO27
 DIN   |	OUT (GPIO22)  | GPIO28
 
