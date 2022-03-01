@@ -46,9 +46,9 @@ DAC  |	ESP32        | RP2040
 -----|---------------|----------
 VIN  |	5V           | VBUS
 GND  |	GND          | GND
-WSEL |	WS (GPIO15)  | GPIO26
+WSEL |	WS (GPIO14)  | GPIO26
 DIN  |	OUT (GPIO22) | GPIO28
-BCLK |	BCK (GPIO16) | GPIO27
+BCLK |	BCK (GPIO15) | GPIO27
 
 ### Adafuit / I2S 3W Class D Amplifier Breakout - MAX98357A
 ![](https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A.jpg)
@@ -64,9 +64,9 @@ DAC   |	ESP32         |  RP2040
 ----- |---------------|----------
 VDD   |	5V (or 3.3V)  | VBUS 
 GND   |	GND           | GND
-LRCLK |	WS (GPIO15)   | GPIO26
+LRCLK |	WS (GPIO14)   | GPIO26
 DIN   |	OUT (GPIO22)  | GPIO28
-BCLK  |	BCK (GPIO16)  | GPIO27
+BCLK  |	BCK (GPIO15)  | GPIO27
 
 
 ### 24-bit PCM5102 PCM5102A Stereo DAC Digital-to-analog Converter PLL Voice Module pHAT
@@ -100,9 +100,9 @@ This DAC is very easy to use: Just connect the 3 I2S pins and the power and ever
 DAC  |	ESP32         |  RP2040
 -----|----------------|------------
 SCK  |	GND           |  GND
-BCK  |	BCK (GPIO26)  |  GPIO26
+BCK  |	BCK (GPIO14)  |  GPIO26
 DIN  |	OUT (GPIO22)  |  GPIO27
-LCK  |	WS (GPIO25)   |  GPIO28
+LCK  |	WS (GPIO15)   |  GPIO28
 GND  |	GND           |  GND
 VIN  |	5V            |  VBUS
 
