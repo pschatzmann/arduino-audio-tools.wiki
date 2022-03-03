@@ -1,5 +1,6 @@
 Here is a list of the __most frequent devices__ which provide the data via I2S and can be used as I2S source by the framework. When you have a new device I recommend to start with the [streams-i2s-csv](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-i2s-csv) sketch so that you can verify the data that you receive. A typical signal might look as this:
-![Signal](https://pschatzmann.github.io/arduino-audio-tools/resources//serial-plotter-01.png
+
+![Signal](https://pschatzmann.github.io/arduino-audio-tools/resources//serial-plotter-01.png)
 
 
 
