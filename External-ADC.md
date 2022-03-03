@@ -37,7 +37,7 @@ cfg.sample_rate = 44100;
 cfg.is_master = true; // optional because default setting
 i2sStream.begin(cfg);
 ```
-Please note that the __data is provided only on one channel as int32_t__!
+The sample_rate is just a proposal and you can adjust it to your needs. Please note that the __data is provided only on one channel as int32_t__!
 
 ### 'I2S ADC Audio I2S Capture Card Module'
 
@@ -72,5 +72,5 @@ cfg.use_apll = false;
 cfg.pin_mck = 3; 
 i2sStream.begin(cfg);
 ```
-Please note that the __data is provided on both channels as int32_t__!
+The sample_rate is just a proposal and you can adjust it to your needs. Please note that the __data is provided on both channels as int32_t__!
 
