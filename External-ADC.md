@@ -28,12 +28,49 @@ The INMP441 is a high-performance, low power, digital-output, omnidirectional ME
 - GND: Power groundHigh PSR: -75 dBFS.
 
 ```
-    auto cfg = i2sStream.defaultConfig(RX_MODE);
-    cfg.i2s_format = I2S_STD_FORMAT; // not needed because default setting
-    cfg.bits_per_sample = 32;
-    cfg.channels = 2; // not needed because default setting
-    cfg.sample_rate = 44100;
-    cfg.is_master = true; // not needed because default setting
-    i2sStream.begin(cfg);
+I2SStream i2sStream;
+auto cfg = i2sStream.defaultConfig(RX_MODE);
+cfg.i2s_format = I2S_STD_FORMAT; // not needed because default setting
+cfg.bits_per_sample = 32;
+cfg.channels = 2; // not needed because default setting
+cfg.sample_rate = 44100;
+cfg.is_master = true; // not needed because default setting
+i2sStream.begin(cfg);
 ```
+Please note that the __data is provided only on one channel as int32_t__!
+
+### 'I2S ADC Audio I2S Capture Card Module'
+
+Usually you do not need any master clock, but unfortunately we need to feed this module with a __master clock signal__ from the ESP32, if
+the ESP32 is acting as master.
+
+## Pins
+
+![i2s-adc](https://pschatzmann.github.io/arduino-audio-tools/resources/I2S-ADC.jpg)
+
+
+| i2s-ADC  |  ESP32
+| ---------| ---------------
+| MCCLK_IN |  RX_0 (GPIO3)
+| BICK     |  BCK (GPIO14)
+| DATA     |  IN (GPIO32)
+| RLCLK    |  WS (GPIO15)
+| GND      |  GND
+| MUTE     |  -
+| VCC      |  VIN 5V
+
+```
+I2SStream i2sStream;
+auto cfg = i2sStream.defaultConfig(RX_MODE);
+cfg.i2s_format = I2S_STD_FORMAT; // or try with I2S_LSB_FORMAT
+cfg.bits_per_sample = 32;
+cfg.channels = 2;
+cfg.sample_rate = 44100;
+cfg.is_master = true;
+// this module needs a master clock if the ESP32 is master
+cfg.use_apll = false;  
+cfg.pin_mck = 3; 
+i2sStream.begin(cfg);
+```
+Please note that the __data is provided on both channels as int32_t__!
 
