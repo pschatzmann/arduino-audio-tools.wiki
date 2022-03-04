@@ -31,6 +31,25 @@ GND  |	GND          | GND
 GND  |	GND          | GND
 VDD  |	5V           | VBUS
 
+### Chinese / I2S 3W Class D Amplifier Breakout - MAX98357A
+![](https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A-CH.jpg)
+This module provides an I2S DAC with an mono amplifier and you just need to connect a speaker. 
+```
+  auto config = i2sStream.defaultConfig(TX_MODE);
+  config.i2s_format = I2S_STD_FORMAT;
+  i2sStream.begin(config);
+
+```
+DAC   |	ESP32         |  RP2040
+----- |---------------|----------
+VDD   |	5V (or 3.3V)  | VBUS 
+GND   |	GND           | GND
+LRC   |	WS (GPIO14)   | GPIO26
+BCLK  |	BCK (GPIO15)  | GPIO27
+DIN   |	OUT (GPIO22)  | GPIO28
+
+
+
 
 ### Adafuit / UDA1334A Breakout Board
 ![](https://www.pschatzmann.ch/wp-content/uploads/2021/07/3678-00.jpeg)
