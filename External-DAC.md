@@ -32,7 +32,7 @@ GND  |	GND          | GND
 VDD  |	5V           | VBUS
 
 ### Chinese / I2S 3W Class D Amplifier Breakout - MAX98357A
-![](https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A-CH.jpg)
+![](https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A-CH.jepg)
 This module provides an I2S DAC with an mono amplifier and you just need to connect a speaker. 
 ```
   auto config = i2sStream.defaultConfig(TX_MODE);
