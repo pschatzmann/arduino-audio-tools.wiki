@@ -1,3 +1,9 @@
+## Videos
+
+[ESP32 Audio Tutorial with lots of examples](https://www.youtube.com/watch?v=a936wNgtcRA) from Andreas Spiess
+[ESP32 Arduino with arduino audio tools - Using Filters]( https://youtu.be/D0EUDRo4Mx0) from NA5Y
+
+
 ## Audio Data
 Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate around 0.  
 ![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/serial_plotter.png)
