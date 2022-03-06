@@ -7,6 +7,8 @@ You have quite a few options to tweak the performance for your individual case. 
 - I2S_BUFFER_SIZE
 - I2S_BUFFER_COUNT
 
+Please note that increasing the values might improve if the audio is breaking up. Reducing the values is reducing the delays!  
+
 ## StreamCopy
 
 When you define the StreamCopy you can specify the buffer size in the constructor
