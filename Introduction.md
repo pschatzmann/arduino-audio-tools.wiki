@@ -1,7 +1,7 @@
 ## Videos
 
-[ESP32 Audio Tutorial with lots of examples](https://www.youtube.com/watch?v=a936wNgtcRA) from Andreas Spiess
-[ESP32 Arduino with arduino audio tools - Using Filters]( https://youtu.be/D0EUDRo4Mx0) from NA5Y
+-[ESP32 Audio Tutorial with lots of examples](https://www.youtube.com/watch?v=a936wNgtcRA) from Andreas Spiess
+-[ESP32 Arduino with arduino audio tools - Using Filters]( https://youtu.be/D0EUDRo4Mx0) from NA5Y
 
 
 ## Audio Data
