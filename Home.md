@@ -10,6 +10,7 @@
 - [Audio Encoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Encoding)
 - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
 - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
+- [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
 - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
