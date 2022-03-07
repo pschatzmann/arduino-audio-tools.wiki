@@ -1,4 +1,4 @@
-I have implemented some simple functionality to resample from an input rate to a output rate. This can be achieved with the help of the ResampleStream class. The easiest is if the target and source can be described by an __integer factor__. If this is not the case we try to perform some upsampling and downsampling with a combination of rates that comes __closest to the expected rate__. 
+I have implemented some simple functionality to resample from an input rate to a output rate. This can be achieved with the help of the ResampleStream class. The easiest is, when the target and source can be described by an __integer factor__. If this is not the case we try to perform some upsampling and downsampling with a combination of rates that comes __closest to the expected rate__. 
 
 - If the from rate is smaller then the target rate we perform an __upsamping__.
 - If the from rate is bigger then the target rate we perform an __downsamping__.
