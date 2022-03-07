@@ -1,4 +1,5 @@
-We have implemented some simple functionality to resample from an input rate to a output rate. This can be achieved with the help of the ResampleStream class. We can resample both on the intput and on the output side:
+We have implemented some simple functionality to resample from an input rate to a output rate. This can be achieved with the help of the ResampleStream class. The easiest is if the target and source can be described by an integer factor. If this is not the case we try to perform some upsampling and downsampling with a combination of rates that comes closest to the expected rate.  
+We can resample both on the input and on the output side:
 
 ## Resampling of Input
 
