@@ -31,7 +31,7 @@ void setup() {
 }
 ```
 
-## Apply Effects on Input Stream
+## Apply Effects on an Input Stream
 
 We can also use an Stream as input:
 ```
