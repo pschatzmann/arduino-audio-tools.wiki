@@ -33,7 +33,7 @@ void setup() {
 
 ## Apply Effects on Input Stream
 
-We can use an Stream as input:
+We can also use an Stream as input:
 ```
 AudioKitStream kit;
 AudioEffects<GeneratorFromStream<effect_t>> effects(kit,2, 1.0);
