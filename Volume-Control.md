@@ -93,11 +93,11 @@ Sound is not perceived in a linear way. Therefore the potentiometers that are us
 
 The x axis represents the provided input value and the y axis the resulting multiplication factor.
 
-By default the [VolumeOutput class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_volume_output.html) is using the [SimulatedAudioPot](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_simulated_audio_pot.html) implementation, but you can select a different implementation or a Simulated Pot with different parameter values:
+By default the [VolumeStream class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_volume_stream.html) is using the [SimulatedAudioPot](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_simulated_audio_pot.html) implementation, but you can select a different implementation or a Simulated Pot with different parameter values:
 
 ```
 
-VolumeOutput volume(i2s);
+VolumeStream volume(i2s);
 LogarithmicVolumeControl lvc(0.1);
 
 void setup(){
