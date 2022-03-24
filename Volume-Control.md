@@ -36,7 +36,7 @@ void setup(){
   dec.begin();
 
   // set initial volume
-  volume.begin(config);
+  volume.begin(config); // we need to provide the bits_per_sample and channels
   volume.setVolume(0.3);
 
   // mp3 radio
