@@ -49,7 +49,11 @@ void loop(){
 
 ```
 
-You can adjust the volume now dynamically by calling ```volume.setVolume(0.0)``` to mute the output or ```volume.setVolume(0.5)``` to halve the volume. The volume can also be controlled for each channel separately: ```volume.setVolume(0.9, 0); volume.setVolume(0.5, 1); ```
+You can adjust the volume now dynamically by calling ```volume.setVolume(0.0)``` to mute the output or ```volume.setVolume(0.5)``` to halve the volume. 
+
+## Panning
+
+The volume can also be controlled for each channel separately: ```volume.setVolume(0.9, 0); volume.setVolume(0.5, 1); ``` by adding the channel number.
 
 ## VolumeControl Yield Curves
 
