@@ -48,7 +48,7 @@ You can adjust the volume now dynamically by calling ```volume.setVolume(0.0)```
 
 ## Panning
 
-The volume can also be controlled for each channel separately: ```volume.setVolume(0.9, 0); volume.setVolume(0.5, 1); ``` by adding the channel number.
+The volume can also be controlled for each channel separately by adding the channel number.: ```volume.setVolume(0.9, 0); volume.setVolume(0.5, 1); ```
 
 ## VolumeControl Yield Curves
 
