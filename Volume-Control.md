@@ -6,7 +6,7 @@ If you represent the sound with an int16_t then at maximum volume the values as 
 
 ## VolumeStream
 
-In order to be able to handle the volume for encoded data properly, I have created the [VolumeOutput class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_volume_output.html). You can just wrap your final PCM output class that should be controlled. In the following example we implement the following chain:  URLStream -copy-> EncodedAudioStream -> VolumeStream -> I2SStream.
+In order to be able to handle the volume for encoded data properly, I have created the [VolumeOutput class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_volume_output.html). You can just wrap your final PCM output class that should be controlled. In the following example we implement the following chain:  _URLStream -copy-> EncodedAudioStream -> VolumeStream -> I2SStream_.
 
 ```
 // set this in AudioConfig.h or here after installing https://github.com/pschatzmann/arduino-libhelix.git
