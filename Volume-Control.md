@@ -75,7 +75,7 @@ void setup(){
 ```
 Last, but not least: if you already use an __physical audio potentiometer__ as input device, you would select the [LinearVolumeControl](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_linear_volume_control.html) class!
 
-## Handling Simple PCM Data using a converter
+## Handling Simple PCM Data using a Converter
 
 If the input is simple PCM data you can also use the [ConverterScaler](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_converter_scaler.html) class to set the volume. Here is an example sketch which just sends some generated output to the serial monitor :
 
