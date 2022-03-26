@@ -9,10 +9,11 @@ Unfortunately Arduino does not provide an I2S functionality which is standardize
 | ESP8266        |  *    |  *    |  *  |  *  |        |   *       |       |   +    |
 | SAMD21         |  *    |  *    |     |     |        |           |       |   +    |
 | Raspberry Pico |       |  +    |     |     |        |           |   +   |   +    |
-| Nano BLE(MBED) |  *    |  *    |  *  |     |        |           |   *   |   +    |
+| Nano BLE(MBED) |  *    |  *    | (1) |     |        |           |   *   |   +    |
  
 
 Legend:
 
 - supported +
 - supported but not tested *
+- 1) Using the AudioMP34DT05 class
