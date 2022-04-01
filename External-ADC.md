@@ -2,7 +2,8 @@ Here is a list of the __most frequent devices__ which can be used as I2S source 
 
 ![Signal](https://pschatzmann.github.io/arduino-audio-tools/resources//serial-plotter-01.png)
 
-__Pins__
+## Pins
+
 The framework uses the following default I2S pins for the ESP32:
 
 - PIN_I2S_BCK = 14
@@ -19,6 +20,9 @@ Please double check the actual settings in AudioConfig.h for your Processor. You
   i2sStream.begin(config);
 
 ```
+
+## Devices
+
 
 __INMP441 Mems Microphone__
 
