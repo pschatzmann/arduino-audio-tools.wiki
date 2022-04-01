@@ -1,4 +1,8 @@
-The best sound quality can be achieved with an external DAC. Here is a quick overview of the most popular breakout boards that can be found. The framework uses the following default pins for the ESP32:
+The best sound quality can be achieved with an external DAC. Here is a quick overview of the most popular breakout boards that can be found. 
+
+## Pins
+
+The framework uses the following default pins for the ESP32:
 
 - PIN_I2S_BCK = 14
 - PIN_I2S_WS = 15
@@ -14,7 +18,7 @@ Please double check the actual settings in AudioConfig.h for your Processor. You
   i2sStream.begin(config);
 
 ```
-
+## Devices
 
 ### Pcm5102-Dac-Decoder
 
