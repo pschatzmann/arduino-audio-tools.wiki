@@ -2,7 +2,7 @@ The best sound quality can be achieved with an external DAC. Here is a quick ove
 
 ## Pins
 
-The framework uses the following default pins for the ESP32:
+The framework uses the following default pins for I2S for the ESP32:
 
 - PIN_I2S_BCK = 14
 - PIN_I2S_WS = 15
