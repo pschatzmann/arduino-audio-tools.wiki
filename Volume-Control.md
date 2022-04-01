@@ -45,6 +45,7 @@ void loop(){
 ```
 
 You can adjust the volume now dynamically by calling ```volume.setVolume(0.0)``` to mute the output or ```volume.setVolume(0.5)``` to halve the volume. 
+In this example we applied the VolumeStream on the output side. Please not that it can also be used on the Input side: if you read data e.g. from a Microphone.
 
 ## Panning
 
