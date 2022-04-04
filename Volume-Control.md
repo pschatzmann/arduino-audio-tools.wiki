@@ -108,6 +108,6 @@ void loop() {
 }
 
 ```
-You can adjust the volume now dynamically by calling ```volume.setFactor(0.0)``` to mute the output or ```volume.setFactor(0.5)``` to halve the volume...
+You can adjust the volume now dynamically by calling ```volume.setFactor(0.0)``` to mute the output or ```volume.setFactor(0.5)``` to halve the volume. Please note that we simply multiply the audio data with the indicated factor!  
 
 
