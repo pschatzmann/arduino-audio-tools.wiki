@@ -1,4 +1,4 @@
-I have adapted the MicroSpeech example from TensorFlow Lite to follow the philosophy of this framework. The example uses the model which can recognise the words 'yes' and 'no'. The output stream class is [TfLiteAudioOutput](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_tf_lite_audio_output.html). In the example I am using an AudioKit, but you can replace this with any type of microphone.
+I have adapted the MicroSpeech example from TensorFlow Lite to follow the philosophy of this framework. The example uses the model which can recognise the words 'yes' and 'no'. The output stream class is [TfLiteAudioOutput](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_tf_lite_audio_output.html). In the example I am using an AudioKit board, but you can replace this with any type of microphone.
 
 ## The Arduino Sketch
 
