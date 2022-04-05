@@ -38,7 +38,7 @@ void setup() {
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Warning);
 
-  // setup Audiokit
+  // setup Audiokit for input from microphone
   auto cfg = in.defaultConfig(RX_MODE);
   cfg.input_device = AUDIO_HAL_ADC_INPUT_LINE2;
   cfg.channels = channels;
@@ -49,7 +49,7 @@ void setup() {
   cfg.buffer_count = 16;
   in.begin(cfg);
 
-  // Setup tensorflow
+  // Setup tensorflow output
   auto tcfg = tfl.defaultConfig();
   tcfg.channels = channels;
   tcfg.sample_rate = samples_per_second;
