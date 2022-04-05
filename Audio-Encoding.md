@@ -29,7 +29,7 @@ void setup(){
   out_stream.begin(cfg);
   // open the output file
   SD.begin(SdSpiConfig(PIN_CS, DEDICATED_SPI, SD_SCK_MHZ(2)));
-  audioFile = SD.open("/test/002.mp3", O_WRITE | O_CREAT);
+  audioFile = SD.open("/test/002.wav", O_WRITE | O_CREAT);
 }
 
 void loop(){
