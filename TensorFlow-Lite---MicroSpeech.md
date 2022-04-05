@@ -69,6 +69,9 @@ The key information that needs to be provided as configuration to tensorflow are
 - the model
 - the labels
 
+## Inner Workings
+The functionality uses Fast Fourier transform (FFT) to calculate Spectrograms which are calculated over slices (defined by kFeatureSliceStrideMs and kFeatureSliceDurationMs)  of audio data. The spectrograms (kFeatureSliceSize) are added to an array which holds the last kFeatureSliceCount spectrograms. After we added 2 (kSlicesToProcess) new spectrograms to the array we let Tensorflow evaluate the array. These results are post-processed (TfLiteRecognizeCommands) to make sure that the result is stable.  
+
 
 ## Dependencies
 - [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools)
