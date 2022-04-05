@@ -23,6 +23,7 @@ StreamCopy copier(tfl, kit);  // copy mic to tfl
 int channels = 1;
 int samples_per_second = 16000;
 
+// Command callback handler
 void respondToCommand(const char* found_command, uint8_t score,
                       bool is_new_command) {
   if (is_new_command) {
