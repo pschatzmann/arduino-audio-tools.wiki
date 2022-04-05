@@ -74,3 +74,5 @@ The key information that needs to be provided as configuration to tensorflow are
 - [tflite-micro-arduino-examples](https://github.com/pschatzmann/tflite-micro-arduino-examples)
 - [arduino-audiokit](https://github.com/pschatzmann/arduino-audiokit) Optional if you use a AudioKit board
 
+## Github
+The full example can be found on [Github](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-audiokit-tf)
