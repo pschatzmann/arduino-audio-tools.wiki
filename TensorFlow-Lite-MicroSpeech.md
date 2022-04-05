@@ -1,0 +1,75 @@
+I have adapted the MicroSpeech example from TensorFlow Lite to follow the philosophy of this framework. The example uses the model which can recognise the works yes and no. The output stream class is [TfLiteAudioOutput](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_tf_lite_audio_output.html). In the example I am using an AudioKit, but you can replace this with any type of microphone.
+
+## The Arduino Sketch
+
+Here is the complete Arduino Sketch:
+
+```
+
+#include "AudioTools.h"
+#include "AudioLibs/AudioKit.h"
+#include "AudioLibs/TfLiteAudioOutput.h"
+#include "model.h"  // tensorflow model
+
+AudioKitStream kit;  // Audio source
+TfLiteAudioOutput<4> tfl;  // Audio sink
+const char* kCategoryLabels[4] = {
+    "silence",
+    "unknown",
+    "yes",
+    "no",
+};
+StreamCopy copier(tfl, kit);  // copy mic to tfl
+int channels = 1;
+int samples_per_second = 16000;
+
+void respondToCommand(const char* found_command, uint8_t score,
+                      bool is_new_command) {
+  if (is_new_command) {
+    char buffer[80];
+    sprintf(buffer, "Result: %s, score: %d, is_new: %s", found_command, score,
+            is_new_command ? "true" : "false");
+    Serial.println(buffer);
+  }
+}
+
+void setup() {
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Warning);
+
+  // setup Audiokit
+  auto cfg = kit.defaultConfig(RX_MODE);
+  cfg.input_device = AUDIO_HAL_ADC_INPUT_LINE2;
+  cfg.channels = channels;
+  cfg.sample_rate = samples_per_second;
+  cfg.use_apll = false;
+  cfg.auto_clear = true;
+  cfg.buffer_size = 512;
+  cfg.buffer_count = 16;
+  kit.begin(cfg);
+
+  // Setup tensorflow
+  auto tcfg = tfl.defaultConfig();
+  tcfg.channels = channels;
+  tcfg.sample_rate = samples_per_second;
+  tcfg.kTensorArenaSize = 10 * 1024;
+  tcfg.respondToCommand = respondToCommand;
+  tcfg.model = g_model;
+  tcfg.labels = kCategoryLabels;
+  tfl.begin(tcfg);
+}
+
+void loop() { copier.copy(); }
+```
+The key information that needs to be provided as configuration are
+- number of channels
+- sample rate
+- kTensorArenaSize
+- a callback for handling the responses (respondToCommand)
+- the model
+- the labels
+
+
+## Dependencies
+- (tflite-micro-arduino-examples)[https://github.com/pschatzmann/tflite-micro-arduino-examples]
+
