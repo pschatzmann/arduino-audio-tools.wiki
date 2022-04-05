@@ -71,5 +71,5 @@ The key information that needs to be provided as configuration to tensorflow are
 
 
 ## Dependencies
-- (tflite-micro-arduino-examples)[https://github.com/pschatzmann/tflite-micro-arduino-examples]
+- [tflite-micro-arduino-examples](https://github.com/pschatzmann/tflite-micro-arduino-examples)
 
