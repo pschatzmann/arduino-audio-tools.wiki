@@ -61,7 +61,7 @@ void setup() {
 
 void loop() { copier.copy(); }
 ```
-The key information that needs to be provided as configuration are
+The key information that needs to be provided as configuration to tensorflow are
 - number of channels
 - sample rate
 - kTensorArenaSize
