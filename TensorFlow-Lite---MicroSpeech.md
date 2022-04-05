@@ -71,7 +71,7 @@ The key information that needs to be provided as configuration to tensorflow are
 
 ## Overall Processing Logic
 
-The functionality uses Fast Fourier transform (FFT) to calculate Spectrograms which are calculated over slices (defined by kFeatureSliceStrideMs and kFeatureSliceDurationMs)  of audio data. The spectrograms (kFeatureSliceSize) are added to an array which holds the last kFeatureSliceCount spectrograms. After we added 2 (kSlicesToProcess) new spectrograms to the array we let Tensorflow evaluate the array. These results are post-processed (TfLiteRecognizeCommands) to make sure that the result is stable.  
+The functionality uses Fast Fourier transform (FFT) to calculate Spectrograms which are calculated over slices (defined by kFeatureSliceStrideMs and kFeatureSliceDurationMs)  of audio data. The spectrograms (with the length of kFeatureSliceSize) are added to an array which holds the last kFeatureSliceCount spectrograms. After we added 2 (kSlicesToProcess) new spectrograms to the array we let Tensorflow evaluate the array. These results are post-processed (TfLiteRecognizeCommands) to make sure that the result is stable.  
 
 
 ## Dependencies
