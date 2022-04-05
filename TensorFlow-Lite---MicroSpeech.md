@@ -11,7 +11,7 @@ Here is the complete Arduino Sketch:
 #include "AudioLibs/TfLiteAudioOutput.h"
 #include "model.h"  // tensorflow model
 
-AudioKitStream kit;  // Audio source
+AudioKitStream in;  // Audio source
 TfLiteAudioOutput<4> tfl;  // Audio sink
 const char* kCategoryLabels[4] = {
     "silence",
@@ -19,7 +19,7 @@ const char* kCategoryLabels[4] = {
     "yes",
     "no",
 };
-StreamCopy copier(tfl, kit);  // copy mic to tfl
+StreamCopy copier(tfl, in);  // copy mic to tfl
 int channels = 1;
 int samples_per_second = 16000;
 
@@ -39,7 +39,7 @@ void setup() {
   AudioLogger::instance().begin(Serial, AudioLogger::Warning);
 
   // setup Audiokit
-  auto cfg = kit.defaultConfig(RX_MODE);
+  auto cfg = in.defaultConfig(RX_MODE);
   cfg.input_device = AUDIO_HAL_ADC_INPUT_LINE2;
   cfg.channels = channels;
   cfg.sample_rate = samples_per_second;
