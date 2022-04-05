@@ -47,7 +47,7 @@ void setup() {
   cfg.auto_clear = true;
   cfg.buffer_size = 512;
   cfg.buffer_count = 16;
-  kit.begin(cfg);
+  in.begin(cfg);
 
   // Setup tensorflow
   auto tcfg = tfl.defaultConfig();
