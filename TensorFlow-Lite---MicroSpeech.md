@@ -10,11 +10,11 @@ Here is the complete Arduino Sketch:
 
 #include "AudioTools.h"
 #include "AudioLibs/AudioKit.h"
-#include "AudioLibs/TfLiteAudioOutput.h"
+#include "AudioLibs/TfLiteAudioStream.h"
 #include "model.h"  // tensorflow model
 
 AudioKitStream in;  // Audio source
-TfLiteAudioOutput<4> tfl;  // Audio sink
+TfLiteAudioStream tfl;  // Audio sink
 const char* kCategoryLabels[4] = {
     "silence",
     "unknown",
@@ -53,12 +53,12 @@ void setup() {
 
   // Setup tensorflow output
   auto tcfg = tfl.defaultConfig();
+  tcfg.setCategories(kCategoryLabels);
   tcfg.channels = channels;
   tcfg.sample_rate = samples_per_second;
   tcfg.kTensorArenaSize = 10 * 1024;
   tcfg.respondToCommand = respondToCommand;
   tcfg.model = g_model;
-  tcfg.labels = kCategoryLabels;
   tfl.begin(tcfg);
 }
 
