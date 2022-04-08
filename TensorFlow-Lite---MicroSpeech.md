@@ -89,4 +89,4 @@ The __TfLiteAudioOutput__ class uses __Fast Fourier transform__ (FFT) to calcula
 Here is the relevant [Jupyter workbook](https://github.com/pschatzmann/arduino-audio-tools/blob/main/docs/tensorflow/train_micro_speech_model.ipynb). I am also providing the [necessary files to run it in Docker](https://github.com/pschatzmann/arduino-audio-tools/tree/main/docs/tensorflow). Just execute ```docker-compose up``` and connect to ```http://localhost:8888```. 
 
 ## Github
-The full example can be found on [Github]https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-tf-i2s)
+The full example can be found on [Github](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-audiokit-tf)
