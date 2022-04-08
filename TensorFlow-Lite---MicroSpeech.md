@@ -1,3 +1,5 @@
+The staring point for doing speech recognition on an Arduino based board is TensorFlow Light For Microcontrollers with the example sketch called micro_speech!
+
 I have adapted the MicroSpeech example from TensorFlow Lite to follow the philosophy of this framework. The example uses a Tensorflow model which can recognise the words 'yes' and 'no'. The output stream class is [TfLiteAudioOutput](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_tf_lite_audio_output.html). In the example I am using an ESP32 AudioKit board, but you can replace this with any type of processor with a microphone.
 
 ## The Arduino Sketch
