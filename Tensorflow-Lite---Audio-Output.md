@@ -1,6 +1,6 @@
 The goal of this blog to give a quick introduction into using TensorFlow Lite For Microcontrollers to create __Audio Output__ with the help of the audio-tools library.
 
-The starting point is the good overview provided by [the hello_world exmple of Tensorflow Lite](https://www.tensorflow.org/lite/microcontrollers/get_started_low_level#train_a_model) which describes how to create, train and use a model which based on the __sine function__.
+The starting point is the good overview provided by [the "Hallo World" example of Tensorflow Lite](https://www.tensorflow.org/lite/microcontrollers/get_started_low_level#train_a_model) which describes how to create, train and use a model which based on the __sine function__.
 
 We just use this model to output the result as a tone with the help o the following sketch:
 
