@@ -41,7 +41,7 @@ void setup() {
 void loop() { copier.copy(); }
 
 ```
-Like in any other audio sketch we copy the audio data from the source (TfLiteAudioStream) to the sink (I2SStream). The heart of the processing is the TfLiteSineReader class which is provided by the framework and has been defined as follows
+Like in any other audio sketch we copy the audio data from the __source (TfLiteAudioStream)__ to the __sink (I2SStream)__. The heart of the processing is the TfLiteSineReader class which is provided by the framework and has been defined as follows
 
 ```
 class TfLiteSineReader : public TfLiteReader {
