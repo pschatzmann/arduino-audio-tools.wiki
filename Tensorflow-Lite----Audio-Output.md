@@ -25,7 +25,7 @@ void setup() {
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Warning);
 
-  // Setup tensorflow input
+  // Input from tensorflow
   auto tcfg = tf_stream.defaultConfig();
   tcfg.channels = channels;
   tcfg.sample_rate = samples_per_second;
@@ -34,7 +34,7 @@ void setup() {
   tcfg.reader = &tf_reader;
   tf_stream.begin(tcfg);
 
-  // setup Audioi2s output
+  // Output to I2S
   auto cfg = i2s.defaultConfig(TX_MODE);
   cfg.channels = channels;
   cfg.sample_rate = samples_per_second;
