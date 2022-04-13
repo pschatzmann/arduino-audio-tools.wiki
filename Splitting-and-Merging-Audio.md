@@ -1,0 +1,2 @@
+## Splitting
+Instead of copying the audio to a single destination you can use the [MultiOutput class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_multi_output.html) and add multiple final output classes to in: e.g. a [I2SStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_i2_s_stream.html) and [VolumePrint] class which measures the volume. 
