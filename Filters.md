@@ -63,6 +63,9 @@ The __first type parameter__ of the [FilteredStream](https://pschatzmann.github.
 We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0 and ```inFiltered.setFilter(1, new FIR<float>(coef));``` is assigning a FIR filter to the channel 1.
 
 ## Filter Data Type and Filter Values
+The most challenging step is to design your filter and determine the corresponding filter input values.
+There a quite a few online filter design tools: I can recommend [https://fiiir.com/](https://fiiir.com/).
+
 Usually the filter values are proposed as real numbers (in the range between 0.0 and 1.0). To keep things simple I recommend that you use floats as a starting point when designing your filter:
 
 ```
@@ -90,10 +93,6 @@ Here is an overview of the processing times of 44100 samples with a 137 TAP (par
 With the current filter implementation we recommend to use floats on an ESP32. Doubles are too slow to be useful for real time processing and ints are not providing any advantage and have potentially rounding issues. Please note that many online filter generators are generating code with doubles! 
 
 The related test sketch can be found [here](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/tests/test-filter/test-filter.ino).
-
-## Filter Design
-The most challenging step is to design your filter and determine the corresponding filter input values.
-There a quite a few online filter design tools: I can recommend [https://fiiir.com/](https://fiiir.com/).
 
 ## FIR Filter 
 
