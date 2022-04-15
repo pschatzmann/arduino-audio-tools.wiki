@@ -91,6 +91,9 @@ With the current filter implementation we recommend to use floats on an ESP32. D
 
 The related test sketch can be found [here](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/tests/test-filter/test-filter.ino).
 
+## Filter Design
+There a quite a few online filter design tools. I can recommend [https://fiiir.com/](https://fiiir.com/).
+
 ## FIR Filter 
 
 We provide a finite impulse response (FIR) filter
