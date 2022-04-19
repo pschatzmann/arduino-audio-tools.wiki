@@ -1,3 +1,5 @@
+## Built In FFT
+
 The Fast Fourier Transform (FFT) is a mathematical operation that changes the domain (x-axis) of a signal from time to frequency. This is particularly useful for determining the frequency of a signal or for decomposing a signal consisting of multiple frequencies. 
 
 In our framework we can use the [AudioFFT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_f_f_t.html) class as copy destination. In the constructor you pass the array size which defines the number of samples that are used to run the FFT. The size must be a value of the power of 2 (e.g. 1024). This parameter impacts 
@@ -16,3 +18,10 @@ The __AudioFFTResult__ contains
 - the magnitude (of the frequency)
 
 An [example can be found on Github](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-audiokit-fft/streams-audiokit-fft.ino)
+
+## KissFFT
+
+Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) which you will need to install separately.
+Just replace the ```#include "AudioLibs/AudioFFT.h"``` with ```#include "AudioLibs/AudioKissFFT.h"``` in your sketch.
+
+
