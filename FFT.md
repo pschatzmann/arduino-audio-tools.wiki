@@ -21,7 +21,7 @@ An [example can be found on Github](https://github.com/pschatzmann/arduino-audio
 
 ## KissFFT
 
-Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) which you will need to install separately.
+Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) which you will need to __install separately__.
 Just replace the ```#include "AudioLibs/AudioRealFFT.h"``` with ```#include "AudioLibs/AudioKissFFT.h"``` and the ```AudioRealFFT``` class with the ```AudioKissFFT```  in your sketch. 
 In the default settings it uses int16 data types, but I did not notice any performance advantage on a ESP32.
 
