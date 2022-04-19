@@ -1,6 +1,6 @@
 The Fast Fourier Transform (FFT) is a mathematical operation that changes the domain (x-axis) of a signal from time to frequency. This is particularly useful for determining the frequency of a signal or for decomposing a signal consisting of multiple frequencies. 
 
-In our framework we can use the [AudioFFT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_f_f_t.html) class as copy destination. In the constructor you pass the array size which defines the number of samples that are used to determine the fft. The size must be a value of the power of 2 (e.g. 1024). This parameter impacts 
+In our framework we can use the [AudioFFT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_f_f_t.html) class as copy destination. In the constructor you pass the array size which defines the number of samples that are used to run the FFT. The size must be a value of the power of 2 (e.g. 1024). This parameter impacts 
 
 - the calculation speed and frequency of calculation
 - the memory which is needed 
