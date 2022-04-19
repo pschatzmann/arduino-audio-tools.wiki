@@ -14,8 +14,9 @@ In order to determine the result we can use the result() method which provides t
 
 The __AudioFFTResult__ contains
 
-- the frequency
-- the magnitude (of the frequency)
+- the _frequency_
+- the _magnitude_ (of the frequency)
+- the musical note which is corresponding to the frequency (_frequencyAsNote()_)
 
 An [example can be found on Github](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-audiokit-fft/streams-audiokit-fft.ino)
 
