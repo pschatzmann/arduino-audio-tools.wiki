@@ -1,4 +1,4 @@
-## Built In FFT
+## RealFFT
 
 The Fast Fourier Transform (FFT) is a mathematical operation that changes the domain (x-axis) of a signal from time to frequency. This is particularly useful for determining the frequency of a signal or for decomposing a signal consisting of multiple frequencies. 
 
