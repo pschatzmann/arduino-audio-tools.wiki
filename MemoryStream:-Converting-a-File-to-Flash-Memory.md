@@ -1,4 +1,4 @@
-Audio files (raw audio, wav, mp3, etc) can be stored as array in flash memory. 
+An audio file (raw audio, wav, mp3, etc) can be stored as array in flash memory. 
 We can then use the [MemoryStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_memory_stream.html) class as a source to read the data.
 
 You can convert the original file to a c file with the __xxd__ tool. 
