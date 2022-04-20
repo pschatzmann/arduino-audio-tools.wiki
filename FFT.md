@@ -2,16 +2,27 @@ The Fast Fourier Transform (FFT) is a mathematical operation that changes the do
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/04/FFT-Time-Frequency-View-540-300x210.png" alt="" width="300" height="210" class="alignnone size-medium wp-image-4614" />
 
+## Size and Stride
 
-## RealFFT
-
-In our framework we can use the [AudioRealFFT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_real_f_f_t.html) class as copy destination. In the constructor you pass the array size which defines the number of samples that are used to run the FFT. The size must be a value of the power of 2 (e.g. 1024). This parameter impacts 
+The size defines the number of samples that are used to run the FFT. The size must be a value of the power of 2 (e.g. 1024). This parameter impacts 
 
 - the calculation speed and frequency of calculation
 - the memory which is needed 
 - the frequency resolution of the result   
 
-You start the processing by calling the begin method which is expecting [configuration information](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_config.html) we use the regular audio parameters (channels, sample_rate, bits_per_sample) and we can define a callback method which will be called when we get a new result.
+The stride defines the number of samples that we use to advance at each step. If we do not define any stride we just consume the samples sequentially:
+<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/fft1.jpg" alt="FFT1" />
+
+If we define a stride we move ahead in steps as follows
+
+<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/fft2.jpg" alt="FFT1" />
+
+
+
+## RealFFT
+
+In our framework we can use the [AudioRealFFT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_real_f_f_t.html) class as copy destination. 
+You start the processing by calling the begin method which is expecting [configuration information](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_config.html) we use the regular audio parameters (channels, sample_rate, bits_per_sample) and we can define a callback method which will be called when we get a new result. We also define the stride and size:
 
 In order to determine the result we can use the result() method which provides the best [AudioFFTResult](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_result.html) or if we want to get the N best values we can call the resultArray() method to which we pass an array of AudioFFTResult.
 
