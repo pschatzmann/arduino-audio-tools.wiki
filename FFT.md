@@ -13,7 +13,7 @@ The __length__ defines the number of samples that are used to run the FFT. The l
 The __stride__ defines the number of samples that we use to advance at each step. If we do not define any stride we just consume the samples sequentially:
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/fft1.jpg" alt="FFT1" />
 
-If we define a stride we move ahead in steps as follows
+If we define a stride, we move ahead in steps as follows
 
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/fft2.jpg" alt="FFT1" />
 
