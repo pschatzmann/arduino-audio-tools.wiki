@@ -4,13 +4,13 @@ The Fast Fourier Transform (FFT) is a mathematical operation that changes the do
 
 ## Length and Stride
 
-The length defines the number of samples that are used to run the FFT. The length must be a value of the power of 2 (e.g. 1024). This parameter impacts 
+The __length__ defines the number of samples that are used to run the FFT. The length must be a value of the power of 2 (e.g. 1024). This parameter impacts 
 
 - the calculation speed and frequency of calculation
 - the memory which is needed 
 - the frequency resolution of the result   
 
-The stride defines the number of samples that we use to advance at each step. If we do not define any stride we just consume the samples sequentially:
+The __stride__ defines the number of samples that we use to advance at each step. If we do not define any stride we just consume the samples sequentially:
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/fft1.jpg" alt="FFT1" />
 
 If we define a stride we move ahead in steps as follows
