@@ -2,9 +2,9 @@ The Fast Fourier Transform (FFT) is a mathematical operation that changes the do
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/04/FFT-Time-Frequency-View-540-300x210.png" alt="" width="300" height="210" class="alignnone size-medium wp-image-4614" />
 
-## Size and Stride
+## Length and Stride
 
-The size defines the number of samples that are used to run the FFT. The size must be a value of the power of 2 (e.g. 1024). This parameter impacts 
+The length defines the number of samples that are used to run the FFT. The size must be a value of the power of 2 (e.g. 1024). This parameter impacts 
 
 - the calculation speed and frequency of calculation
 - the memory which is needed 
