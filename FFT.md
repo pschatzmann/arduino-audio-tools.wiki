@@ -17,7 +17,7 @@ If we define a stride we move ahead in steps as follows
 
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/fft2.jpg" alt="FFT1" />
 
-
+As you can see in the image above the last length-stride samples are reprocessed with each step.
 
 ## RealFFT
 
