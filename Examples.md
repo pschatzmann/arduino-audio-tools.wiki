@@ -54,9 +54,17 @@ With most of the examples above you needed to make sure that you connect the rig
 - [streams-pins-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-pins-audiokit) - FLITE Text to Speach Engine and Button Support
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
-#### Maximilian DSM
+#### Maximilian DSP
 Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. 
 The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
+
+#### Faust DSP
+__Faust__ (Functional Audio Stream) is a functional programming language for sound synthesis and audio processing with a strong focus on the design of synthesizers, musical instruments, audio effects, etc. Faust targets high-performance signal processing applications and audio plug-ins for a variety of platforms and standards. 
+I am providing some __examples__ that use Faust 
+- to [generate a signal](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-faust-i2s) 
+- to [processes an input signal](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-generator-faust-i2s) 
+
+
 
 #### Building an executable for the Desktop
 
