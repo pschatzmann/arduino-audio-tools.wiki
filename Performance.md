@@ -25,4 +25,10 @@ When you define the AudioSourceSdFat you can define the speed in MHz in the cons
 AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int chipSelect = PIN_CS, int speedMHz = 2);
 ```
 
+## URLStream
+The URLStream uses it's own buffer to store the receviced (decoded) data. It is defined by
 
+- DEFAULT_BUFFER_SIZE,
+- URL_STREAM_BUFFER_COUNT
+
+In this case it is advisable to increase the URL_STREAM_BUFFER_COUNT and e.g. keep the I2S_BUFFER_COUNT as small as possible!
