@@ -8,6 +8,7 @@ You have quite a few options to tweak the performance for your individual case. 
 - I2S_BUFFER_COUNT
 
 Please note that increasing the values might improve if the audio is breaking up. Reducing the values is reducing the delays!  
+The i2s buffer definition can also be changed programmatically in your sketch when you define your [i2s config](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_i2_s_config.html). 
 
 ## StreamCopy
 
