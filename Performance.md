@@ -38,7 +38,6 @@ The following parameters are also relevant:
 ```
 #define URL_STREAM_CORE 0
 #define URL_STREAM_PRIORITY 2
-#define URL_STREAM_BUFFER_COUNT 10
 #define STACK_SIZE 30000
 #define URL_CLIENT_TIMEOUT 60000;
 #define URL_HANDSHAKE_TIMEOUT 120000
