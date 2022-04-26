@@ -20,8 +20,8 @@ StreamCopy(Print &to, Stream &from, int buffer_size=DEFAULT_BUFFER_SIZE);
 
 ## AudioPlayer
 
-When you define the AudioSourceSdFat you can define the speed in MHz in the constructor:
-
+When you define the AudioSourceSdFat you can define the SPI speed in MHz in the constructor:
+I 
 ```
 AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int chipSelect = PIN_CS, int speedMHz = 2);
 ```
