@@ -27,9 +27,20 @@ AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int 
 ```
 
 ## URLStream
-The URLStream uses it's own buffer to store the received (encoded) data. It is defined by
+The following is valid for the ESP32 only. If the USE_URLSTREAM_TASK is defined in AudioConfig.h, then URLStream uses it's own task and buffer to store the received (encoded) data which is defined by
 
 - DEFAULT_BUFFER_SIZE,
 - URL_STREAM_BUFFER_COUNT
 
 In this case it is advisable to increase the URL_STREAM_BUFFER_COUNT and e.g. keep the I2S_BUFFER_COUNT as small as possible!
+
+The following parameters are also relevant:
+```
+#define URL_STREAM_CORE 0
+#define URL_STREAM_PRIORITY 2
+#define URL_STREAM_BUFFER_COUNT 10
+#define STACK_SIZE 30000
+#define URL_CLIENT_TIMEOUT 60000;
+#define URL_HANDSHAKE_TIMEOUT 120000
+```
+
