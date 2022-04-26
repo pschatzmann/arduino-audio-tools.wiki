@@ -27,7 +27,7 @@ AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int 
 ```
 
 ## URLStream
-The URLStream uses it's own buffer to store the receviced (decoded) data. It is defined by
+The URLStream uses it's own buffer to store the received (decoded) data. It is defined by
 
 - DEFAULT_BUFFER_SIZE,
 - URL_STREAM_BUFFER_COUNT
