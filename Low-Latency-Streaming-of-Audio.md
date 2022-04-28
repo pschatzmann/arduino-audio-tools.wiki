@@ -54,7 +54,7 @@ When I was doing my tests, I first noticed that some audio data gets lost on the
 
 I was measuring 33000 to 37000 bytes per second which gives __16500 samples/second in mono__ and  8250 samples per second in stereo. This is good enough for some basic audio but insufficient for HIFI music. 
 
-So the conclusion here is as well, that we should use a __low latency codec which is compressing audio__. So in my [next blog](https://www.pschatzmann.ch/home/2022/04/28/arduino-low-latency-streaming-of-audio-data-codecs/) we start to have a look at potential codecs.
+So the conclusion here is as well, that we should use a __low latency codec which is compressing audio__. 
 
 ## CODECS
 
