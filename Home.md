@@ -7,7 +7,7 @@
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
 - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
-- [Audio Encoding and Decoding](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
+- [Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
 - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
 - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
 - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
