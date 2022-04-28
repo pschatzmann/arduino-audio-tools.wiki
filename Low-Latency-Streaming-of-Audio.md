@@ -66,6 +66,14 @@ I started to __collect some promising low-complexity codecs__ and converted them
 - [lc3](https://github.com/pschatzmann/arduino-liblc3)
 - [aptx](https://github.com/pschatzmann/arduino-libopenaptx)
 
-As a the next step I will need to provide some nice integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools)...
+### Example Sketches
 
+Information on [how to use the codecs can be found in the wiki](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio). Examples using e.g the aptx codec will look as follows:
+
+- [communication-codec-espnow-send](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-send/communication-codec-espnow-send.ino)
+- [communication-codec-espnow-receive_measure](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-receive_measure/communication-codec-espnow-receive_measure.ino)
+- [communication-codec-espnow-receive](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-receive/communication-codec-espnow-receive.ino)
+- [communication-codec-espnow-send](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-send/communication-codec-espnow-send.ino)
+- [communication-codec-espnow-receive_measure](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-receive_measure/communication-codec-espnow-receive_measure.ino)
+- [communication-codec-espnow-receive](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-receive/communication-codec-espnow-receive.ino)
  
