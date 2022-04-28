@@ -68,7 +68,7 @@ I started to __collect some promising low-complexity codecs__ and converted them
 
 ### Example Sketches
 
-Information on [how to use the codecs can be found in the wiki](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio). Examples using e.g the aptx codec will look as follows:
+Detailed Information on [how to use the codecs can be found in the wiki](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio). Examples using e.g the aptx codec will look as follows:
 
 - [communication-codec-espnow-send](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-send/communication-codec-espnow-send.ino)
 - [communication-codec-espnow-receive_measure](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/communication-codec-espnow-receive_measure/communication-codec-espnow-receive_measure.ino)
