@@ -48,8 +48,6 @@ void loop(){
 }
 
 ```
-## Volume Control
-[see Volume Control](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
 
 # Encoding
 
