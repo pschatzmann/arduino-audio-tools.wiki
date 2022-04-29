@@ -19,19 +19,6 @@ If we define a stride, we move ahead in steps as follows
 
 As you can see in the image above the last length-stride samples are reprocessed with each step.
 
-## Window Functions
-FFT windows reduce the effects of leakage but can not eliminate leakage entirely. In effect, they only change the shape of the leakage. In addition, each type of window affects the spectrum in a slightly different way. For further details, I recommend to consult [Wikipedia](https://en.wikipedia.org/wiki/Window_function). We support the the following [Window Functions](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_window_function.html), but you can easily add your own subclasses. If you have enough memory, I recommend that you use the buffered implementation:
-
-```
-RealFFT fft;
-auto cfg = fft.defaultConfig();
-// buffered
-cfg.window_function = new BufferedWindow(new Hamming());
-// not buffered
-cfg.window_function = new Hamming();
-```
-
-
 
 ## RealFFT
 
@@ -52,4 +39,18 @@ An [example can be found on Github](https://github.com/pschatzmann/arduino-audio
 Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) which you will need to __install separately__.
 Just replace the ```#include "AudioLibs/AudioRealFFT.h"``` with ```#include "AudioLibs/AudioKissFFT.h"``` and the ```AudioRealFFT``` class with the ```AudioKissFFT```  in your sketch. 
 In the default settings it uses int16 data types, but I did not notice any performance advantage on a ESP32.
+
+## Window Functions
+FFT windows reduce the effects of leakage but can not eliminate leakage entirely. In effect, they only change the shape of the leakage. In addition, each type of window affects the spectrum in a slightly different way. For further details, I recommend to consult [Wikipedia](https://en.wikipedia.org/wiki/Window_function). We support the the following [Window Functions](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_window_function.html), but you can easily add your own subclasses. If you have enough memory, I recommend that you use the buffered implementation:
+
+```
+RealFFT fft;
+auto cfg = fft.defaultConfig();
+// buffered
+cfg.window_function = new BufferedWindow(new Hamming());
+// not buffered
+cfg.window_function = new Hamming();
+```
+
+
 
