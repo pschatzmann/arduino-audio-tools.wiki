@@ -27,9 +27,9 @@ You start the processing by calling the begin method which is expecting [configu
 
 In order to determine the result 
 
-- we can use the result() method which provides the best [AudioFFTResult](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_result.html) or 
-- if we want to get the N best values we can call the resultArray() method to which we pass an array of AudioFFTResult.
-- The magnitudes() method returns the array of all magnitudes and has the length that can be determinded by the size() method.
+- we can use the __result()__ method which provides the best [AudioFFTResult](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_result.html) or 
+- if we want to get the N best values we can call the __resultArray()__ method to which we pass an array of AudioFFTResult.
+- The __magnitudes()__ method returns the array of all magnitudes and has the length that can be determinded by the size() method.
 
 The __AudioFFTResult__ contains
 
