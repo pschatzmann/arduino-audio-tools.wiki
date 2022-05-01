@@ -102,5 +102,7 @@ Project  | Class           | Include                     | Function     | Format
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Encoding | MP3 |
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC |  
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC |  
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | SBCDecoder | AudioCodecs/CodecLC3.h | Decoding | LC3 |  
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | SBCEncoder | AudioCodecs/CodecLC3.h | Encoding | LC3 |  
 
 
