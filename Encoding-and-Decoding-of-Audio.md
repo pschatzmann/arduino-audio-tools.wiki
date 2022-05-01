@@ -12,6 +12,7 @@ I started to collect the relevant libraries and in order to make things simple t
 - [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac) A __AAC Encoder and Decoder__ from the Frauenhofer Institute
 - [libmad](https://github.com/pschatzmann/arduino-libmad) A open source __MP3 Decoder__ from Underbit
 - [liblame](https://github.com/pschatzmann/arduino-liblame) A open source __MP3 Encoder__ uing [LAME](https://lame.sourceforge.io/about.php)
+- etc
 
 All these projects can be used as __Arduino Libraries__, but they compile and work also __outside of Arduino with the help of cmake__.
 
