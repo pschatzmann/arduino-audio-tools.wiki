@@ -24,7 +24,12 @@ As you can see in the image above the last length-stride samples are reprocessed
 
 In our framework we can use the [AudioRealFFT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_real_f_f_t.html) class as copy destination. 
 You start the processing by calling the begin method which is expecting [configuration information](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_config.html) where we define the __length__ and __stride__. We also need to provide the regular __audio parameters__ (channels, sample_rate, bits_per_sample). Finally we can define a __callback method__ which will be called when we get a new result. 
-In order to determine the result we can use the result() method which provides the best [AudioFFTResult](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_result.html) or if we want to get the N best values we can call the resultArray() method to which we pass an array of AudioFFTResult.
+
+In order to determine the result 
+
+- we can use the result() method which provides the best [AudioFFTResult](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_result.html) or 
+- if we want to get the N best values we can call the resultArray() method to which we pass an array of AudioFFTResult.
+- The magnitudes() method returns the array of all magnitudes and has the length that can be determinded by the size() method.
 
 The __AudioFFTResult__ contains
 
