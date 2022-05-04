@@ -43,6 +43,7 @@ An [example can be found on Github](https://github.com/pschatzmann/arduino-audio
 ## Other FFT Implementation
 
 Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) or [esp32-fft](https://github.com/pschatzmann/esp32-fft) which you will need to __install separately__:
+
 -----------------------------------------------
 | Include                   | Class Name
 |---------------------------|------------------
