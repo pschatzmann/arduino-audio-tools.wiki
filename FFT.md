@@ -40,11 +40,15 @@ The __AudioFFTResult__ contains
 
 An [example can be found on Github](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-audiokit-fft/streams-audiokit-fft.ino)
 
-## KissFFT
+## Other FFT Implementation
 
-Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) which you will need to __install separately__.
-Just replace the ```#include "AudioLibs/AudioRealFFT.h"``` with ```#include "AudioLibs/AudioKissFFT.h"``` and the ```AudioRealFFT``` class with the ```AudioKissFFT```  in your sketch. 
-In the default settings it uses int16 data types, but I did not notice any performance advantage on a ESP32.
+Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) or [esp32-fft](https://github.com/pschatzmann/esp32-fft) which you will need to __install separately__:
+-----------------------------------------------
+| Include                   | Class Name
+|---------------------------|------------------
+| AudioLibs/AudioRealFFT.h  | AudioRealFFT
+| AudioLibs/AudioESP32FFT.h | AudioESP32FFT
+
 
 ## Window Functions
 FFT windows reduce the effects of leakage but can not eliminate leakage entirely. In effect, they only change the shape of the leakage. In addition, each type of window affects the spectrum in a slightly different way. For further details, I recommend to consult [Wikipedia](https://en.wikipedia.org/wiki/Window_function). We support the the following [Window Functions](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_window_function.html), but you can easily add your own subclasses. If you have enough memory, I recommend that you use the buffered implementation:
