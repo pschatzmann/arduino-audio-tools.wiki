@@ -42,13 +42,13 @@ An [example can be found on Github](https://github.com/pschatzmann/arduino-audio
 
 ## Other FFT Implementation
 
-Alternatively you can use the [KissFFT Library](https://github.com/pschatzmann/kissfft) or [esp32-fft](https://github.com/pschatzmann/esp32-fft) which you will need to __install separately__:
+Alternatively you can use the __KissFFT__ or __ESP32-FFT__ which you will need to __install separately__:
 
 -----------------------------------------------
-| Include                   | Class Name
-|---------------------------|------------------
-| AudioLibs/AudioRealFFT.h  | AudioRealFFT
-| AudioLibs/AudioESP32FFT.h | AudioESP32FFT
+| URL       |Include         | Class Name
+|-----------|----------------|------------------
+| [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioRealFFT.h  | AudioRealFFT
+| [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
 
 
 ## Window Functions
