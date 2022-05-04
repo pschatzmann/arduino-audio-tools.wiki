@@ -40,16 +40,6 @@ The __AudioFFTResult__ contains
 
 An [example can be found on Github](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-audiokit-fft/streams-audiokit-fft.ino)
 
-## Other FFT Implementation
-
-Alternatively you can use the __KissFFT__ or __ESP32-FFT__ which you will need to __install separately__:
-
------------------------------------------------
-| URL       |Include         | Class Name
-|-----------|----------------|------------------
-| [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioRealFFT.h  | AudioRealFFT
-| [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
-
 
 ## Window Functions
 FFT windows reduce the effects of leakage but can not eliminate leakage entirely. In effect, they only change the shape of the leakage. In addition, each type of window affects the spectrum in a slightly different way. For further details, I recommend to consult [Wikipedia](https://en.wikipedia.org/wiki/Window_function). We support the the following [Window Functions](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_window_function.html), but you can easily add your own subclasses. If you have enough memory, I recommend that you use the buffered implementation:
@@ -63,5 +53,15 @@ cfg.window_function = new BufferedWindow(new Hamming());
 cfg.window_function = new Hamming();
 ```
 
+## Other FFT Implementation
 
+Alternatively you can use the __KissFFT__ or __ESP32-FFT__ which you will need to __install separately__:
+
+-----------------------------------------------
+| URL       |Include         | Class Name
+|-----------|----------------|------------------
+| [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioRealFFT.h  | AudioRealFFT
+| [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
+
+Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
 
