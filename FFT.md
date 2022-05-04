@@ -1,4 +1,4 @@
-The Fast Fourier Transform (FFT) is a mathematical operation that changes the domain (x-axis) of a signal from time to frequency. This is particularly useful for determining the frequency of a signal or for decomposing a signal consisting of multiple frequencies. In other words: you feed an audio signal and get the frequencies and the corresponding strength as a result. That's very handy e.g. if you want to determine the related musical notes that are played.
+The Fast Fourier Transform (FFT) is a mathematical operation that changes the domain (x-axis) of a signal from time to frequency. This is particularly useful for determining the frequency of a signal or for decomposing a signal consisting of multiple frequencies. In other words: you feed an audio signal and get the __frequencies__ and the corresponding __strength as a result__. That's very handy e.g. if you want to determine the related musical notes that are played.
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/04/FFT-Time-Frequency-View-540-300x210.png" alt="" width="300" height="210" class="alignnone size-medium wp-image-4614" />
 
