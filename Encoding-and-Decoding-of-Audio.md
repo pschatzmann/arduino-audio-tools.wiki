@@ -104,5 +104,5 @@ Project  | Class           | Include                     | Function     | Format
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC |  
 [liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 |  
 [liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Encoder | AudioCodecs/CodecLC3.h | Encoding | LC3 |  
-33
+
 
