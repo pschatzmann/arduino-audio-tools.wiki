@@ -2,7 +2,7 @@
 
 ## Compressed Audio 
 
-Unfortunately the available memory on Microcontrollers is quite restricted and we do not get very far by storing a (uncompressed) WAV file e.g. in program/flesh memory, so I started to look into __compressed audio formats__.
+Unfortunately the available memory on Microcontrollers is quite restricted and we do not get very far by __storing__ a (uncompressed) WAV file e.g. in program/flesh memory, so I started to look into __compressed audio formats__. Codecs are also important if you need to __transmit audio__ data at a high sampling rate over a line with limited capacity.
 
 On the desktop we can use the [FFmpeg project](https://www.ffmpeg.org/) which comes with a rich set of functionality. Unfortunately the situation is much more fragmented for Microcontrollers.
 
@@ -13,8 +13,6 @@ I started to collect the relevant libraries and in order to make things simple t
 - [libmad](https://github.com/pschatzmann/arduino-libmad) A open source __MP3 Decoder__ from Underbit
 - [liblame](https://github.com/pschatzmann/arduino-liblame) A open source __MP3 Encoder__ uing [LAME](https://lame.sourceforge.io/about.php)
 - etc
-
-Codecs are also important if you need to transmit audio data at a high sampling rate over a line with limited capacity.
 
 All these projects can be used as __Arduino Libraries__, but they compile and work also __outside of Arduino with the help of cmake__.
 
