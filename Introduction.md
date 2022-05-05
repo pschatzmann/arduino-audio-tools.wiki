@@ -5,7 +5,7 @@
 
 
 ## Audio Data
-Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate around 0.  
+Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate around 0. This audio format is usually called PCM or RAW. 
 ![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/serial_plotter.png)
 
 
