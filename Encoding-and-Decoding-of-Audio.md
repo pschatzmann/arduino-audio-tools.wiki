@@ -2,7 +2,7 @@
 
 ## Compressed Audio 
 
-Unfortunately the available memory on Microcontrollers is quite restricted and we do not get very far by __storing__ a (uncompressed) WAV file e.g. in program/flesh memory, so I started to look into __compressed audio formats__: The compression and uncompression can be done with the help of __Codecs__. Codecs are also important if you need to __transmit audio__ data at a high sampling rate over a line with limited capacity.
+Unfortunately the available memory on Microcontrollers is quite restricted and we do not get very far by __storing__ a (uncompressed) WAV file e.g. in program/flesh memory, so I started to look into __compressed audio formats__: The compression and decompression can be done with the help of __Codecs__. Codecs are also important if you need to __transmit audio__ data at a high sampling rate over a line with limited capacity.
 
 On the desktop we can use the [FFmpeg project](https://www.ffmpeg.org/) which comes with a rich set of functionality. Unfortunately the situation is much more fragmented for Microcontrollers.
 
