@@ -14,6 +14,8 @@ I started to collect the relevant libraries and in order to make things simple t
 - [liblame](https://github.com/pschatzmann/arduino-liblame) A open source __MP3 Encoder__ uing [LAME](https://lame.sourceforge.io/about.php)
 - etc
 
+Codecs are also important if you need to transmit audio data at a high sampling rate over a line with limited capacity.
+
 All these projects can be used as __Arduino Libraries__, but they compile and work also __outside of Arduino with the help of cmake__.
 
 ## Decoding 
