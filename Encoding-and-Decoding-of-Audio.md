@@ -98,6 +98,8 @@ Project  | Class           | Include                     | Function     | Format
 ---------|-----------------|-----------------------------|--------------|--------|
 -| Decoder8Bit | AudioCodecs/Codec8Bit.h | Decoding | PCM |
 -| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM |
+-| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV |
+-| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV |
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC |
 [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding, Decoding | AAC |
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
