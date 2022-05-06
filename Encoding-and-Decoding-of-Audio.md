@@ -8,7 +8,7 @@ On the desktop we can use the [FFmpeg project](https://www.ffmpeg.org/) which co
 
 I started to collect the relevant libraries and in order to make things simple to use I also added __a simple C++ API__ on top of the available libraries:
 
-# Supported Codecs
+## Supported Codecs
 
 Project  | Class           | Include                     | Function     | Format |
 ---------|-----------------|-----------------------------|--------------|--------|
@@ -63,7 +63,7 @@ void loop(){
 
 ```
 
-# Encoding
+## Encoding
 
 The encoding of audio data to a different format is also done with the help of the [EncodedAudioStream class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html). The only difference (to the decoding examples) is that we pass an [Encoder](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_encoder.html) as argument. 
 
