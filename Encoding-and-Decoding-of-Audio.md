@@ -8,13 +8,26 @@ On the desktop we can use the [FFmpeg project](https://www.ffmpeg.org/) which co
 
 I started to collect the relevant libraries and in order to make things simple to use I also added __a simple C++ API__ on top of the available libraries:
 
-- [libhelix](https://github.com/pschatzmann/arduino-libhelix) A __MP3 and AAC Decoder__ from Realnetworks
-- [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac) A __AAC Encoder and Decoder__ from the Frauenhofer Institute
-- [libmad](https://github.com/pschatzmann/arduino-libmad) A open source __MP3 Decoder__ from Underbit
-- [liblame](https://github.com/pschatzmann/arduino-liblame) A open source __MP3 Encoder__ uing [LAME](https://lame.sourceforge.io/about.php)
-- etc
+# Supported Codecs
 
-All these projects can be used as __Arduino Libraries__, but they compile and work also __outside of Arduino with the help of cmake__.
+Project  | Class           | Include                     | Function     | Format |
+---------|-----------------|-----------------------------|--------------|--------|
+-| Decoder8Bit | AudioCodecs/Codec8Bit.h | Decoding | PCM |
+-| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM |
+-| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV |
+-| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV |
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC |
+[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding, Decoding | AAC |
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
+[libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Encoding | MP3 |
+[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC |  
+[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC |  
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 |  
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Encoder | AudioCodecs/CodecLC3.h | Encoding | LC3 |  
+[liblopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus |  
+[liblopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus |  
+
+
 
 ## Decoding 
 
@@ -91,24 +104,4 @@ void loop(){
 }
 ```
 We create an input stream which is based on some sound generator. In the out_stream we indicate the final output stream (which is a file in the example) and the encoder that is used when the data is written.
-
-# Supported Codecs
-
-Project  | Class           | Include                     | Function     | Format |
----------|-----------------|-----------------------------|--------------|--------|
--| Decoder8Bit | AudioCodecs/Codec8Bit.h | Decoding | PCM |
--| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM |
--| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV |
--| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV |
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC |
-[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding, Decoding | AAC |
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
-[libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Encoding | MP3 |
-[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC |  
-[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC |  
-[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 |  
-[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Encoder | AudioCodecs/CodecLC3.h | Encoding | LC3 |  
-[liblopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus |  
-[liblopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus |  
-
 
