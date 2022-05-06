@@ -43,7 +43,7 @@ using namespace audio_tools;
 
 MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
 I2SStream i2s; // final output of decoded stream
-EncodedAudioStream dec(new i2s, new MP3DecoderHelix()); // Decoding stream
+EncodedAudioStream dec(&i2s, new MP3DecoderHelix()); // Decoding stream
 StreamCopy copier(dec, mp3); // copy in to out
 
 void setup(){
