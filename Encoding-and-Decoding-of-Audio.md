@@ -30,6 +30,8 @@ Project  | Class           | Include                     | Function     | Format
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus |  
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM |  
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM |  
+[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Decoder | AudioCodecs/CodecG722.h | Decoding | G.722 |  
+[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Encoder | AudioCodecs/CodecG722.h | Encoding | G.722 |  
 
 
 ## Decoding 
