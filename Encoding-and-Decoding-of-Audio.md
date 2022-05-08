@@ -16,9 +16,9 @@ Project  | Class           | Include                     | Function     | Format
 -| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM |
 -| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV |
 -| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV |
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC |
 [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding, Decoding | AAC |
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Encoding | MP3 |
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC |  
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC |  
