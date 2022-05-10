@@ -67,6 +67,7 @@ void loop(){
 }
 
 ```
+The above stream is implementing the following flow: _mp3 MemoryStream -copy-> EncodedAudioStream -> I2SStream_
 
 ## Encoding
 
