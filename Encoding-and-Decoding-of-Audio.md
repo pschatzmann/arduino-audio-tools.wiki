@@ -19,7 +19,8 @@ Project  | Class           | Include                     | Function     | Format
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC |
 [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding, Decoding | AAC |
-[libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Encoding | MP3 |
+[libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 |
+[minimp3](https://github.com/pschatzmann/arduino-minimp3)   | MP3DecoderMini  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 |
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC |  
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC |  
 [liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 |  
