@@ -38,6 +38,8 @@ Project  | Class           | Include                     | Function     | Format
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM |  
 [libg722](https://github.com/pschatzmann/arduino-libg722) | G722Decoder | AudioCodecs/CodecG722.h | Decoding | G.722 |  
 [libg722](https://github.com/pschatzmann/arduino-libg722) | G722Encoder | AudioCodecs/CodecG722.h | Encoding | G.722 |  
+[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Decoder | AudioCodecs/CodecCodec2.h | Decoding | Codec2 |  
+[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 |  
 
 
 ## Decoding 
