@@ -28,6 +28,8 @@ Project  | Class           | Include                     | Function     | Format
 [liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Encoder | AudioCodecs/CodecLC3.h | Encoding | LC3 |  
 [libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXDecoder | AudioCodecs/CodecAPTX.h | Decoding | APTX |  
 [libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXEncoder | AudioCodecs/CodecAPTX.h | Encoding | APTX |  
+[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACDecoder | AudioCodecs/CodecFLAC.h | Decoding | FLAC |  
+[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACEncoder | AudioCodecs/CodecFLAC.h | Encoding | FLAC |  
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus |  
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus |  
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM |  
