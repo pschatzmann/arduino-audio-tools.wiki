@@ -52,8 +52,6 @@ I am also providing an integration into my [Arduino Audio Tools](https://github.
 #include "AudioCodecs/CodecMP3Helix.h"
 #include "BabyElephantWalk60_mp3.h"
 
-using namespace audio_tools;  
-
 MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
 I2SStream i2s; // final output of decoded stream
 EncodedAudioStream dec(&i2s, new MP3DecoderHelix()); // Decoding stream
