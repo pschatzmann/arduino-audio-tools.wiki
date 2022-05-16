@@ -60,9 +60,7 @@ StreamCopy copier(dec, mp3); // copy in to out
 void setup(){
   Serial.begin(115200);
 
-  dec.setNotifyAudioChange(i2s);
   dec.begin();
-
   i2s.begin();
 }
 
