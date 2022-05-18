@@ -73,6 +73,41 @@ void loop(){
 
 ```
 The above stream is implementing the following flow: _mp3 MemoryStream -copy-> EncodedAudioStream -> I2SStream_
+This method is used by most codecs.
+
+## Streaming Decoding
+
+__Ogg and Vorbis__ are using an alternative methods which is pulling the data directly from an input stream:
+
+```
+#include "AudioTools.h"
+#include "AudioCodecs/CodecVorbis.h"
+
+const char* ssid = "ssid";
+const char* pwd = "password";
+URLStream url(ssid, pwd);
+VorbisDecoder dec;
+I2SStream i2s;
+
+void setup() {
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+
+  i2s.begin(i2s.defaultConfig(TX_MODE));
+
+  url.begin("http://marmalade.scenesat.com:8086/bitjam.ogg","application/ogg");
+  dec.setInputStream(url);
+  dec.setOutputStream(i2s);
+  dec.begin();
+}
+
+void loop() {
+  dec.copy();
+}
+
+```
+
+
 
 ## Encoding
 
