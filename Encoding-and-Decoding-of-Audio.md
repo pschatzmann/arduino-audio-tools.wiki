@@ -20,6 +20,7 @@ Project  | Class           | Include                     | Function     | Format
 -| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV |
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC |
+[libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis |
 [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding, Decoding | AAC |
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 |
 [liblame](https://github.com/pschatzmann/arduino-liblame)   | MP3EncoderLAME   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 |
