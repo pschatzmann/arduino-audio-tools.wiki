@@ -79,6 +79,8 @@ This method is used by most codecs.
 
 __Ogg and Vorbis__ are using an alternative methods which is pulling the data directly from an input stream:
 
+- [StreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_streaming_decoder.html)
+
 ```
 #include "AudioTools.h"
 #include "AudioCodecs/CodecVorbis.h"
