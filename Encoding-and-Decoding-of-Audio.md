@@ -12,35 +12,35 @@ I started to collect the relevant libraries and in order to make things simple t
 
 ## Supported Codecs
 
-Project  | Class           | Include                     | Function     | Format |
----------|-----------------|-----------------------------|--------------|--------|
--| Decoder8Bit | AudioCodecs/Codec8Bit.h | Decoding | PCM |
--| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM |
--| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV |
--| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV |
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | 
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC |
-[libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis |
-[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACEncoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC |
-[libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 |
-[liblame](https://github.com/pschatzmann/arduino-liblame)   | MP3EncoderLAME   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 |
-[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACDecoder | AudioCodecs/CodecFLAC.h | Decoding | FLAC |  
-[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACEncoder | AudioCodecs/CodecFLAC.h | Encoding | FLAC |  
-[minimp3](https://github.com/pschatzmann/arduino-minimp3)   | MP3DecoderMini  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 |
-[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC |  
-[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC |  
-[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 |  
-[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Encoder | AudioCodecs/CodecLC3.h | Encoding | LC3 |  
-[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXDecoder | AudioCodecs/CodecAPTX.h | Decoding | APTX |  
-[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXEncoder | AudioCodecs/CodecAPTX.h | Encoding | APTX |  
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus |  
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus |  
-[libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM |  
-[libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM |  
-[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Decoder | AudioCodecs/CodecG722.h | Decoding | G.722 |  
-[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Encoder | AudioCodecs/CodecG722.h | Encoding | G.722 |  
-[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Decoder | AudioCodecs/CodecCodec2.h | Decoding | Codec2 |  
-[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 |  
+Project  | Class           | Include                     | Function     | Format | Application |
+---------|-----------------|-----------------------------|--------------|--------|-------------|
+-| Decoder8Bit | AudioCodecs/Codec8Bit.h | Decoding | PCM | Audio
+-| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM | Audio
+-| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
+-| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
+[libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
+[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACEncoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
+[libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
+[liblame](https://github.com/pschatzmann/arduino-liblame)   | MP3EncoderLAME   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 | Audio
+[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACDecoder | AudioCodecs/CodecFLAC.h | Decoding | FLAC | Audio 
+[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACEncoder | AudioCodecs/CodecFLAC.h | Encoding | FLAC | Audio  
+[minimp3](https://github.com/pschatzmann/arduino-minimp3)   | MP3DecoderMini  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 | Audio
+[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC | Audio 
+[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC | Audio 
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 | Audio 
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Encoder | AudioCodecs/CodecLC3.h | Encoding | LC3 | Audio 
+[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXDecoder | AudioCodecs/CodecAPTX.h | Decoding | APTX | Audio 
+[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXEncoder | AudioCodecs/CodecAPTX.h | Encoding | APTX | Audio 
+[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus | Audio  
+[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus | Audio 
+[libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM | Speech 
+[libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM | Speech 
+[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Decoder | AudioCodecs/CodecG722.h | Decoding | G.722 | Speech 
+[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Encoder | AudioCodecs/CodecG722.h | Encoding | G.722 | Speech 
+[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Decoder | AudioCodecs/CodecCodec2.h | Decoding | Codec2 | Speech 
+[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
 
 
 ## Decoding 
