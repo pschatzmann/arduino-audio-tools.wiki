@@ -18,12 +18,12 @@ Project  | Class           | Include                     | Function     | Format
 -| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM | Audio
 -| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
 -| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
-[libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
-[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACEncoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
 [liblame](https://github.com/pschatzmann/arduino-liblame)   | MP3EncoderLAME   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 | Audio
+[libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
+[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACEncoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
 [libflac](https://github.com/pschatzmann/arduino-libflac) | FLACDecoder | AudioCodecs/CodecFLAC.h | Decoding | FLAC | Audio 
 [libflac](https://github.com/pschatzmann/arduino-libflac) | FLACEncoder | AudioCodecs/CodecFLAC.h | Encoding | FLAC | Audio  
 [minimp3](https://github.com/pschatzmann/arduino-minimp3)   | MP3DecoderMini  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 | Audio
