@@ -6,8 +6,8 @@ We use Faust to generate a C++ file that we can include in our Arduino sketch.
 
 The following scenarios are supported:
 
-- Faust generates output sound (see noise example)
-- Faust uses input sound to generate the output result (see guitarix example)
+- Faust generates output sound (see the [noise example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust/streams-faust_noise-i2s))
+- Faust uses input sound to generate the output result (see the [guitarix example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust/streams-i2s-faust_guitarix-i2s))
 
 
 ## Using the Online WEB IDE
