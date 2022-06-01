@@ -30,7 +30,7 @@ faust filename.dsp -o filename.h
 
 ## ESP32 and PSRAM
 
-The RAM of the microcontrollers is limited and Faust sometimes generates code which does not fit into the available RAM. The ESP32 AudioKit and ESP32 WROVER modules have PSRAM that can be used. In order to use PRSAM we need to use the memory manager. An example how to do this can be found in streams-faust_flute_i2s!
+The RAM of the microcontrollers is limited and Faust sometimes generates code which does not fit into the available RAM. The ESP32 AudioKit and ESP32 WROVER modules have __PSRAM__ that can be used instead. In order to use PSRAM we need to use the memory manager. An example how to do this can be found in streams-faust_flute_i2s!
 
 In this case we need to use the -mem option when we compile the sketch to cpp code:
 
