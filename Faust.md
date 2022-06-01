@@ -11,11 +11,11 @@ The following scenarios are supported:
 ## Using the Online WEB IDE
 
 - Open the [web IDE](https://faustide.grame.fr/) and write or load your Faust Program.
-- Click on the Export (the one with the Truck!)
-- In Platform select source
-- In Architecture select cplusplus
-- Click on Compile
-- Clock on Download
+- Click on the __Export__ button (the one with the Truck!)
+- In Platform select __source__
+- In Architecture select __cplusplus__
+- Click on __Compile__
+- Clock on __Download__
 - Rename the generated cpp file to .h and move it to the Arduino Sketch Directory
 
 
