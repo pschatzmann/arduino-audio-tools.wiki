@@ -13,7 +13,7 @@ The following scenarios are supported:
 ## Using the Online WEB IDE
 
 - Open the [web IDE](https://faustide.grame.fr/) and write or load your Faust Program.
-- Clock on the Export (the one with the Truck!)
+- Click on the Export (the one with the Truck!)
 - In Platform select source
 - In Architecture select cplusplus
 - Click on Compile
