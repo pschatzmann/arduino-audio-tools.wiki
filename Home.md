@@ -15,6 +15,7 @@
 - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
 - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
 - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
+- [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust)
 - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
