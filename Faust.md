@@ -23,7 +23,7 @@ The following scenarios are supported:
 
 You can generate the C++ code with the help of the command line.
 - Install the Faust Compiler (https://faust.grame.fr/downloads/
-- Now you can compile a dsp file to a h file with
+- Now you can compile a dsp file into a h file with
 ```
 faust filename.dsp -o filename.h
 ```
