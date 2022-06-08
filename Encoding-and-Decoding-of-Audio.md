@@ -37,8 +37,8 @@ Project  | Class           | Include                     | Function     | Format
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus | Audio 
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM | Speech 
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM | Speech 
-[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Decoder | AudioCodecs/CodecG722.h | Decoding | G.722 | Speech 
-[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Encoder | AudioCodecs/CodecG722.h | Encoding | G.722 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G721Decoder | AudioCodecs/CodecG7xx.h | Decoding | G.721 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G721Encoder | AudioCodecs/CodecG7xx.h | Encoding | G.721 | Speech 
 [codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Decoder | AudioCodecs/CodecCodec2.h | Decoding | Codec2 | Speech 
 [codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
 
