@@ -67,8 +67,8 @@ void loop(){
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
-uint8_t from_channels = 1;                                           // The stream will have 2 channels 
-uint8_t to_channels = 2;                                             // The stream will have 2 channels 
+uint8_t from_channels = 1;                                           
+uint8_t to_channels = 2;                                             
 SineWaveGenerator<int16_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
@@ -97,8 +97,8 @@ void loop(){
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
-uint8_t from_channels = 2;                                           // The stream will have 2 channels 
-uint8_t to_channels = 1;                                             // The stream will have 2 channels 
+uint8_t from_channels = 2;                                          
+uint8_t to_channels = 1;                                             
 SineWaveGenerator<int16_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
@@ -131,25 +131,22 @@ We can also reduce the number of channels by using a __ChannelReducer__ Converte
 #include "AudioLibs/PortAudioStream.h"
 
 uint16_t sample_rate=44100;
-uint8_t channels = 2;                                             // The stream will have 2 channels 
-SineWaveGenerator<int16_t> sine_wave(32000);                                           // subclass of SoundGenerator with max amplitude of 32000
-GeneratedSoundStream<int16_t> in_stream(sine_wave);                   // Stream generated from sine wave
-PortAudioStream out;                                              // Output to Desktop
+uint8_t from_channels = 2;                                          
+uint8_t to_channels = 1;                                             
+SineWaveGenerator<int16_t> sine_wave(32000);                      // subclass of SoundGenerator with max amplitude of
+GeneratedSoundStream<int16_t> in_stream(sine_wave);               // Stream generated from sine wave
+CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
 StreamCopy copier(out, in_stream);                                // copies sound to out
-ChannelReducer<int16_t> reducer(channels,1);
+ChannelReducer<int16_t> reducer(from_channels,to_channels);
 
 void setup(){
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Info);  
 
-  sine_wave.begin(channels, sample_rate, N_B4);
+  sine_wave.begin(from_channels, sample_rate, N_B4);
   in_stream.begin();
   
-  auto cfg1 = out.defaultConfig();
-  cfg1.sample_rate = sample_rate;
-  cfg1.channels = channels;
-  cfg1.bits_per_sample = 16;
-  out.begin(cfg1);
+  out.begin();
 }
 
 void loop(){
