@@ -1,7 +1,7 @@
 We can use the __ChannelFormatConverterStream__ class to convert the number of input and output channels: we just need to wrap the final input or output class in the constructor. This class is supporting both: the conversion on the __input__ and on the __output__ side. Here are examples for the different scenarios:
 
 ## Increasing Output Channels
-
+The input is providing 1 channel. We convert the data to 2 channels so that we can output to a stream with 2 channels.
 ```
 #include "AudioTools.h"
 
@@ -32,6 +32,7 @@ void loop(){
 ```
 
 ## Decreasing Output Channels
+The input is providing 2 channels. We convert the data to 1 channel so that we can output to a stream with 1 channels.
 
 ```
 #include "AudioTools.h"
@@ -63,6 +64,8 @@ void loop(){
 ```
 
 ## Increasing Input Channels
+The input is providing 1 channel. We convert the data to 2 channels so that we can copy to a stream with 2 channels.
+
 ```
 #include "AudioTools.h"
 
@@ -92,6 +95,7 @@ void loop(){
 
 ```
 ## Decreasing Input Channels
+The input is providing 2 channels. We convert the data to 1 channel so that we can copy to a stream with 1 channels.
 
 ```
 #include "AudioTools.h"
