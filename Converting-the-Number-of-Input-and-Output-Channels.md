@@ -122,7 +122,7 @@ void loop(){
 
 ```
 
-## Similar Logic - Converters
+## Alternative Logic: Using Converters
 
 We can also reduce the number of channels by using a __ChannelReducer__ Converters:
 ```
