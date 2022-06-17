@@ -1,4 +1,4 @@
-We can use the __ChannelFormatConverterStream__ class to convert the number of input and output channels. This class is supporting both: the conversion on the __input__ and on the __output__ side. Here are examples for the different scenarios:
+We can use the __ChannelFormatConverterStream__ class to convert the number of input and output channels: we just need to wrap the final input or output class in the constructor. This class is supporting both: the conversion on the __input__ and on the __output__ side. Here are examples for the different scenarios:
 
 ## Increasing Output Channels
 
