@@ -65,3 +65,5 @@ Alternatively you can use the __KissFFT__ or __ESP32-FFT__ which you will need t
 
 Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
 
+## Further Information
+see https://github.com/pschatzmann/arduino-audio-tools/issues/240
