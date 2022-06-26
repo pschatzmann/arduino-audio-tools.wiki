@@ -1,4 +1,4 @@
-We can use the __ChannelFormatConverterStream__ and the __ChannelFormatConverterStreamT__ class to convert the number of input and output channels: we just need to wrap the final input or output class in the constructor. The class ending with a T expects a type specification.
+We can use the __ChannelFormatConverterStream__ and the __ChannelFormatConverterStreamT__ class to convert the number of input and output channels: we just need to wrap the final input or output class in the constructor. The class ending with a T expects a type specification. Alternatively you can also use the more generic __FormatConverterStream__ which also supports the change of the bits_per_sample.
 These classes are supporting both: the conversion on the __input__ and on the __output__ side. Here are examples for the different scenarios:
 
 ## Increasing Output Channels
