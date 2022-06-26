@@ -11,7 +11,7 @@ uint8_t to_channels = 2;
 SineWaveGenerator<int16_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
-ChannelFormatConverterStream<int16_t> conv(out);
+ChannelFormatConverterStreamT<int16_t> conv(out);
 StreamCopy copier(conv, in_stream);                                  // copies sound to out
 
 void setup(){
@@ -43,7 +43,7 @@ uint8_t to_channels = 1;
 SineWaveGenerator<int16_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
-ChannelFormatConverterStream<int16_t> conv(out);
+ChannelFormatConverterStreamT<int16_t> conv(out);
 StreamCopy copier(conv, in_stream);                                  // copies sound to out
 
 void setup(){
@@ -75,7 +75,7 @@ uint8_t to_channels = 2;
 SineWaveGenerator<int16_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
-ChannelFormatConverterStream<int16_t> conv(in_stream);
+ChannelFormatConverterStreamT<int16_t> conv(in_stream);
 StreamCopy copier(out, conv);                                       // copies converted sound to out
 
 void setup(){
@@ -106,7 +106,7 @@ uint8_t to_channels = 1;
 SineWaveGenerator<int16_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
-ChannelFormatConverterStream<int16_t> conv(in_stream);
+ChannelFormatConverterStreamT<int16_t> conv(in_stream);
 StreamCopy copier(out, conv);                                       // copies converted sound to out
 
 void setup(){
