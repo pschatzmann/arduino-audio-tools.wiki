@@ -1,4 +1,5 @@
-We can use the __ChannelFormatConverterStream__ class to convert the number of input and output channels: we just need to wrap the final input or output class in the constructor. This class is supporting both: the conversion on the __input__ and on the __output__ side. Here are examples for the different scenarios:
+We can use the __ChannelFormatConverterStream__ and the __ChannelFormatConverterStreamT__ class to convert the number of input and output channels: we just need to wrap the final input or output class in the constructor. The class ending with a T expects a type specification.
+These classes are supporting both: the conversion on the __input__ and on the __output__ side. Here are examples for the different scenarios:
 
 ## Increasing Output Channels
 The input is providing 1 channel. We convert the data to 2 channels so that we can output to a stream with 2 channels.
