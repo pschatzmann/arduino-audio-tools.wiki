@@ -8,7 +8,7 @@ The framework uses the following default pins for I2S for the ESP32:
 - PIN_I2S_WS = 15
 - PIN_I2S_DATA_OUT = 22
 
-Please double check the actual settings in AudioConfig.h for your Processor. You can change these settings if you want to change the default pins for all your sketches. You can also change the pins in your sketch: 
+Please double check the actual settings in AudioConfig.h for your Processor. You can modify these settings if you want to change the default pins for all your sketches. You can also change the pins in your individual sketch: 
 
 ```
   auto config = i2sStream.defaultConfig(TX_MODE);
