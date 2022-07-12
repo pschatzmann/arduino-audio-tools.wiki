@@ -13,7 +13,7 @@ The framework uses the following default I2S pins for the ESP32:
 Please double check the actual settings in AudioConfig.h for your Processor. You can also change the pins in your sketch: 
 
 ```
-  auto config = i2sStream.defaultConfig(TX_MODE);
+  auto config = i2sStream.defaultConfig(RX_MODE);
   config.pin_bck = 14;
   config.pin_ws = 15;
   config.pin_data = 22;
