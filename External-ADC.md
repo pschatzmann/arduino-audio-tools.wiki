@@ -20,6 +20,18 @@ Please double check the actual settings in AudioConfig.h for your Processor. You
   i2sStream.begin(config);
 
 ```
+Some processors (the ESP32) support __input and output at the same time__. For this case you can use
+```
+  auto config = i2sStream.defaultConfig(RXTX_MODE);
+  config.pin_bck = 14;
+  config.pin_ws = 15;
+  config.pin_data = 22; // output
+  config.pin_data_in = 23; // input
+  i2sStream.begin(config);
+
+```
+
+
 
 ## Devices
 
