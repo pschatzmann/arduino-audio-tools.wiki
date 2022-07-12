@@ -1,4 +1,4 @@
-Here is a list of the __most frequent devices__ which can be used as I2S source by the framework. When you have a new device I recommend to start with the [streams-i2s-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-i2s-serial) sketch so that you can verify the data that you receive. A typical 2 channel int16_t audio signal might look as this:
+Here is a list of the __most frequent analog to digital converters__ that can be used as I2S source by the framework. When you have a new device I recommend to start with the [streams-i2s-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-i2s-serial) sketch so that you can verify the data that you receive. A typical 2 channel int16_t audio signal might look as this:
 
 ![Signal](https://pschatzmann.github.io/arduino-audio-tools/resources//serial-plotter-01.png)
 
