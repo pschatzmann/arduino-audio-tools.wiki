@@ -8,7 +8,7 @@ The framework uses the following default I2S pins for the ESP32:
 
 - PIN_I2S_BCK = 14
 - PIN_I2S_WS = 15
-- PIN_I2S_DATA_OUT = 22
+- PIN_I2S_DATA_IN = 32
 
 Please double check the actual settings in AudioConfig.h for your Processor. You can also change the pins in your sketch: 
 
