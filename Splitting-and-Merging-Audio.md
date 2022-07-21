@@ -3,7 +3,8 @@ Instead of copying the audio to a single destination you can use the [MultiOutpu
 
 Here is an [example with 2 outputs](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-sd_mp3-metadata/streams-sd_mp3-metadata.ino). Alternatively or if you have more then 2 outputs you need to define them by calling the add method.
 
-## Merging Audio - Mixing Multiple Inputs into One Output
+## Merging Audio  
+### Mixing Multiple Inputs into One Output
 
 You can use the [InputMixer](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_input_mixer.html) class to merge multiple inputs into one Output. Just add the Sources that need to be mixed to the Mixer and use it as __copy source__. Note that this is however only working if the basic audio information is the same across all inputs and the data is in PCM format:
 - number of channels
@@ -12,7 +13,7 @@ You can use the [InputMixer](https://pschatzmann.github.io/arduino-audio-tools/h
 
 Here is a simple [InputMixer example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-generator_inputmixer-audiokit/streams-generator_inputmixer-audiokit.ino)
 
-## Merging Audio - Mixing Multiple Outputs into One Output
+### Mixing Multiple Outputs into One Output
 
 You can use the [OutputMixer](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_output_mixer.html) class to merge multiple outputs into one Output. You need to define the total number of outputs and then write the data for each output to the mixer. Note that this is however only working if the basic audio information is the same across all inputs and the data is in PCM format:
 - number of channels
