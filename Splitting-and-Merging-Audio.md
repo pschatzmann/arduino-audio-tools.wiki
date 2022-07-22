@@ -20,6 +20,8 @@ You can use the [OutputMixer](https://pschatzmann.github.io/arduino-audio-tools/
 - bits per sample
 - sample rate
 
+Please note that mixing on the output side is quite challenging and requires plenty of additional memory.
+
 Here is a simple [OutputMixer example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-generator_outputmixer-audiokit/streams-generator_outputmixer-audiokit.ino)
 
 
