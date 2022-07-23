@@ -43,3 +43,6 @@ The following parameters are also relevant:
 #define URL_HANDSHAKE_TIMEOUT 120000
 ```
 If you are running low on memory you might consider to comment out the USE_URLSTREAM_TASK 
+
+## URLStream
+If you have activated logging please note the following: In some cases a log level of Info or below is leading to a poor audio quality. So after your sketch is working do not forget to set the Log level back to Warning or Error.
