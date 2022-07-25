@@ -42,3 +42,13 @@ GeneratedSoundStream<int16_t> in(effects);
 
 The 2 n the constructor indicates that the input stream has two channels and we can pass a factor to control the volume of the input.
 
+## Loop
+In the loop you can just drive the output of the generated sound:
+```
+// copy the data
+void loop() {
+  copier.copy();
+}
+```
+
+
