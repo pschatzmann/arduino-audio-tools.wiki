@@ -1,7 +1,13 @@
 ## Splitting Audio - Sending Audio to Multiple Destinations
 Instead of copying the audio to a single destination you can use the [MultiOutput](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_multi_output.html) class and add multiple final output classes to it: e.g. a [I2SStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_i2_s_stream.html) and the [VolumePrint](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_volume_print.html) class which measures the volume. 
 
-Here is an [example with 2 outputs](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-sd_mp3-metadata/streams-sd_mp3-metadata.ino). Alternatively or if you have more then 2 outputs you need to define them by calling the add method.
+You can define the outputs in the constructor or you can define them by calling the add method.
+
+Here are some examples: 
+- [example with 2 outputs](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-sd_mp3-metadata/streams-sd_mp3-metadata.ino)
+- [example using add](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-audiokit-multioutput/streams-audiokit-multioutput.ino)
+- [example with webserver](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-audiokit-multioutput-server/streams-audiokit-multioutput-server.ino)
+
 
 ## Merging Audio  
 ### Mixing Multiple Inputs into One Output
