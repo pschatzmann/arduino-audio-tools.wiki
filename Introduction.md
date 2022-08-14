@@ -29,7 +29,13 @@ If you need to see more details you can switch to the log level __Debug__ and af
 
 ## Arduino Audio Streams
 
-Both the input and output of audio are handled via Arduino streams. However we should avoid the single byte operations and use the methods which use a block of memory. It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
+Both the input and output of audio are handled via Arduino streams. However we should avoid the single byte operations and use the methods which use a block of memory. The most important operations are:
+- int availableForWrite ()
+- size_t write (const uint8_t *buffer, size_t size)
+- int available()
+- size_t readBytes (uint8_t *data, size_t length) override3461f4ca130f5c6280b350e12) (const uint8_t *buffer, size_t size)
+
+It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
 
 ### Generating a Test Tone
 
