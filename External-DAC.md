@@ -1,6 +1,6 @@
 The best sound quality can be achieved with an external digital to analog converter. Here is a quick overview of the most popular I2S DAC breakout boards that can be found. 
 
-## Pins
+## I2S Pins
 
 The framework uses the following default pins for I2S for the ESP32:
 
