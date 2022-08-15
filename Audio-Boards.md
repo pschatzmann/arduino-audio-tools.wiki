@@ -14,8 +14,7 @@ Not all Microcontrollers support I2S and many do not have enough memory or speed
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1053.jpg" alt="VS1053 Board" />
 
-
-Most boards also have an SD drive.
+Most boards also have an SD drive: The AudioKitStream class can be used as audio sink and you can use any SD library to access the audio files.
 
 Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
 
