@@ -10,7 +10,7 @@ Details how to install the library can be found in the [arduino-audiokit project
 
 # VS1053 Audio Codec Modules
 
-Not all Microcontrollers support I2S and many do not have enough memory or speed to do audio decoding. In this case you can use a VS1053 based module which can __decode Ogg Vorbis, MP3, AAC, WMA, FLAC and MIDI Audio__. The boards are using SPI and most boards provide also a built in SD drive.
+Not all Microcontrollers support I2S and many do not have enough memory or speed to do audio decoding. In this case you can use a __VS1053__ based module which can __decode Ogg Vorbis, MP3, AAC, WMA, FLAC and MIDI Audio__. The boards are using SPI and most boards provide also a built in SD drive.
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1053.jpg" alt="VS1053 Board" />
 
