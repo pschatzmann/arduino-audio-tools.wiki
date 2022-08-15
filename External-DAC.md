@@ -1,4 +1,4 @@
-The best sound quality can be achieved with an external digital to analog converter. Here is a quick overview of the most popular breakout boards that can be found. 
+The best sound quality can be achieved with an external digital to analog converter. Here is a quick overview of the most popular I2S DAC breakout boards that can be found. 
 
 ## Pins
 
