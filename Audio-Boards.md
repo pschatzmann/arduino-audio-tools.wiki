@@ -7,3 +7,14 @@ The big advantage is that you don't need to bother about the wiring and you can 
 The AudioKitStream class can be used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit).
 
 Details how to install the library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
+
+# VS1053 Audio Codec Modules
+
+Not all Microcontrollers support I2S and many do not have enough memory or speed to do audio decoding. In this case you can use a VS1053 based module which can decode Ogg Vorbis, MP3, AAC, WMA, FLAC and MIDI Audio. 
+
+Most boards also have an SD drive.
+
+Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
+Details how to install the library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
+
+
