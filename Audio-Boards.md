@@ -18,6 +18,7 @@ Not all Microcontrollers support I2S and many do not have enough memory or speed
 Most boards also have an SD drive.
 
 Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
+
 Details how to install the library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
 
 
