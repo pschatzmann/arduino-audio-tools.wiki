@@ -1,6 +1,7 @@
 There are different mechanisms to output sound with __Microcontrollers__:
 
 __Audio Sinks__
+The stream of PCM audio data can be copied to an audio sink in order to generate audio:
 
 - __I2SStream__: The __best quality__ can be achieved with the help of I2S and an [external DAC](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC).  I2S is supporting 2 channels only. You can then e.g. connect the analog output of the DAC to your Stereo HIFI Amplifier. ([example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-memory_mp3_short-i2s))
 - __SPDIFStream__: If your audio equipment provides an digital input via SPDIF or Toslink you can feed the digital signal directly. You will need a [corresponding connector](http://www.hy1688.com.tw/SWITCH/DC%20JACK%20HOME/Optical_File/DLT1150A.pdf) however. ([example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-generator-spdif))
