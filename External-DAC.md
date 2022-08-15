@@ -18,7 +18,7 @@ Please double check the actual settings in AudioConfig.h for your Processor. You
   i2sStream.begin(config);
 
 ```
-## Devices
+## I2S Devices
 
 ### Pcm5102-Dac-Decoder
 
