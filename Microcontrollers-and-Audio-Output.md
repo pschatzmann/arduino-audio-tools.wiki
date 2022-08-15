@@ -9,7 +9,7 @@ __Audio Sinks__
 
 __Direct Output Devices__
 
-The analog output is not powerful enough to drive a speaker, but it is sufficient for some 
+The analog or pwm output is not powerful enough to drive any speakers, but it is sufficient for some 
 - Earphones
 
 ![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/earphones.jpg)
