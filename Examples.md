@@ -59,6 +59,8 @@ If your microcontroller does not support I2S you can use a VS1053 Module. Here a
 - [streams-generator-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-generator-vs1053)
 - [streams-memory_midi-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-memory_midi-vs1053)
 - [streams-url_mp3-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-url_mp3-vs1053)
+- [and more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053)
+
 #### Maximilian DSP
 Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. 
 The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
