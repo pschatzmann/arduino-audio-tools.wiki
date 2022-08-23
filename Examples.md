@@ -54,6 +54,11 @@ With most of the examples above you needed to make sure that you connect the rig
 - [streams-pins-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-pins-audiokit) - FLITE Text to Speach Engine and Button Support
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
+#### VS1053 Audio Decoder
+If your microcontroller does not support I2S you can use a VS1053 Module. Here are some examples:
+- [streams-generator-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-generator-vs1053)
+- [streams-memory_midi-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-memory_midi-vs1053)
+- [streams-url_mp3-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-url_mp3-vs1053)
 #### Maximilian DSP
 Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. 
 The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
