@@ -136,7 +136,8 @@ VIN  |	5V            |  VBUS
 
 ### VS1053 
 
-See [https://github.com/pschatzmann/arduino-vs1053](https://github.com/pschatzmann/arduino-vs1053)
+- [Overview](https://github.com/pschatzmann/arduino-vs1053)
+- [Breakout Boards](https://github.com/pschatzmann/arduino-vs1053/wiki/Pinouts-for-Processors-and-Tested-Boards)
 
 
 
