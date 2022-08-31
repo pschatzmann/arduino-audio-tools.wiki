@@ -132,4 +132,12 @@ GND  |	GND           |  GND
 VIN  |	5V            |  VBUS
 
 
+## SPI Devices
+
+### VS1053 
+
+See [https://github.com/pschatzmann/arduino-vs1053](https://github.com/pschatzmann/arduino-vs1053)
+
+
+
 
