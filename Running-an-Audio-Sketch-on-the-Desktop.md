@@ -17,3 +17,5 @@ make
 ```
 
 A full example can be found in the [examples-desktop directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop).
+
+If you intend to debug, please use  ```cmake -DCMAKE_BUILD_TYPE=Debug ..``` instead.
