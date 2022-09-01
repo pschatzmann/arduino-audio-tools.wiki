@@ -45,4 +45,4 @@ The following parameters are also relevant:
 If you are running low on memory you might consider to comment out the USE_URLSTREAM_TASK 
 
 ## Logging
-Last but not least: If you have activated logging please note the following. A log level of Info or below is leading to a poor audio quality. So after your sketch is working do not forget to set the Log level back to Warning or Error.
+Last but not least: If you have activated logging please note the following. A log level of __Info__ or below is leading to a __poor audio quality__. So after your sketch is working do not forget to set the Log level back to __Warning or Error__!
