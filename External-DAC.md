@@ -1,6 +1,8 @@
 The best sound quality can be achieved with an external digital to analog converter. Here is a quick overview of the most popular I2S DAC breakout boards that can be found. 
 
-## I2S Pins
+## I2S Devices
+
+### I2S Pins
 
 The framework uses the following default pins for I2S for the ESP32:
 
@@ -18,7 +20,6 @@ Please double check the actual settings in AudioConfig.h for your Processor. The
   i2sStream.begin(config);
 
 ```
-## I2S Devices
 
 ### Pcm5102-Dac-Decoder
 
