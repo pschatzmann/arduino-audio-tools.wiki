@@ -4,7 +4,7 @@ In order to simplify things, I decided to provide this functionality as well and
 
 The AudioPlayer supports 
 
-- __multiple audio data sources__ (AudioSourceSdFat, AudioSourceURL, AudioSourceCallback)
+- __multiple audio data sources__ (File based source (see below), AudioSourceURL, AudioSourceCallback)
 - __different Output__ Scenarios (I2S, PWM, A2DP etc). Just pass the desired output stream object to the constructor.
 - __different Decoders__ for MP3, AAC, WAV. Just pass the desired decoder object to the constructor.
 - __Volume Control__ (by calling player.setVolume())
@@ -12,6 +12,19 @@ The AudioPlayer supports
 - __Navigation__: You can move to the next file by calling player.next();
 - __Metadata__
 - __multiple processor architectures__
+
+## File Based Audio Sources
+There are quite a few options to choose from.
+- AudioSourceSD: Using the SD library
+- AudioSourceIdxSD: SD Library with an index file
+- AudioSourceSDMMC: SDMMC library
+- AudioSourceIdxSDMMC: SDMMC library with index file 
+- AudioSourceSdFat: SDFAT library
+- AudioSourceIdxSdFat: SDFAT library with index file
+
+If you select an index file based implementation, the system creates an index file and navigates using the content of the file. You can delete or reorder the content at your will to build your individual playlist! 
+
+## Examples
 
 Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 
