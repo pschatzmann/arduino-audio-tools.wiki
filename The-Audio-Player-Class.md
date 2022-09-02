@@ -4,7 +4,7 @@ In order to simplify things, I decided to provide this functionality as well and
 
 The AudioPlayer supports 
 
-- __multiple audio data sources__ (File based source (see below), AudioSourceURL, AudioSourceCallback)
+- __multiple audio data sources__ (AudioSourceURL, AudioSourceCallback, File based sources (see below))
 - __different Output__ Scenarios (I2S, PWM, A2DP etc). Just pass the desired output stream object to the constructor.
 - __different Decoders__ for MP3, AAC, WAV. Just pass the desired decoder object to the constructor.
 - __Volume Control__ (by calling player.setVolume())
