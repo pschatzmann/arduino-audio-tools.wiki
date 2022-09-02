@@ -17,10 +17,10 @@ The AudioPlayer supports
 There are quite a few options to choose from.
 - AudioSourceSD: Using the [Arduino SD library](https://www.arduino.cc/reference/en/libraries/sd/)
 - AudioSourceIdxSD: SD Library with an index file
-- AudioSourceSDMMC: ESP32 SDMMC library
-- AudioSourceIdxSDMMC: SDMMC library with index file 
 - AudioSourceSdFat: [SDFAT library](https://github.com/greiman/SdFat)
 - AudioSourceIdxSdFat: SDFAT library with index file
+- AudioSourceSDMMC: ESP32 SDMMC library
+- AudioSourceIdxSDMMC: SDMMC library with index file 
 
 If you select an index file based implementation, the system creates an index file and navigates using the content of the file. You can delete or reorder the content at your will to build your individual playlist! 
 
