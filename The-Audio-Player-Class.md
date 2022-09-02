@@ -15,7 +15,7 @@ The AudioPlayer supports
 
 ## File Based Audio Sources
 There are quite a few options to choose from.
-- AudioSourceSD: Using the SD library
+- AudioSourceSD: Using the Arduino SD library
 - AudioSourceIdxSD: SD Library with an index file
 - AudioSourceSDMMC: SDMMC library
 - AudioSourceIdxSDMMC: SDMMC library with index file 
