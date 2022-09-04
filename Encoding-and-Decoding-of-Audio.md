@@ -37,10 +37,10 @@ Project  | Class           | Include                     | Function     | Format
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus | Audio 
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM | Speech 
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ALAWDecoder | AudioCodecs/CodecG7xx.h | Decoding | G.711 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ALAWEncoder | AudioCodecs/CodecG7xx.h | Encoding | G.711 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ULAWDecoder | AudioCodecs/CodecG7xx.h | Decoding | G.711 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ULAWEncoder | AudioCodecs/CodecG7xx.h | Encoding | G.711 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ALAWDecoder | AudioCodecs/CodecG7xx.h | Decoding | G721,G723,ULAW,ALAW | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ALAWEncoder | AudioCodecs/CodecG7xx.h | Encoding | G721,G723,ULAW,ALAW | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ULAWDecoder | AudioCodecs/CodecG7xx.h | Decoding | G721,G723,ULAW,ALAW | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ULAWEncoder | AudioCodecs/CodecG7xx.h | Encoding | G721,G723,ULAW,ALAW | Speech 
 [libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G721Decoder | AudioCodecs/CodecG7xx.h | Decoding | G.721 | Speech 
 [libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G721Encoder | AudioCodecs/CodecG7xx.h | Encoding | G.721 | Speech 
 [libg722](https://github.com/pschatzmann/arduino-libg722) | G722Decoder | AudioCodecs/CodecG722.h | Decoding | G.722 | Speech 
