@@ -4,7 +4,7 @@
 - [External ADCs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
 - [Audio Boards](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
-- [Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
+- [Codecs / Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
 - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
 - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
