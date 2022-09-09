@@ -93,5 +93,5 @@ void loop() {
 ```
 
 ## Final Notes
-Some conversions require a special copy buffer size: In this case just set the copy size parameter in the constructor of StreamCopy!
+Some conversions require a special copy buffer size: In this case just set the copy size parameter in the constructor of [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_stream_copy.html)!
 
