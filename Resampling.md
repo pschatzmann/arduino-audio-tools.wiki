@@ -92,3 +92,6 @@ void loop() {
 
 ```
 
+## Final Notes
+Some conversions require a special copy buffer size. In this case just set the copy size parameter in the constructor of StreamCopy!
+
