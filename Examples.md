@@ -67,7 +67,6 @@ The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/
 
 #### STK
 The [Synthesis ToolKit in C++ (STK)](https://ccrma.stanford.edu/software/stk/) is a set of open source audio signal processing and algorithmic synthesis classes written in the C++ programming language. 
-Some [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk)
 - [streams-stk_sine-audiokit](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stk/streams-stk_sine-audiokit/streams-stk_sine-audiokit.ino) Example using the STK sine generator
 - [streams-stk-audiokit](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stk/streams-stk-audiokit/streams-stk-audiokit.ino) Using one of the many Instruments
 - [streams-stk_loop-audiokit](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stk/streams-stk_loop-audiokit/streams-stk_loop-audiokit.ino) Playing recorded audio from memory
