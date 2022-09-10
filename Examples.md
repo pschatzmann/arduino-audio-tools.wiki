@@ -65,6 +65,11 @@ If your microcontroller does not support I2S you can use a VS1053 Module. Here a
 Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. 
 The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
 
+#### STK
+The [Synthesis ToolKit in C++ (STK)](https://ccrma.stanford.edu/software/stk/) is a set of open source audio signal processing and algorithmic synthesis classes written in the C++ programming language. 
+Some [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk)
+
+
 #### Faust DSP
 [Faust](https://faust.grame.fr/) (Functional Audio Stream) is a functional programming language for sound synthesis and audio processing with a strong focus on the design of synthesizers, musical instruments, audio effects, etc. Faust targets high-performance signal processing applications and audio plug-ins for a variety of platforms and standards. 
 I am providing some __examples__ that demonstrate how to use Faust 
