@@ -81,6 +81,7 @@ I am providing some __examples__ that demonstrate how to use Faust
 - to [generate a signal using PSRAM](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust/streams-faust_flute-i2s) 
 - to [processes an input signal](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust/streams-generator-faust-i2s) 
 - to [processes an input signal - Guitarix ](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust/streams-i2s-faust_guitarix-i2s) 
+- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust)
 
 
 #### Building an executable for the Desktop
