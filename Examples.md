@@ -33,7 +33,7 @@ These are just a few examples, but you can combine any Input Stream with any Out
 
 #### Listening to the Result with a Webbrowser
 
-I am also providing a simple webserver which can render the audio data as wav result. 
+I am also providing a simple (single user) webserver which can render the audio data as wav result. 
 Here are some examples:
 
 - [streams-generator-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-generator-webserver_wav) A Webserver which renders some generated sound
@@ -44,6 +44,9 @@ Here are some examples:
 - [streams-i2s-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-i2s-webserver_wav) Streaming an I2S microphone to the browser
 - [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
 
+If you want to be able to support multiple users you can use the [TinyHttp Server]() which can act like any regular Audio Sink:
+- [streams-generator-webserverex_wav](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/streams-generator-webserverex_wav.ino)
+- [player-sd-webserverex_mp3](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/player-sd-webserverex_mp3.ino)
 
 #### The AI Thinker Audio Kit
 
