@@ -2,6 +2,8 @@ Here is a list of the __most frequent analog to digital converters__ that can be
 
 ![Signal](https://pschatzmann.github.io/arduino-audio-tools/resources//serial-plotter-01.png)
 
+__Some modules only provide data on one channel and sometimes the other channel contains noise! So there is no point in trying any other sketch before you have a clear understanding of your module!__
+
 ## Pins
 
 The framework uses the following default I2S pins for the ESP32:
