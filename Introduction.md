@@ -11,7 +11,7 @@ Audio data on microcontrollers is usually represented as __stream of signed inte
 
 To specify the __format__ of an audio stream we need to know:
 
-- how many bits are used to represent the integer (e.g. 16 bits)
+- how many bits are used to represent the integer (e.g. 16 bits = int16_t)
 - how many channels are available (e.g. 2 channels with left and right data)
 - the sample rate (e.g. 44,1 kHz)
 
@@ -29,11 +29,11 @@ If you need to see more details you can switch to the log level __Debug__ and af
 
 ## Arduino Audio Streams
 
-Both the input and output of audio are handled via Arduino streams. However we should avoid the single byte operations and use the methods which use a block of memory. The most important operations are:
+Both the input and output of audio are handled via Arduino streams, so you can treat them exactly the same way like files, Serial etc. However we should avoid the single byte operations and use the methods which use a block of memory. The most important operations are:
 - int availableForWrite ()
 - size_t write (const uint8_t *buffer, size_t size)
 - int available()
-- size_t readBytes (uint8_t *data, size_t length) override3461f4ca130f5c6280b350e12) (const uint8_t *buffer, size_t size)
+- size_t readBytes (const uint8_t *buffer, size_t size)
 
 It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
 
