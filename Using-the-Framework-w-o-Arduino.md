@@ -5,6 +5,6 @@ Just compile your program after adding this library e.g. with the help of cmake.
 The linker will notifiy you about the missing methods that you need to implement: They are declared in AudioLibs/NoArduino.h. Most likely you just need to provide:
 
 - delay()
-- millis()
 - HardwareSerial:: write(uint8_t);
 - HardwareSerial:: write(const uint8_t *buffer, size_t size);
+- millis()
