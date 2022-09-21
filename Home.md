@@ -20,6 +20,7 @@
 - [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust)
 - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
+- [Using the Framework w/o Arduino]()
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
 - [Supported Architectures](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
 - [Project Status](https://github.com/pschatzmann/arduino-audio-tools/wiki/Project-Status)
