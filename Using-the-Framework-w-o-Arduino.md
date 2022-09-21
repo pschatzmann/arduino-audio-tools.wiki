@@ -1,4 +1,4 @@
-I created an experimental feature to which support the use of this framework w/o the Arduino API. So you can use it w.g. in a STM32 Cube IDE for STM32 programs.
+I created an experimental feature whichs support the use of this framework w/o the Arduino API. So you can use it w.g. in a STM32 Cube IDE for STM32 programs.
 
 Just compile your program after adding this library e.g. with the help of cmake.
 
