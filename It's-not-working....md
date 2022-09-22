@@ -6,7 +6,7 @@ So if something is not working, take one step back and figure out how you can fi
 
 - wiring of the components does not correspond with the pins defined in the software
 - the SD is not working because of the above
-- Wifi does not connect to the Wifi Router
+- Wifi does not connect to the Wifi router because of a wrong ssid, password
 - Your own sketch is inconsitant and you update variables that are not used
 
 ## Audio Sink
