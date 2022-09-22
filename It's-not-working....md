@@ -10,11 +10,22 @@ So if something is not working, take one step back and figure out how you can fi
 - the SD is not working because of the above
 - Wifi does not connect to the Wifi Router
 - Your own sketch is inconsitant and you update variables that are not used
-- ...
 
+## Audio Sink
 To test the output I suggest that you start with a [sine generator that sends the output to the audio sink(https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-i2s/streams-generator-i2s.ino). Here you can experiment by
 - changing the audio sink
 - change the audio parameters: sample_rate, channels, bits_per_sample
+
+## Audio Source
+To test the input I suggest that you start with a [sketch that visualizes the audio waves](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-i2s-serial/streams-i2s-serial.ino): check if you get valid audio or just noise and get to know the parameters!
+
+## Core Functionality
+There are plenty of resources on the internet that teach you how to
+- read and write files
+- use Wifi
+etc
+
+
 
 
 
