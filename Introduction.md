@@ -1,10 +1,3 @@
-## External Resources
-
-- [ESP32 Audio Tutorial with lots of examples](https://www.youtube.com/watch?v=a936wNgtcRA) from Andreas Spiess
-- [ESP32 Arduino with arduino audio tools - Using Filters]( https://youtu.be/D0EUDRo4Mx0) from NA5Y
-- [HackerBox-0079-Audio-DSP](https://www.instructables.com/HackerBox-0079-Audio-DSP/)
-
-
 ## Audio Data
 Audio data on microcontrollers is usually represented as __stream of signed integers__ that oscillate around 0. This audio format is usually called __PCM__ or __RAW__. 
 ![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/serial_plotter.png)
@@ -130,6 +123,13 @@ As “Audio Sinks” we will have e.g:
 - Any other Arduino Classes implementing Streams: SD, Ethernet etc
 
 Happy Coding...
+
+
+## External Resources
+
+- [ESP32 Audio Tutorial with lots of examples](https://www.youtube.com/watch?v=a936wNgtcRA) from Andreas Spiess
+- [ESP32 Arduino with arduino audio tools - Using Filters]( https://youtu.be/D0EUDRo4Mx0) from NA5Y
+- [HackerBox-0079-Audio-DSP](https://www.instructables.com/HackerBox-0079-Audio-DSP/)
 
 
 
