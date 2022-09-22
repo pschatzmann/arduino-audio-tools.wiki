@@ -10,7 +10,7 @@ So if something is not working, take one step back and figure out how you can fi
 - Your own sketch is inconsistent and you update variables that are not used
 
 ## Audio Sink
-To test the output I suggest that you start with a [sine generator that sends the output to the audio sink(https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-i2s/streams-generator-i2s.ino). Here you can experiment by
+To test the output I suggest that you start with a [sine generator that sends the output to the audio sink](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-i2s/streams-generator-i2s.ino). Here you can experiment by
 - changing the audio sink
 - change the audio parameters: sample_rate, channels, bits_per_sample
 
