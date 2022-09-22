@@ -18,6 +18,8 @@ To test the output I suggest that you start with a [sine generator that sends th
 - changing the audio sink
 - change the audio parameters: sample_rate, channels, bits_per_sample
 
+Please note that if you change the bits_per_sample to 32, you also need to change the relevant template parameters from <int16_t> to <int32_t> or bad things will happen!
+
 ## Audio Source
 To test the input I suggest that you start with a [sketch that visualizes the audio waves](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-i2s-serial/streams-i2s-serial.ino): check if you get valid audio or just noise and get to know the parameters!
 
