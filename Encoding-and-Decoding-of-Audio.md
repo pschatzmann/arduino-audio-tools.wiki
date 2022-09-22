@@ -12,7 +12,7 @@ I started to collect the relevant libraries and in order to make things simple t
 
 ## Supported Codecs
 
-Project  | Class           | Include                     | Function     | Format | Application |
+Library  | Class           | Include                     | Function     | Format | Application |
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
 -| Decoder8Bit | AudioCodecs/Codec8Bit.h | Decoding | PCM | Audio
 -| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM | Audio
@@ -53,7 +53,7 @@ Project  | Class           | Include                     | Function     | Format
 [codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
 
 ## Libraries / Installation
-If you want to use a codec, do not forget that you need to install the related library (= project)!
+If you want to use a codec, do not forget that you need to install the related library!
 
 ## Decoding 
 
