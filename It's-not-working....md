@@ -6,8 +6,8 @@ So if something is not working, take one step back and figure out how you can fi
 
 - wiring of the components does not correspond with the pins defined in the software
 - the SD is not working because of the above
-- Wifi does not connect to the Wifi router because of a wrong ssid, password
-- Your own sketch is inconsitant and you update variables that are not used
+- Wifi does not connect to the Wifi router e.g. because of a wrong ssid, password
+- Your own sketch is inconsistent and you update variables that are not used
 
 ## Audio Sink
 To test the output I suggest that you start with a [sine generator that sends the output to the audio sink(https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-i2s/streams-generator-i2s.ino). Here you can experiment by
@@ -21,7 +21,7 @@ To test the input I suggest that you start with a [sketch that visualizes the au
 There are plenty of resources on the internet that teach you how to
 - read and write files
 - use Wifi
-etc
+
 
 
 
