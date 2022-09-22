@@ -1,0 +1,21 @@
+Many time total beginners __start with the most complicated sketch__ and they wonder what to do if something is not working!
+
+I only can discourage in doing that: You need to __get to know the board__ and the __individual components first__.  The best way is to start the easiest sketch possible and test the input and the output separately. 
+
+Only then you can be sure that things will work, if you put them together! 
+
+So if something is not working, take one step back and figure out how you can find the root cause if your problem. This is usually:
+
+- wiring of the components does not correspond with the pins defined in the software
+- the SD is not working because of the above
+- Wifi does not connect to the Wifi Router
+- Your own sketch is inconsitant and you update variables that are not used
+- ...
+
+To test the output I suggest that you start with a [sine generator that sends the output to the audio sink(https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-i2s/streams-generator-i2s.ino). Here you can experiment by
+- changing the audio sink
+- change the audio parameters: sample_rate, channels, bits_per_sample
+
+
+
+
