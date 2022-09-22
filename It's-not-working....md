@@ -25,7 +25,7 @@ To test the input I suggest that you start with a [sketch that visualizes the au
 
 If you are unsure how sound wave should look like, you can find a picture in the introduction. You can also try out the built in WAV server, so you can listen to the sound on your PC.
 
-Some microphones produce noise on one channel using 16 bits, that can be filtered out. But here again you need to look at the data to figure out on which channel you have the problem, and after applying the filter if it has been resoleve!
+Some microphones produce noise on one channel using 16 bits, that can be filtered out. But here again you need to look at the data to figure out on which channel you have the problem, and after applying the filter if it has been resolved!
 
 
 ## Core Functionality
