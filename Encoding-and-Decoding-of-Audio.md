@@ -53,7 +53,7 @@ Project  | Class           | Include                     | Function     | Format
 [codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
 
 ## Libraries / Installation
-If you want to use a codec, do not forget that you need to install the related library!
+If you want to use a codec, do not forget that you need to install the related library (= project)!
 
 ## Decoding 
 
