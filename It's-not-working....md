@@ -18,6 +18,9 @@ To test the output I suggest that you start with a [sine generator that sends th
 ## Audio Source
 To test the input I suggest that you start with a [sketch that visualizes the audio waves](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-i2s-serial/streams-i2s-serial.ino): check if you get valid audio or just noise and get to know the parameters!
 
+If you are unsure how sound wave should look like, you can find a picture in the introduction. You can also try out the built in WAV server, so you can listen to the sound on your PC.
+
+
 ## Core Functionality
 There are plenty of resources on the internet that teach you how to
 - read and write files
