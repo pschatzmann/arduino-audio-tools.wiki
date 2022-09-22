@@ -8,7 +8,7 @@ So if __something is not working__, __take one step back__ and figure out how yo
 
 - wiring of the components does not correspond with the pins defined in the software
 - the SD is not working because of the above or an improper formatting
-- Wifi does not connect to the Wifi router e.g. because of a wrong ssid, password
+- Wifi does not connect e.g. because of a wrong ssid, password
 - Your own sketch is inconsistent and you update variables that are not used
 
 Sometimes it can also be a bug in the library, that might have been corrected already, so try to use the latest version.
