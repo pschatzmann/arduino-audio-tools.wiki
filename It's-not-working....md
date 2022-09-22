@@ -1,4 +1,4 @@
-Many time total beginners __start with the most complicated sketch__ and they wonder what to do if something is not working!
+Quite often, total beginners __start with the most complicated sketch__ and they wonder what to do if something is not working!
 
 I only can discourage in doing that: You need to __get to know the board__ and the __individual components first__.  The best way is to start the easiest sketch possible and test the input and the output separately. 
 
