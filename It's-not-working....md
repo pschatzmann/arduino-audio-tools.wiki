@@ -4,7 +4,7 @@ Quite often, total beginners __start with the most complicated sketch__ and they
 
 I only can discourage you to do this: You need to __get to know the board__ and the __individual components first__.  The best way is to start with the easiest sketch possible and __test the input and the output separately__: Only then you can be sure that things will work, if you put them together! 
 
-So if __something is not working__, __take one step back__ and figure out how you can find the root cause of your problem. This is usually:
+So if __something is not working__, __take one step back__ and figure out how you can find the root cause of your problem. The most frequent errors are:
 
 - wiring of the components does not correspond with the pins defined in the software
 - the SD is not working because of the above or an improper formatting
