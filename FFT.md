@@ -101,3 +101,5 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="LEFT">n/a</TD>
 	</TR>
 </TABLE>
+
+Please note, that the performance of the different libraries dependes on the sample size. KissFFT seems to perform better, with bigger values!
