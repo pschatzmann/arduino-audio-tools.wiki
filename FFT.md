@@ -98,9 +98,8 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
-		<TD ALIGN="RIGHT">1</TD>
+		<TD ALIGN="RIGHT">8.5</TD>
 	</TR>
 </TABLE>
 
 Please note, that the performance of the different libraries dependes on the sample size. AudioRealFFT seems to perform better, with bigger values!
-The CMSIS-DSP library is breaking the functioning of the Serial output. 
