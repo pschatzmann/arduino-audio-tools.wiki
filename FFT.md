@@ -88,12 +88,12 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioKissFFT</TD>
 		<TD ALIGN="RIGHT" SDVAL="5.9" SDNUM="9;">5.9</TD>
-		<TD ALIGN="RIGHT" SDVAL="61" SDNUM="9;">61</TD>
+		<TD ALIGN="RIGHT" SDVAL="61" SDNUM="9;">26.9</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="23" ALIGN="LEFT">AudioESP32FFT</TD>
 		<TD ALIGN="RIGHT" SDVAL="1.1" SDNUM="9;">1.1</TD>
-		<TD ALIGN="LEFT">n/a</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
