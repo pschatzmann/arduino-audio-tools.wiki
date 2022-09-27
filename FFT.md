@@ -93,12 +93,12 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	<TR>
 		<TD HEIGHT="23" ALIGN="LEFT">AudioESP32FFT</TD>
 		<TD ALIGN="RIGHT" SDVAL="1.1" SDNUM="9;">1.1</TD>
-		<TD ALIGN="RIGHT">n/a</TD>
+		<TD ALIGN="RIGHT">5.9</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
-		<TD ALIGN="LEFT">n/a</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
 	</TR>
 </TABLE>
 
