@@ -83,7 +83,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioRealFFT</TD>
 		<TD ALIGN="RIGHT" SDVAL="3.3" SDNUM="9;">3.3</TD>
-		<TD ALIGN="LEFT">n/a</TD>
+		<TD ALIGN="RIGHT">12.1</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioKissFFT</TD>
