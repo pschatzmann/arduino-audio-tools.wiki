@@ -67,3 +67,37 @@ Or you can easily integrate your own implementation. Just have a look how the ab
 
 ## Further Information
 see https://github.com/pschatzmann/arduino-audio-tools/issues/240
+
+## Performance
+
+I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/tests/fft) to measure the speed of FFT. The table below gives the speed in __ms of fft with 4096 samples__: 
+
+<TABLE CELLSPACING="0" COLS="3" BORDER="0">
+	<COLGROUP WIDTH="154"></COLGROUP>
+	<COLGROUP SPAN="2" WIDTH="115"></COLGROUP>
+	<TR>
+		<TD HEIGHT="23" ALIGN="LEFT"><BR></TD>
+		<TD ALIGN="LEFT">ESP32</TD>
+		<TD ALIGN="LEFT">STM32F411</TD>
+	</TR>
+	<TR>
+		<TD HEIGHT="22" ALIGN="LEFT">AudioRealFFT</TD>
+		<TD ALIGN="RIGHT" SDVAL="3.3" SDNUM="9;">3.3</TD>
+		<TD ALIGN="LEFT">n/a</TD>
+	</TR>
+	<TR>
+		<TD HEIGHT="22" ALIGN="LEFT">AudioKissFFT</TD>
+		<TD ALIGN="RIGHT" SDVAL="5.9" SDNUM="9;">5.9</TD>
+		<TD ALIGN="RIGHT" SDVAL="61" SDNUM="9;">61</TD>
+	</TR>
+	<TR>
+		<TD HEIGHT="23" ALIGN="LEFT">AudioESP32FFT</TD>
+		<TD ALIGN="RIGHT" SDVAL="1.1" SDNUM="9;">1.1</TD>
+		<TD ALIGN="LEFT">n/a</TD>
+	</TR>
+	<TR>
+		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
+		<TD ALIGN="LEFT">n/a</TD>
+	</TR>
+</TABLE>
