@@ -102,4 +102,4 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	</TR>
 </TABLE>
 
-Please note, that the performance of the different libraries dependes on the sample size. KissFFT seems to perform better, with bigger values!
+Please note, that the performance of the different libraries dependes on the sample size. AudioRealFFT seems to perform better, with bigger values!
