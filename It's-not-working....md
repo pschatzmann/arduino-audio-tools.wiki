@@ -11,7 +11,7 @@ So if __something is not working__, __take one step back__ and figure out how yo
 - Wifi does not connect e.g. because of a wrong ssid, password
 - Your own sketch is inconsistent and you update variables that are not used
 
-You can change the log level to Info or even Debug, to see in detail what the application is doing.
+You can change the __log level__ to Info or even Debug, to see in detail what the application is doing.
 Sometimes it can also be a bug in the library, that might have been corrected already, so try to use the latest version.
 
 ## Audio Sink
