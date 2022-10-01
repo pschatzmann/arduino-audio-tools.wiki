@@ -4,7 +4,7 @@
 - [External ADCs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
 - [Audio Boards](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
-- [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working...)
+- [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
 - [Codecs / Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
 - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
