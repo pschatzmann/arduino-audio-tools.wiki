@@ -36,7 +36,8 @@ There are plenty of resources on the internet that teach you how to
 - work with SD Cards and to read and write files
 - use Wifi
 
-And often there are also example sketches in Arduino that let you test the functionality... 
+And often there are also example sketches in Arduino that let you test the functionality.
+Google is your friend! 
 
 
 
