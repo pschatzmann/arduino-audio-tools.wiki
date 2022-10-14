@@ -12,7 +12,7 @@ So if __something is not working__, __take one step back__ and figure out how yo
 - Your own sketch is inconsistent and you update variables that are not used
 
 You can change the __log level__ to Info or even Debug, to see in detail what the application is doing.
-Sometimes it can also be a bug in the library, that might have been corrected already, so try to use the latest version.
+Sometimes it can also be a bug in the library, that might have been corrected already, so try to use the latest version. Try to proof first that the basic functionality is working w/o my library!
 
 ## Audio Sink
 To test the output I suggest that you start with a [sine generator that sends the output to the audio sink](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-i2s/streams-generator-i2s.ino). Here you can experiment by
