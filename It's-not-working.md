@@ -37,7 +37,8 @@ There are plenty of resources on the internet that teach you how to
 - use Wifi
 
 And often there are also example sketches in Arduino that let you test the functionality.
-Google is your friend! 
+
+If you are stuck: Google is your friend! 
 
 
 
