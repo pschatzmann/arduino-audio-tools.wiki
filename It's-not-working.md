@@ -7,7 +7,7 @@ I only can discourage you to do this: You need to __get to know the board__ and 
 So if __something is not working__, __take one step back__ and figure out how you can find the root cause of your problem. The most frequent errors are:
 
 - wiring of the components does not correspond with the pins defined in the software
-- the SD is not working because of the above or an improper formatting
+- the SD is not working because of the above or an improper formatting or you did not install the right library
 - Wifi does not connect e.g. because of a wrong ssid, password or insufficient available RAM
 - Your own sketch is inconsistent and you update variables that are not used
 
