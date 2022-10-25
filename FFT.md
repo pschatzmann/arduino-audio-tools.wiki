@@ -55,7 +55,7 @@ cfg.window_function = new Hamming();
 
 ## Other FFT Implementation
 
-Alternatively you can use the __KissFFT__ or __ESP32-FFT__ which you will need to __install separately__:
+Alternatively you can use the __KissFFT__, __ESP32-FFT__ which you will need to __install separately__:
 
 -----------------------------------------------
 | URL       |Include         | Class Name
@@ -64,6 +64,7 @@ Alternatively you can use the __KissFFT__ or __ESP32-FFT__ which you will need t
 | [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
 
 Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
+Alternative implementations are based on CMSIS and ESP DSP Library which are part of the corresponding Arduino implementations.
 
 ## Further Information
 see https://github.com/pschatzmann/arduino-audio-tools/issues/240
@@ -100,6 +101,12 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">8.2</TD>
 	</TR>
+	<TR>
+		<TD HEIGHT="22" ALIGN="LEFT">AudioEspressifFFT</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
+		<TD ALIGN="RIGHT">3.5</TD>
+	</TR>
+
 </TABLE>
 
 Please note, that the performance of the different libraries dependes on the sample size. AudioRealFFT seems to perform better, with bigger values!
