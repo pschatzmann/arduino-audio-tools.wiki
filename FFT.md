@@ -61,7 +61,8 @@ Some additional implementations are based on [ARM CMSIS DSP](https://arm-softwar
 -----------------------------------------------
 | URL       |Include         | Class Name
 |-----------|----------------|------------------
-| [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioRealFFT.h  | AudioRealFFT
+| -  | AudioLibs/AudioRealFFT.h  | AudioRealFFT
+| [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioKissFFT.h  | AudioKissFFT
 | [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
 | - | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT
 | - | AudioLibs/AudioCmsisFFT.h | AudioCmsisFFT
