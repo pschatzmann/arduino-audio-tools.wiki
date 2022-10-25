@@ -69,8 +69,7 @@ Some additional implementations are based on [ARM CMSIS DSP](https://arm-softwar
 Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
 
 ## Further Information
-see https://github.com/pschatzmann/arduino-audio-tools/issues/240
-
+see https://github.com/pschatzmann/arduino-audio-tools/discussions/428
 ## Performance
 
 I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/tests/fft) to measure the speed of FFT. The table below gives the speed in __ms of fft with 4096 samples__: 
