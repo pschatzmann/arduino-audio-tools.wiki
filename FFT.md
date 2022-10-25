@@ -59,7 +59,7 @@ Alternatively you can use the __KissFFT__, __ESP32-FFT__ which you will need to 
 Some additional implementations are based on [ARM CMSIS DSP](https://arm-software.github.io/CMSIS_5/DSP/html/index.html) and [ESP DSP Library](https://docs.espressif.com/projects/esp-dsp/en/latest/esp-dsp-library.html) which are part of the corresponding Arduino implementations.
 
 -----------------------------------------------
-| URL       |Include         | Class Name
+| Ext Library |Include         | Class Name
 |-----------|----------------|------------------
 | -  | AudioLibs/AudioRealFFT.h  | AudioRealFFT
 | [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioKissFFT.h  | AudioKissFFT
