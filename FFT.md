@@ -64,7 +64,7 @@ Some additional implementations are based on CMSIS and ESP DSP Library which are
 | [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioRealFFT.h  | AudioRealFFT
 | [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
 | n/a | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT
-| n/a | AudioLibs/AudioCMSISFFT.h | AudioCMSISFFT
+| n/a | AudioLibs/AudioCmsisFFT.h | AudioCmsisFFT
 
 Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
 
