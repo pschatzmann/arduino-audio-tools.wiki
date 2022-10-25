@@ -56,15 +56,17 @@ cfg.window_function = new Hamming();
 ## Other FFT Implementation
 
 Alternatively you can use the __KissFFT__, __ESP32-FFT__ which you will need to __install separately__:
+Some additional implementations are based on CMSIS and ESP DSP Library which are part of the corresponding Arduino implementations.
 
 -----------------------------------------------
 | URL       |Include         | Class Name
 |-----------|----------------|------------------
 | [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioRealFFT.h  | AudioRealFFT
 | [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
+| n/a | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT
+| n/a | AudioLibs/AudioCMSISFFT.h | AudioCMSISFFT
 
 Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
-Alternative implementations are based on CMSIS and ESP DSP Library which are part of the corresponding Arduino implementations.
 
 ## Further Information
 see https://github.com/pschatzmann/arduino-audio-tools/issues/240
