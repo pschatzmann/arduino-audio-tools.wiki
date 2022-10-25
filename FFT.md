@@ -56,7 +56,7 @@ cfg.window_function = new Hamming();
 ## Other FFT Implementation
 
 Alternatively you can use the __KissFFT__, __ESP32-FFT__ which you will need to __install separately__:
-Some additional implementations are based on CMSIS and ESP DSP Library which are part of the corresponding Arduino implementations.
+Some additional implementations are based on CMSIS and [ESP DSP Library](https://docs.espressif.com/projects/esp-dsp/en/latest/esp-dsp-library.html) which are part of the corresponding Arduino implementations.
 
 -----------------------------------------------
 | URL       |Include         | Class Name
