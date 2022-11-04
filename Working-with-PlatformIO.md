@@ -10,7 +10,7 @@ description = Audio Example
 default_envs = esp32dev
 
 [env:esp32dev]
-platform = espressif32
+platform = https://github.com/platformio/platform-espressif32.git
 board = esp32dev
 framework = arduino
 lib_deps = https://github.com/pschatzmann/arduino-audio-tools
@@ -21,6 +21,7 @@ monitor_filters = esp32_exception_decoder
 ```
 
 Please note that: 
+- if you use #platform = espressif32 you need to add -DINGNORE_INLINE_VARS to the build_flags
 - you might need to add additional dependencies e.g. ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/greiman/SdFat```
 - to get the best sound quality, I suggest to set build_flags = -DCORE_DEBUG_LEVEL=2 // stands for Warning
 
@@ -84,7 +85,7 @@ In order to use the Audiokit with PlatformIO you need to add the arduino-audioki
 
 ```
 [env:esp32dev]
-platform = espressif32
+platform = https://github.com/platformio/platform-espressif32.git
 board = esp32dev
 framework = arduino
 lib_deps =  https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/pschatzmann/arduino-audiokit, https://github.com/greiman/SdFat
