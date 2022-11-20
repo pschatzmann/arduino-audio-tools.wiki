@@ -47,6 +47,8 @@ void loop(){
 You can adjust the volume now dynamically by calling ```volume.setVolume(0.0)``` to mute the output or ```volume.setVolume(0.5)``` to halve the volume. 
 In this example we applied the VolumeStream on the output side. Please not that it can also be used on the Input side: if you read data e.g. from a Microphone.
 
+Please note that by default the maximum volume value is 1.0. If you want to amplify (values >1.0) you need to set the allow_boost to true in the [volume configuration object](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_volume_stream_config.html).
+
 ## Panning
 
 The volume can also be controlled for each channel separately by adding the channel number.: ```volume.setVolume(0.9, 0); volume.setVolume(0.5, 1); ```
