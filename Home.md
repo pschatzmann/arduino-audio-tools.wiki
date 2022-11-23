@@ -14,6 +14,7 @@
 - [Splitting and Merging Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Splitting-and-Merging-Audio)
 - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
 - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
+- [Pitch Shifting](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pitch-Shifting)
 - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
 - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
 - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
