@@ -34,7 +34,8 @@ SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
 In my test sketch this was giving a thuput of only 1.68 Mbytes per second.
-or a thread-save __RingBuffer__
+
+Here is a thread-save __RingBuffer__
 ```
 #include "AudioLibs/SynchronizedBuffer.h"
 
