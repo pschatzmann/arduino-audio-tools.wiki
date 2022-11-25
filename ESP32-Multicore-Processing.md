@@ -4,10 +4,21 @@ In this case I __strongly recommend__ to use the [arduino-freertos-addons](https
 
 However this only works on Microcontrollers using freertos (the ESP32). However I wanted to have a more generic solution so I added some additional functionality to my audio framework:
 
+- SynchronizedBufferRTOS: a FreeRTOS StreamBuffer implementation using the BaseBuffer API
 - Mutex: with different implementations per platform.
 - LockGuard: a RAII class for managing the Mutex
 - SynchronizedBuffer: which allows you to use any BaseBuffer implementation in a save way
-- SynchronizedBufferRTOS: a FreeRTOS StreamBuffer implementation using the BaseBuffer API
+
+## SynchronizedBufferRTOS
+
+If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. Just write the data with __writArray()__ and read it back with __readArry()__ like you would do with any other class which is based on [BaseBuffer](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_base_buffer.html)
+
+```
+#include "AudioLibs/SynchronizedBuffer.h"
+
+SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
+
+```
 
 ## SynchronizedBuffer
 
@@ -31,14 +42,4 @@ SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
 
-## SynchronizedBufferRTOS
-
-If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. 
-
-```
-#include "AudioLibs/SynchronizedBuffer.h"
-
-SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
-
-```
 
