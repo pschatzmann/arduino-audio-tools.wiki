@@ -2,7 +2,7 @@ So far I never needed to use any of the __ESP32 multicore functionality__ becaus
 
 In this case I __strongly recommend__ to use the [arduino-freertos-addons](https://github.com/pschatzmann/arduino-freertos-addons) which provides all the functionality you need in an elegant way: Just read the Readme of the project.
 
-However this only works on Microcontrollers using freertos (the ESP32). However I wanted to have a more generic solution so I added some additional functionality to my audio framework:
+However this only works on Microcontrollers using FreeRTOS (e.g. the ESP32). However I wanted to have a more generic solution so I added some additional functionality to my framework:
 
 - [SynchronizedBufferRTOS](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_synchronized_buffer_r_t_o_s.html): a FreeRTOS StreamBuffer implementation using the BaseBuffer API
 - [Mutex](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_mutex.html): with different implementations per platform.
