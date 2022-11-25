@@ -22,7 +22,7 @@ SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
 
 ## SynchronizedBuffer
 
-Here is an example how to use the SynchronizedBuffer class. Just wrap one of the existing buffer classes. Here is an example of a thread save  __Double Buffer__:
+Here is an example how to use the SynchronizedBuffer class. Just wrap one of the existing buffer classes. Here is an example of a thread-save  __Double Buffer__:
 
 ```
 #include "AudioLibs/SynchronizedBuffer.h"
@@ -32,7 +32,7 @@ NBuffer<int16_t> nbuffer(512,2);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
-or a thread save __RingBuffer__
+or a thread-save __RingBuffer__
 ```
 #include "AudioLibs/SynchronizedBuffer.h"
 
