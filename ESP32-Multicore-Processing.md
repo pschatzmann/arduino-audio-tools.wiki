@@ -32,7 +32,7 @@ NBuffer<int16_t> nbuffer(512,2);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
-or a RingBuffer
+or a thread save __RingBuffer__
 ```
 #include "AudioLibs/SynchronizedBuffer.h"
 
