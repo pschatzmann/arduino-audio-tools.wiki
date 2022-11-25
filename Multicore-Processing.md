@@ -19,7 +19,7 @@ If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. J
 SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
 
 ```
-In my test sketch I was measuring a thruput of 36.57-37.93
+In my test sketch I was measuring a thruput of 36.57-37.93 Mbytes per second.
 
 ## SynchronizedBuffer
 
