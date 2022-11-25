@@ -14,6 +14,8 @@ However this only works on Microcontrollers using freertos (the ESP32). However 
 Here is an example how to use this class. Just wrap one of the existing buffer classes e.g. a Double Buffer:
 
 ```
+#include "AudioLibs/SynchronizedBuffer.h"
+
 audio_tools::Mutex mutex;
 NBuffer<int16_t> nbuffer(512,2);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
@@ -21,6 +23,8 @@ SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 ```
 or a RingBuffer
 ```
+#include "AudioLibs/SynchronizedBuffer.h"
+
 audio_tools::Mutex mutex;
 RingBuffer<int16_t> nbuffer(512*4);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
@@ -32,6 +36,8 @@ SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. 
 
 ```
+#include "AudioLibs/SynchronizedBuffer.h"
+
 SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
 
 ```
