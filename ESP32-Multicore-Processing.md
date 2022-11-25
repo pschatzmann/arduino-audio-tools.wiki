@@ -1,0 +1,38 @@
+So far I never needed to use any of the ESP32 multicore functionality because all the examples are very simple and everything is fitting on a single core. However if you write some more complex scenarios which are e.g. updating a screen, process user input w/o impacting the audio you should use multiple tasks and you need to use a save way to communicate data between the tasks.
+
+In this case I strongly recommend to use the [arduino-freertos-addons](https://github.com/pschatzmann/arduino-freertos-addons) which provides all the functionality you need in an elegant way: Just read the Readme of the project.
+
+However this only works on Microcontrollers using freertos (the ESP32). However I wanted to have a more generic solution so I added some additional functionality to my audio framework:
+
+- Mutex: with different implementations per platform.
+- LockGuard: a RAII class for managing the Mutex
+- SynchronizedBuffer: which allows you to use any BaseBuffer implementation in a save way
+- SynchronizedBufferRTOS: a FreeRTOS StreamBuffer implementation using the BaseBuffer API
+
+## SynchronizedBuffer
+
+Here is an example how to use this class. Just wrap one of the existing buffer classes e.g. a Double Buffer:
+
+```
+audio_tools::Mutex mutex;
+NBuffer<int16_t> nbuffer(512,2);
+SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
+
+```
+or a RingBuffer
+```
+audio_tools::Mutex mutex;
+RingBuffer<int16_t> nbuffer(512*4);
+SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
+
+```
+
+## SynchronizedBufferRTOS
+
+If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. 
+
+```
+SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
+
+```
+
