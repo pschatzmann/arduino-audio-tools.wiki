@@ -21,7 +21,7 @@
 - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
 - [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust)
 - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
-- [ESP32 Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/ESP32-Multicore-Processing)
+- [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/ESP32-Multicore-Processing)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
 - [Using the Framework on other Microcontrollers w/o Arduino](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Framework-w-o-Arduino)
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
