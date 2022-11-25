@@ -19,6 +19,7 @@ If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. J
 SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
 
 ```
+In my test sketch I was measuring a thruput of 36.57-37.93
 
 ## SynchronizedBuffer
 
@@ -32,6 +33,7 @@ NBuffer<int16_t> nbuffer(512,2);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
+In my test sketch this was giving a thuput of only 1.68 Mbytes per second.
 or a thread-save __RingBuffer__
 ```
 #include "AudioLibs/SynchronizedBuffer.h"
@@ -41,6 +43,9 @@ RingBuffer<int16_t> nbuffer(512*4);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
+Here I was measuring 2.35 Mbytes per second.
+
+
 ## Examples
 
 - [SynchronizedBufferRTOS](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-basic-api/base-SynchronizedBufferRTOS/base-SynchronizedBufferRTOS.ino)
