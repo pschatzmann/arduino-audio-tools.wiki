@@ -44,7 +44,7 @@ RingBuffer<int16_t> nbuffer(512*4);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
-Here I was measuring 2.35 Mbytes per second.
+and I was measuring 2.35 Mbytes per second.
 
 
 ## Examples
