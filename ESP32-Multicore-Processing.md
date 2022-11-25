@@ -41,5 +41,8 @@ RingBuffer<int16_t> nbuffer(512*4);
 SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 
 ```
+## Examples
 
+- [SynchronizedBufferRTOS](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-basic-api/base-SynchronizedBufferRTOS/base-SynchronizedBufferRTOS.ino)
+- [Tests](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/tests/concurrency)
 
