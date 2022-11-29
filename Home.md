@@ -23,7 +23,7 @@
 - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
 - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
 - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
-- [Using the Framework on other Microcontrollers w/o Arduino](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Framework-w-o-Arduino)
+- [Using the Framework w/o Arduino](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Framework-w-o-Arduino)
 - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
 - [Supported Architectures](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
 - [Project Status](https://github.com/pschatzmann/arduino-audio-tools/wiki/Project-Status)
