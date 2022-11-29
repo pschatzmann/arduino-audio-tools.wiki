@@ -1,4 +1,9 @@
-I created an experimental feature whichs support the use of this framework w/o the Arduino API. So you can use it w.g. in a STM32 Cube IDE for STM32 programs.
+I support the use of this framework w/o the Arduino API. So you can use it e.g. 
+
+- with a STM32 Cube IDE for STM32 programs
+- use it with Jupyter in the xeus-cling kernel
+
+## Overview 
 
 Just compile your program after adding this library e.g. with the help of cmake and make sure that the preprocessor variable ARDUINO is __not defined__!
 
@@ -7,3 +12,9 @@ The linker will notifiy you about the missing methods that you need to implement
 - delay() - pause in milliseconds
 - HardwareSerial:: write(const uint8_t *buffer, size_t size) - for the output of the logger
 - millis() - milliseconds since start
+
+## Jupyter
+
+See [here](https://github.com/pschatzmann/arduino-audio-tools/blob/main/Jupyter.ipynb)
+
+
