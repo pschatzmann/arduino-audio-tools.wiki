@@ -17,8 +17,8 @@ The AudioPlayer supports
 There are quite a few options to choose from.
 - AudioSourceSD: Using the [Arduino SD library](https://www.arduino.cc/reference/en/libraries/sd/)
 - AudioSourceIdxSD: SD Library with an index file
-- AudioSourceSdFat: [SDFAT library](https://github.com/greiman/SdFat)
-- AudioSourceIdxSdFat: SDFAT library with index file
+- AudioSourceSDFAT: [SDFAT library](https://github.com/greiman/SdFat)
+- AudioSourceIdxSDFAT: SDFAT library with index file
 - AudioSourceSDMMC: ESP32 SDMMC library
 - AudioSourceIdxSDMMC: SDMMC library with index file 
 - AudioSourceSPIFFS: using the SPIFFS file system
