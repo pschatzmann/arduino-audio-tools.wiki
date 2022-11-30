@@ -12,6 +12,7 @@ Most of the functionality which I planned to provide is available:
 | AAC deconding          | tested  |          
 | MP3 deconding          | tested  |          
 | AAC encoding           | tested  |          
-| MP3 encoding           | open    |          
+| MP3 encoding           | tested* |          
 | Audio Player           | tested  |           
 
+* Requires PSRAM
