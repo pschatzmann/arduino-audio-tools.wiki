@@ -61,7 +61,7 @@ DIN   |	OUT (GPIO22)  | GPIO28
 
 ### Adafuit / UDA1334A Breakout Board
 
-<img src="https://www.pschatzmann.ch/wp-content/uploads/2021/07/3678-00.jpeg" width="300" />
+<img src="https://cdn-learn.adafruit.com/guides/cropped_images/000/001/837/medium640/thm.jpg" width="300" />
 
 It seems that most DACs from Adafruit have a different byte order then what the ESP32 expects and therefore you need to indicate the communication format as I2S_LSB: 
 ```
