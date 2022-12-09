@@ -23,7 +23,8 @@ Please double check the actual settings in AudioConfig.h for your Processor. The
 
 ### Pcm5102-Dac-Decoder
 
-![](https://www.pschatzmann.ch/wp-content/uploads/2020/03/Pcm5102-Dac-Decoder-I2S-Player-Assembled-Board-32Bit-384K-Beyond-Es9023-Pcm1794-For-Raspberry-Pi.jpg | width=200)
+<img src="https://www.pschatzmann.ch/wp-content/uploads/2020/03/Pcm5102-Dac-Decoder-I2S-Player-Assembled-Board-32Bit-384K-Beyond-Es9023-Pcm1794-For-Raspberry-Pi.jpg" width="200" />
+
 
 This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!
 
