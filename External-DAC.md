@@ -99,7 +99,8 @@ DIN   |	OUT (GPIO22)  | GPIO28
 
 
 ### 24-bit PCM5102 PCM5102A Stereo DAC Digital-to-analog Converter PLL Voice Module pHAT
-![](https://camo.githubusercontent.com/32b39f1dbbc0185d779de29d0aa3b94579e4004c7b6a9c32d7244de4ac762ef6/68747470733a2f2f7073636861747a6d616e6e2e6769746875622e696f2f61726475696e6f2d617564696f2d746f6f6c732f7265736f75726365732f6461632e6a706567)
+<img src="https://camo.githubusercontent.com/32b39f1dbbc0185d779de29d0aa3b94579e4004c7b6a9c32d7244de4ac762ef6/68747470733a2f2f7073636861747a6d616e6e2e6769746875622e696f2f61726475696e6f2d617564696f2d746f6f6c732f7265736f75726365732f6461632e6a706567" width="300" />
+
 
 I was struggling quite a big to have this one working, because it needs some additional connections:
 
