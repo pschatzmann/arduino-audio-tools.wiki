@@ -123,7 +123,7 @@ XMT  |	3V (**)       |  3V3
 
 ### HiLetgo PCM5102 I2S IIS Lossless Digital Audio DAC Decoder
 
-![](https://m.media-amazon.com/images/I/61PIfWJbQ0L._SL1100_.jpg)
+<img src="https://m.media-amazon.com/images/I/61PIfWJbQ0L._SL1100_.jpg" width="300" />
 
 This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!  SCK to ground seems to reduce noise.
 
