@@ -60,7 +60,7 @@ void setup(void) {
   out.begin(config);
 
   // Setup sine wave
-  sineWave.begin(config, N_B4);
+  sineWave.begin(config, N_B4); // frequency of note B4
 }
 
 ```
