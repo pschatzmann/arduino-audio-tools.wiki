@@ -20,7 +20,7 @@
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
   - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
 - Integration with Audio DSP Libraries
-  - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK)
+  - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK) [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk)
   - [Maximilian](https://github.com/pschatzmann/Maximilian) cross-platform and multi-target audio synthesis and signal processing library
   - [Mozzi](https://github.com/pschatzmann/Mozzi) A sound synthesis library for Arduino
   - [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust)
