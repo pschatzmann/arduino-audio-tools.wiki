@@ -4,12 +4,12 @@
   - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
   - [External ADCs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
   - [Audio Boards](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
+- [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
 - Transforming Audio Data
   - [Codecs / Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
-  - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
   - [Converting the Number of Channels](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Number-of-Input-and-Output-Channels)
   - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
