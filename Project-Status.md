@@ -16,4 +16,5 @@ Most of the functionality which I planned to provide is available:
 | Audio Player           | tested  |           
 
 * Requires PSRAM
+
 All tests were performed with an ESP32
