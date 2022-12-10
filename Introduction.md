@@ -9,6 +9,7 @@ To specify the __format__ of an audio stream we need to know:
 - how many channels are available (e.g. 2 channels with left and right data)
 - the sample rate (e.g. 44,1 kHz)
 
+The number of bits define the supported value range: 16 bit values are between -32768 and 32767.
 So a typical stream of audio data on Microcontrollers uses 16 bits and 2 channels and looks as follows :
 
 ![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/audio-layout.jpg)
