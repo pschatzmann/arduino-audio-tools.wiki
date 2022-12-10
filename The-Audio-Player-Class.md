@@ -24,6 +24,9 @@ There are quite a few options to choose from.
 - AudioSourceSPIFFS: using the SPIFFS file system
 - AudioSourceLittleFS: using the LittleFS file system
 
+## Other Sources
+- [AudioSource Callback](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_callback.html) Implement your own logic just by providing some simple callback methods
+- [AudioSource URL](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_u_r_l.html) Provide the Audio from the internet via different URLs
 
 If you select an index file based implementation, the system creates an index file and navigates using the content of the file. You can delete or reorder the content at your will to build your individual playlist! 
 
