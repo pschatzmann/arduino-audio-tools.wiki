@@ -74,7 +74,7 @@ void loop() {
    out.write(buffer, read);
 }
 ```
-There is one slight complication however: For some Stream implementations a write might not write out all data and we would need to implement some logic which is re-writing the remainder. To simplify things we can use the ```StreamCopy``` class, which will take care of this:
+There is one slight complication however: For some Stream implementations a write might not (be blocking and) write out all data and we would need to implement some logic which is re-writing the remainder. To simplify things we can use the ```StreamCopy``` class, which will take care of this:
 
 ```
 StreamCopy copier(out, sound);                             
