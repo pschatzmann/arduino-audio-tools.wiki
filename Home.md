@@ -14,16 +14,20 @@
   - [Converting the Number of Channels](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Number-of-Input-and-Output-Channels)
   - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
   - [Splitting and Merging Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Splitting-and-Merging-Audio)
-  - [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust)
-- [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
   - [Pitch Shifting](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pitch-Shifting)
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
   - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
+  - Integration with Audio DSP Libraries
+    - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK)
+    - [Maximilian](https://github.com/pschatzmann/Maximilian) cross-platform and multi-target audio synthesis and signal processing library
+    - [Mozzi](https://github.com/pschatzmann/Mozzi) A sound synthesis library for Arduino
+    - [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust)
 - Machine Learning
   - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
   - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
 - Advanced Topics
+  - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
   - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
 - Supported Architectures
