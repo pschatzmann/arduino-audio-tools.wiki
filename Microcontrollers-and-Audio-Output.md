@@ -9,6 +9,8 @@ The stream of PCM audio data can be copied to an audio sink in order to render t
 - __AnalogAudioStream__: Some processors are providing an analog output, this is usually an easy and good approach: The number of pins (and herewith output channels) however is usually very limited. ([example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-memory_mp3-analog))
 - __PWMAudioStream__: The last possibility is to simulate an analog output with the help of PWM by using a frequency which is beyond the audible range of 20 KHz. This method is supported by all processors and usually supports a bigger number of output pins. In terms of audio quality this is usually the worst option and it is recommended to use a low pass filter to transform the digital signal into an analog one. ([example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-memory_mp3-pwm))
 
+The complete list of the supported Input/Output classes can be found in the [class documentation](https://pschatzmann.github.io/arduino-audio-tools/html/group__io.html).
+
 __Output Devices__
 
 The analog or pwm output is not powerful enough to drive any speakers, but it is sufficient for some 
