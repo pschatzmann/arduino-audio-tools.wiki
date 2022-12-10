@@ -1,5 +1,5 @@
 - [An Introduction](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction)
-- [Audio Output with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Microcontrollers-and-Audio-Output)
+- [Audio Output and Input with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Input-and-Output)
 - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
 - [External ADCs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
 - [Audio Boards](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
