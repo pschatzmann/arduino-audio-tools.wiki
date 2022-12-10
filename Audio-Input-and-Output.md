@@ -33,5 +33,7 @@ Here are the most important classes, that can be used for reading audio data
 
 - __I2SStream__
 - __AnalogAudioStream__
+- __URLStream__
+- __File__
 
 The complete list of the supported Input/Output classes can be found in the [class documentation](https://pschatzmann.github.io/arduino-audio-tools/html/group__io.html).
