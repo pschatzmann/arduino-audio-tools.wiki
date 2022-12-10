@@ -84,7 +84,7 @@ The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
 ## Changing the Signal
 
-You can easily change the signal by chaining stream classes:
+You can easily change the signal by chaining [transformation stream classes](https://pschatzmann.github.io/arduino-audio-tools/html/group__transform.html):
 
 ```
 #include "AudioTools.h"
