@@ -37,3 +37,7 @@ In this case we need to use the -mem option when we compile the sketch to cpp co
 ```
 faust -mem fluteMIDI.dsp -o fluteMIDI.h
 ```
+
+## Examples
+
+[see here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust)
