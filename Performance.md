@@ -21,13 +21,16 @@ StreamCopy(Print &to, Stream &from, int buffer_size=DEFAULT_BUFFER_SIZE);
 ## AudioPlayer
 
 When you define the AudioSourceSdFat you can define the SPI speed in MHz in the constructor:
-I 
+
 ```
 AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int chipSelect = PIN_CS, int speedMHz = 2);
 ```
-
 ## URLStream
-The following is valid for the ESP32 only. If the USE_URLSTREAM_TASK is defined in AudioConfig.h, then URLStream uses it's own task and buffer to store the received (encoded) data which is defined by
+
+The URLStream is usually fast enough to stream Audio data. To optimize the settings you can try to play around with the copy buffer size which is provided in the constructor and the I2S Buffers.
+
+## URLStreamBuffered
+The following is valid for the ESP32 only. The URLStreamBuffered uses it's own task and buffer to store the received (encoded) data which is defined by
 
 - DEFAULT_BUFFER_SIZE,
 - URL_STREAM_BUFFER_COUNT
