@@ -27,13 +27,15 @@ AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int 
 ```
 ## URLStream
 
-The URLStream is usually fast enough to stream audio data. Make sure that you have a good wifi and network connection. To optimize the settings you can try to play around with the copy buffer size which is provided in the constructor and the I2S Buffers.
+The URLStream is usually fast enough to stream audio data. Make sure that you have a good wifi and network connection. To optimize the settings you can try to play around with the copy buffer size which is provided in the constructor and the I2S Buffers and the following parameters:
+
+- DEFAULT_BUFFER_SIZE,
+- URL_STREAM_BUFFER_COUNT
+
 
 ## URLStreamBuffered
 The following is valid for the ESP32 only. The URLStreamBuffered uses it's own task and buffer to store the received (encoded) data which is defined by
 
-- DEFAULT_BUFFER_SIZE,
-- URL_STREAM_BUFFER_COUNT
 
 In this case it is advisable to increase the URL_STREAM_BUFFER_COUNT and e.g. keep the I2S_BUFFER_COUNT as small as possible!
 
