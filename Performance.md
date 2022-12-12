@@ -35,8 +35,6 @@ The following is valid for the ESP32 only. The URLStreamBuffered uses it's own t
 - DEFAULT_BUFFER_SIZE,
 - URL_STREAM_BUFFER_COUNT
 
-In this case it is advisable to increase the URL_STREAM_BUFFER_COUNT and e.g. keep the I2S_BUFFER_COUNT as small as possible!
-
 The following parameters are also relevant:
 ```
 #define URL_STREAM_CORE 0
