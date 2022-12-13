@@ -24,8 +24,11 @@ void setup(void) {
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Info);
 
-  // define resample
-  resample.begin(1.5); 
+  // define resampling info
+  auto rcfg = resample.defaultConfig();
+  rcfg.channels = channels;
+  rcrg.step_size = 1.5;
+  resample.begin(rcfg);
 
   // Define CSV Output
   auto config = out.defaultConfig();
@@ -64,8 +67,10 @@ void setup(void) {
   AudioLogger::instance().begin(Serial, AudioLogger::Info);
 
   // define resampling info
-  resample.setAudioInfo(in.audioInfo());
-  resample.begin(1.5); 
+  auto rcfg = resample.defaultConfig();
+  rcfg.channels = channels;
+  rcrg.step_size = 1.5;
+  resample.begin(rcfg);
 
   // Define CSV Output
   auto config = out.defaultConfig();
@@ -85,11 +90,3 @@ void loop() {
 
 ```
 
-## Final Notes
-You can also use the regular pattern with if you prefer:
-```
-auto rcfg = resample.defaultConfig();
-rcfg.channels = channels;
-rcrg.step_size = 1.5;
-resample.begin(rcfg);
-```
