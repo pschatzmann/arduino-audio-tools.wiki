@@ -25,11 +25,7 @@ void setup(void) {
   AudioLogger::instance().begin(Serial, AudioLogger::Info);
 
   // define resample
-  auto cfgr = resample.defaultConfig();
-  cfgr.channels = channels;
-  cfgr.sample_rate_from = sample_rate; 
-  cfgr.sample_rate = 88200; 
-  resample.begin(cfgr); 
+  resample.begin(1.5); 
 
   // Define CSV Output
   auto config = out.defaultConfig();
@@ -67,12 +63,9 @@ void setup(void) {
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Info);
 
-  // define resample
-  auto cfgr = resample.defaultConfig();
-  cfgr.channels = channels;
-  cfgr.sample_rate_from = sample_rate; 
-  cfgr.sample_rate = 88200; 
-  resample.begin(cfgr); 
+  // define resampling info
+  resample.setAudioInfo(in.audioInfo());
+  resample.begin(1.5); 
 
   // Define CSV Output
   auto config = out.defaultConfig();
@@ -93,5 +86,10 @@ void loop() {
 ```
 
 ## Final Notes
-Some conversions require a special copy buffer size: In this case just set the copy size parameter in the constructor of [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_stream_copy.html)!
-
+You can also use the regular pattern with if you prefer:
+```
+auto rcfg = resample.defaultConfig();
+rcfg.channels = channels;
+rcrg.step_size = 1.5;
+resample.begin(rcfg);
+```
