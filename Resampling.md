@@ -1,4 +1,4 @@
-I have implemented some simple functionality to resample from an input rate to a output rate. This can be achieved with the help of the [ResampleStream class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_resample_stream.html). The resampling is done with the help of the step_size parameter:
+I have implemented some simple functionality to resample from an input rate to a output rate. This can be achieved with the help of the [ResampleStream class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_resample_stream.html). The resampling is done with the help of the step_size parameter. In an earlier version I was only supporting integer values, but I refactored the class to support a floating point step size:
 
 - If step_size is < 1 we perform an __upsamping__ and the pitch gets higher
 - If step_size is > 1  we perform an __downsamping__ and the pitch gets lower.
