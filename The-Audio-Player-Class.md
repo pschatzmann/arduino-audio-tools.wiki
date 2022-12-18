@@ -9,7 +9,7 @@ The AudioPlayer supports
 - __different Decoders__ for MP3, AAC, WAV. Just pass the desired decoder object to the constructor.
 - __Volume Control__ (by calling player.setVolume())
 - __Stopping and Resuming__ the processing (by calling player.stop() and player.play())
-- __Navigation__: You can move to the next file by calling player.next();
+- __Navigation__: You can move to the next file by calling player.next(), previous(), setIndex();
 - __Metadata__
 - __multiple processor architectures__
 
