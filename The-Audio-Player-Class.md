@@ -16,11 +16,11 @@ The AudioPlayer supports
 ## File Based Audio Sources
 There are quite a few options to choose from.
 - [AudioSourceSD](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_d.html): Using the [Arduino SD library](https://www.arduino.cc/reference/en/libraries/sd/)
-- AudioSourceIdxSD: SD Library with an index file
+- [AudioSourceIdxSD](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_idx_s_d.html): SD Library with an index file
 - [AudioSourceSDFAT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_d_f_a_t.html): [SDFAT library](https://github.com/greiman/SdFat)
-- AudioSourceIdxSDFAT: SDFAT library with index file
+- [AudioSourceIdxSDFAT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_idx_s_d_f_a_t.html): SDFAT library with index file
 - [AudioSourceSDMMC](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_d_m_m_c.html#a9ec33b3846c90d4cfd9098535ae2ae31): ESP32 SDMMC library
-- AudioSourceIdxSDMMC: SDMMC library with index file 
+- [AudioSourceIdxSDMMC](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_idx_s_d_m_m_c.html): SDMMC library with index file 
 - [AudioSourceSPIFFS](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_p_i_f_f_s.html): using the SPIFFS file system
 - [AudioSourceLittleFS](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_little_f_s.html): using the LittleFS file system
 
