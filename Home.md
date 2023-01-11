@@ -14,7 +14,7 @@
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
   - [Converting the Number of Channels](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Number-of-Input-and-Output-Channels)
   - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
-  - [Splitting and Merging Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Splitting-and-Merging-Audio)
+  - [Splitting and Merging/Mixing Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Splitting-and-Merging-Audio)
   - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
   - [Pitch Shifting](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pitch-Shifting)
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
