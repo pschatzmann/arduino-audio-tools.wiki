@@ -1,13 +1,14 @@
-[AudioEffects](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_effects.html) is the starting class to manage different type of audio effects (Distortion, Boost, Chorus etc). In the constructor of the AudioEffects class we pass the input to which we apply the effects. Finally we can use the [GeneratedSoundStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_generated_sound_stream.html) class to convert the AudioEffects as an input stream source. Here is an example how to set up the different objects: 
+[AudioEffectStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_effect_stream_t.html) is the starting class to manage different type of audio effects (Distortion, Boost, Chorus etc). In the constructor of the AudioEffectStream class we pass the input stream (or output stream) to which we apply the effects. 
+Here is an example how to set up the different objects: 
 
 ```
 #include "AudioTools.h"
 
 SineWaveGenerator<int16_t> sine;
-AudioEffects<SineWaveGenerator<int16_t>> effects(sine);
-GeneratedSoundStream<int16_t> in(effects); 
+GeneratedSoundStream<int16_t> sine_stream(sine); 
+AudioEffectStream effects(sine_stream);
 I2SStream out;
-StreamCopy copier(out, in); 
+StreamCopy copier(out, effects); 
 ```
 
 In the setup() we then assign one or multiple [Effect implementations](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_effect.html). 
@@ -26,21 +27,19 @@ void setup() {
 
   // Setup sound generation based on AudioKit settins
   sine.begin(cfg, 0);
-  in.begin(cfg);
-...
+  sine_stream.begin(cfg);
+  effects.begin(cfg);
+;...
 }
 ```
 
 ## Apply Effects on an Input Stream
 
-We can also use an Stream as input:
+We can use any Stream as input:
 ```
 AudioKitStream kit;
-AudioEffects<GeneratorFromStream<effect_t>> effects(kit,2, 1.0);
-GeneratedSoundStream<int16_t> in(effects);
+AudioEffectStream effects(kit);
 ```
-
-The 2 n the constructor indicates that the input stream has two channels and we can pass a factor to control the volume of the input.
 
 ## Loop
 In the loop you can just drive the output of the generated sound:
