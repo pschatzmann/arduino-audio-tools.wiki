@@ -33,7 +33,7 @@ void setup() {
 }
 ```
 
-## Apply Effects on an Input Stream
+## Apply Effects on any Input Stream
 
 We can use any Stream as input:
 ```
