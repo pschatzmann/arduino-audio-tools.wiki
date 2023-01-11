@@ -1,7 +1,7 @@
 [AudioEffectStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_effect_stream_t.html) is the starting class to manage different type of audio effects (Distortion, Boost, Chorus etc). In the constructor of the AudioEffectStream class we pass the input stream (or output stream) to which we apply the effects. 
 Here is an example how to set up the different objects: 
 
-```
+```C++
 #include "AudioTools.h"
 
 SineWaveGenerator<int16_t> sine;
