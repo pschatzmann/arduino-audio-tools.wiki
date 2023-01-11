@@ -64,3 +64,7 @@ AudioEffectStream effects(out);
 StreamCopy copier(effects, sine_stream); 
 ```
 
+## Limitations
+
+- Currently we support only an input and output with a bits_per_sample = 16 (=int16_t)
+- The Effects work only on one channel, so if you provide 2 channels, the are combined before applying the effects and then are replicated to give the correct channels as output
