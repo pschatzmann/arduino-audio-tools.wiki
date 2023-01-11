@@ -13,7 +13,7 @@ StreamCopy copier(out, effects);
 
 In the setup() we then assign one or multiple [Effect implementations](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_effect.html). 
 
-```
+```C++
 ADSRGain adsr(0.0001,0.0001, 0.9 , 0.0002);
 
 void setup() {
@@ -34,7 +34,7 @@ void setup() {
 ```
 ## Loop
 In the loop you can just drive the output of the generated sound:
-```
+```C++
 // copy the data
 void loop() {
   copier.copy();
@@ -45,7 +45,7 @@ void loop() {
 ## Apply Effects on any Input Stream
 
 We can use any Stream as input:
-```
+```C++
 AudioKitStream kit;
 AudioEffectStream effects(kit);
 ```
@@ -53,7 +53,7 @@ This is applying the effects on the audio provided by the microphone of the Audi
 
 ## Apply Effects on an an Output Stream
 We can also apply the effects on the output side by writing the audio data to the AudioEffectStream:
-```
+```C++
 
 #include "AudioTools.h"
 
