@@ -49,7 +49,7 @@ We can use any Stream as input:
 AudioKitStream kit;
 AudioEffectStream effects(kit);
 ```
-
+This is applying the effects on the audio provided by the microphone of the AudioKit.
 
 ## Apply Effects on an an Output Stream
 We can also apply the effects on the output side by writing the audio data to the AudioEffectStream:
