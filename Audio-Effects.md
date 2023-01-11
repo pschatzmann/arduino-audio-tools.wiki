@@ -50,6 +50,7 @@ AudioKitStream kit;
 AudioEffectStream effects(kit);
 ```
 This is applying the effects on the audio provided by the microphone of the AudioKit.
+[Example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-synthbasic2-audiokit/streams-synthbasic2-audiokit.ino)
 
 ## Apply Effects on an an Output Stream
 We can also apply the effects on the output side by writing the audio data to the AudioEffectStream:
