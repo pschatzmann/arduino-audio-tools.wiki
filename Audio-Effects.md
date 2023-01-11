@@ -29,7 +29,7 @@ void setup() {
   sine.begin(cfg, 0);
   sine_stream.begin(cfg);
   effects.begin(cfg);
-;...
+...
 }
 ```
 
@@ -50,4 +50,16 @@ void loop() {
 }
 ```
 
+## Apply Effects on an an Output Stream
+We can also apply the effects on the output side by writing the audio data to the AudioEffectStream:
+```
+
+#include "AudioTools.h"
+
+SineWaveGenerator<int16_t> sine;
+GeneratedSoundStream<int16_t> sine_stream(sine); 
+I2SStream out;
+AudioEffectStream effects(out);
+StreamCopy copier(effects, sine_stream); 
+```
 
