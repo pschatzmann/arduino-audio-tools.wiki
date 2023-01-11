@@ -32,6 +32,15 @@ void setup() {
 ...
 }
 ```
+## Loop
+In the loop you can just drive the output of the generated sound:
+```
+// copy the data
+void loop() {
+  copier.copy();
+}
+```
+
 
 ## Apply Effects on any Input Stream
 
@@ -41,14 +50,6 @@ AudioKitStream kit;
 AudioEffectStream effects(kit);
 ```
 
-## Loop
-In the loop you can just drive the output of the generated sound:
-```
-// copy the data
-void loop() {
-  copier.copy();
-}
-```
 
 ## Apply Effects on an an Output Stream
 We can also apply the effects on the output side by writing the audio data to the AudioEffectStream:
