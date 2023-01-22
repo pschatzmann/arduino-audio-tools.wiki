@@ -21,6 +21,6 @@ In my AudioTools I have quite a few sound effects and it is a challange to test 
 [xeus-cling](https://github.com/jupyter-xeus/xeus-cling) is a Jupyter kernel for C++ based on the C++ interpreter cling and the native implementation of the Jupyter protocol xeus. So we can use the AudioTools directly in Jupyterlab with Xeus/Cling!
 
 
-Further info can be found [here](https://github.com/pschatzmann/arduino-audio-tools/blob/main/Jupyter.ipynb)
+Further info can be found [here](https://nbviewer.org/github/pschatzmann/arduino-audio-tools/blob/main/jupyter/Jupyter.ipynb)
 
 
