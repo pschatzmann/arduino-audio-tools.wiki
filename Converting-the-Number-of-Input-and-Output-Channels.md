@@ -3,7 +3,7 @@ These classes are supporting both: the conversion on the __input__ and on the __
 
 ## Increasing Output Channels
 The input is providing 1 channel. We convert the data to 2 channels so that we can output to a stream with 2 channels.
-```
+```C++
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
