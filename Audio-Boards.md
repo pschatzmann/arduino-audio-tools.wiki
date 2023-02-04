@@ -6,7 +6,7 @@ The big advantage is that you don't need to bother about the wiring and you can 
 
 The AudioKitStream class can be used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit).
 
-Details how to install the library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
+Dependencies: Details how to install the related low level library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
 
 # VS1053 Audio Codec Modules
 
@@ -18,6 +18,6 @@ The __VS1053Stream__ class can be used as audio sink and you can use any SD libr
 
 Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
 
-Details how to install the library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
+Dependencies: Details how to install the related low level library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
 
 
