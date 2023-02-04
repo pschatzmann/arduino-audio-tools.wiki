@@ -40,6 +40,8 @@ Dependent on the example you might need to install some of the following librari
   - [flite](https://github.com/pschatzmann/arduino-flite) A Text to Speech Engine
   - [simple-tts](https://github.com/pschatzmann/arduino-simple-tts) A Simple TTS engine using prerecorded audio (e.g. to implement Talking Clock, Talking Numbers)
   - [espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) eSpeak NG is an open source speech synthesizer that supports more than hundred languages.
+- FFT
+  - See [separate chapter](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
 - Infrastructure
   - [SdFat Library](https://github.com/greiman/SdFat) to read and write files supporting SD cards with FAT16/FAT32 and exFAT
   - [freertos-addons](https://github.com/pschatzmann/arduino-freertos-addons) elegant C++ API for FreeRTOS
