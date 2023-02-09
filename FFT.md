@@ -10,7 +10,7 @@ The __length__ defines the number of samples that are used to run the FFT. The l
 - the memory which is needed 
 - the frequency resolution of the result (number of bins)   
 
-The length is also determining the __number of frequency bins__ following the following formula frequency bins = length / 2. A big length is consuming a lot of memory and uses more processing time, so make sure that you __keep the length as small as possible__: 512 might be a good starting value!
+The length is determining the __number of frequency bins__ with the following formula: frequency bins = length / 2. A big length is consuming a lot of memory and uses more processing time, so make sure that you __keep the length as small as possible__: 512 might be a good starting value!
 
 The __stride__ defines the number of samples that we use to advance at each step. If we do not define any stride we just consume the samples sequentially:
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/fft1.jpg" alt="FFT1" />
