@@ -7,8 +7,8 @@ Unfortunately the available memory on Microcontrollers is quite restricted and w
 On the desktop we can use the [FFmpeg project](https://www.ffmpeg.org/) which comes with a rich set of functionality. Unfortunately the situation is much more fragmented for Microcontrollers.
 
 I started to collect the relevant libraries and in order to make things simple to use I also added __a simple C++ API__ on top of the available libraries:
-- [AudioDecoder](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_decoder.html) convert an encoded format to PCM
-- [AudioEncoder](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_encoder.html) convert PCM data to the encoded format.
+- [AudioDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_decoder.html) convert an encoded format to PCM
+- [AudioEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_encoder.html) convert PCM data to the encoded format.
 
 ## Supported Codecs
 
@@ -58,7 +58,7 @@ If you want to use a codec, do not forget that you need to install the related l
 
 ## Decoding 
 
-I am also providing an integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) where you can use these libraries with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html) class:
+I am also providing an integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) where you can use these libraries with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html) class:
 
 ```
 #include "Arduino.h"
@@ -92,7 +92,7 @@ This method is used by __most codecs__.
 
 __Ogg (FLACDecoder) and Vorbis VorbisDecoder__ are using an alternative method which is pulling the data directly from an input stream:
 
-- [StreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_streaming_decoder.html)
+- [StreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder.html)
 
 ```
 #include "AudioTools.h"
@@ -126,7 +126,7 @@ void loop() {
 
 ## Encoding
 
-The encoding of audio data to a different format is also done with the help of the [EncodedAudioStream class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_encoded_audio_stream.html). The only difference (to the decoding examples) is that we pass an [Encoder](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_encoder.html) as argument. 
+The encoding of audio data to a different format is also done with the help of the [EncodedAudioStream class](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html). The only difference (to the decoding examples) is that we pass an [Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_encoder.html) as argument. 
 
 Here is the related Arduino sketch:
 ```

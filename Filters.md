@@ -6,9 +6,9 @@ I am supporting the following Filter implementations:
 - A Chain of Filters
 - Any Custom Filter Implementation
 
-Here is the [link to the documentation](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filter.html) 
+Here is the [link to the documentation](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_filter.html) 
 
-You will usually use these filter classes together with the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filtered_stream.html) class. The use of this class is quite flexible since the filter is applied when you read and when you write the data: So you can wrap either the copy source or the copy target stream in this class to achieve the same result.
+You will usually use these filter classes together with the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_filtered_stream.html) class. The use of this class is quite flexible since the filter is applied when you read and when you write the data: So you can wrap either the copy source or the copy target stream in this class to achieve the same result.
 
 ## Filter Example
 
@@ -58,7 +58,7 @@ void loop() {
 }
 
 ```
-The __first type parameter__ of the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_filtered_stream.html) specifies the __data format of the audio data__. On the ESP32 we usually deal with 16 bit signed integers hence we use __int16_t__. The __second typed parameter__ specifies the data type, that is used to specify the __filter parameters__ and do the __filter calculations__: float might be a good choice here. Then we pass the stream on which we want to apply the filter to as the __first parameter__ to the constructor. The __second parameter__ specifies the __number of channels__. When we use I2S we always get 2 channels!
+The __first type parameter__ of the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_filtered_stream.html) specifies the __data format of the audio data__. On the ESP32 we usually deal with 16 bit signed integers hence we use __int16_t__. The __second typed parameter__ specifies the data type, that is used to specify the __filter parameters__ and do the __filter calculations__: float might be a good choice here. Then we pass the stream on which we want to apply the filter to as the __first parameter__ to the constructor. The __second parameter__ specifies the __number of channels__. When we use I2S we always get 2 channels!
 
 We need to define separate filters for each channel: so ```inFiltered.setFilter(0, new FIR<float>(coef));``` is assigning a FIR filter to the channel 0 and ```inFiltered.setFilter(1, new FIR<float>(coef));``` is assigning a FIR filter to the channel 1.
 

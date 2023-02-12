@@ -4,14 +4,14 @@ In this case I __strongly recommend__ to use the [arduino-freertos-addons](https
 
 Unfortunately a StreamBuffer was missing and I wanted to have a platform independent solution, so I have added some additional functionality to my audio-tools:
 
-- [SynchronizedBufferRTOS](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_synchronized_buffer_r_t_o_s.html): a FreeRTOS StreamBuffer implementation using the BaseBuffer API
-- [Mutex](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_mutex.html): with different implementations per platform.
-- [LockGuard](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_lock_guard.html): a RAII class for managing the Mutex
-- [SynchronizedBuffer](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_synchronized_buffer.html): which allows you to use any BaseBuffer implementation in a save way
+- [SynchronizedBufferRTOS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_synchronized_buffer_r_t_o_s.html): a FreeRTOS StreamBuffer implementation using the BaseBuffer API
+- [Mutex](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mutex.html): with different implementations per platform.
+- [LockGuard](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_lock_guard.html): a RAII class for managing the Mutex
+- [SynchronizedBuffer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_synchronized_buffer.html): which allows you to use any BaseBuffer implementation in a save way
 
 ## SynchronizedBufferRTOS
 
-If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. Just write the data with __writeArray()__ on one Task and read it back with __readArry()__ from the other task. It is the same API you would use with any other class which is based on [BaseBuffer](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_base_buffer.html)
+If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. Just write the data with __writeArray()__ on one Task and read it back with __readArry()__ from the other task. It is the same API you would use with any other class which is based on [BaseBuffer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_base_buffer.html)
 
 ```
 #include "AudioLibs/SynchronizedBuffer.h"

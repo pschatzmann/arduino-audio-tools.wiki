@@ -1,6 +1,6 @@
 It is pretty simple to build a simple audio player with the help of the Stream API. E.g. a SD file is a subclass of an Arduino Stream, so all you need to do is to copy from the file stream to the desired output stream. Finally you need to add some logic which handles the end of file to automatically process the next file and maybe a status flag to halt and continue the processing. In addition it adds only a little bit of additional complexity to add volume control and meta data support.
 
-In order to simplify things, I decided to provide this functionality as well and to prove the point: The [AudioPlayer class](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_player.html) took only 120 lines of code to implement!
+In order to simplify things, I decided to provide this functionality as well and to prove the point: The [AudioPlayer class](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_player.html) took only 120 lines of code to implement!
 
 The AudioPlayer supports 
 
@@ -15,21 +15,21 @@ The AudioPlayer supports
 
 ## File Based Audio Sources
 There are quite a few options to choose from.
-- [AudioSourceSD](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_d.html): Using the [Arduino SD library](https://www.arduino.cc/reference/en/libraries/sd/)
-- [AudioSourceIdxSD](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_idx_s_d.html): SD Library with an index file
-- [AudioSourceSDFAT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_d_f_a_t.html): [SDFAT library](https://github.com/greiman/SdFat)
-- [AudioSourceIdxSDFAT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_idx_s_d_f_a_t.html): SDFAT library with index file
-- [AudioSourceSDMMC](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_d_m_m_c.html#a9ec33b3846c90d4cfd9098535ae2ae31): ESP32 SDMMC library
-- [AudioSourceIdxSDMMC](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_idx_s_d_m_m_c.html): SDMMC library with index file 
-- [AudioSourceSPIFFS](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_s_p_i_f_f_s.html): using the SPIFFS file system
-- [AudioSourceLittleFS](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_little_f_s.html): using the LittleFS file system
+- [AudioSourceSD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_d.html): Using the [Arduino SD library](https://www.arduino.cc/reference/en/libraries/sd/)
+- [AudioSourceIdxSD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_idx_s_d.html): SD Library with an index file
+- [AudioSourceSDFAT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_d_f_a_t.html): [SDFAT library](https://github.com/greiman/SdFat)
+- [AudioSourceIdxSDFAT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_idx_s_d_f_a_t.html): SDFAT library with index file
+- [AudioSourceSDMMC](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_d_m_m_c.html#a9ec33b3846c90d4cfd9098535ae2ae31): ESP32 SDMMC library
+- [AudioSourceIdxSDMMC](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_idx_s_d_m_m_c.html): SDMMC library with index file 
+- [AudioSourceSPIFFS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_p_i_f_f_s.html): using the SPIFFS file system
+- [AudioSourceLittleFS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_little_f_s.html): using the LittleFS file system
 
 If you select an index file based implementation, the system creates an index file and navigates using the content of the file. You can delete or reorder the content at your will to build your individual playlist! 
 
 ## Other Sources
 
-- [AudioSource Callback](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_callback.html) Implement your own logic just by providing some simple callback methods
-- [AudioSource URL](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_source_u_r_l.html) Provide the Audio from the internet via different URLs
+- [AudioSource Callback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) Implement your own logic just by providing some simple callback methods
+- [AudioSource URL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_u_r_l.html) Provide the Audio from the internet via different URLs
 
 
 ## Examples

@@ -4,7 +4,7 @@ This project can also be used to output the sound on Linux, Windows and OS/X.
 
 You just need to provide an Arduino Sketch together with this [CMakeLists.txt](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-desktop/generator/CMakeLists.txt) file. Just replace the example generator.ino with your sketch file in the add_executable line.
 
-In your sketch you can use the [PortAudioStream](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_port_audio_stream.html) class which uses [PortAudio](http://www.portaudio.com/) to input or output audio. 
+In your sketch you can use the [PortAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_port_audio_stream.html) class which uses [PortAudio](http://www.portaudio.com/) to input or output audio. 
 
 Alternatively you can also use the StdioStream class to input or output data (in Linux or OS/X) togheter with pipes: e.g. ```./generator | aplay -f cd``` is playing the output of the generator with the help of the aplay command.
 

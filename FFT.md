@@ -24,12 +24,12 @@ As you can see in the image above the last length-stride samples are reprocessed
 
 ## RealFFT
 
-In our framework we can use the [AudioRealFFT](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_audio_real_f_f_t.html) class as copy destination. 
-You start the processing by calling the begin method which is expecting [configuration information](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_config.html) where we define the __length__ and __stride__. We also need to provide the regular __audio parameters__ (channels, sample_rate, bits_per_sample). Finally we can define a __callback method__ which will be called when we get a new result. 
+In our framework we can use the [AudioRealFFT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_real_f_f_t.html) class as copy destination. 
+You start the processing by calling the begin method which is expecting [configuration information](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_audio_f_f_t_config.html) where we define the __length__ and __stride__. We also need to provide the regular __audio parameters__ (channels, sample_rate, bits_per_sample). Finally we can define a __callback method__ which will be called when we get a new result. 
 
 In order to determine the result 
 
-- we can use the __result()__ method which provides the best [AudioFFTResult](https://pschatzmann.github.io/arduino-audio-tools/html/structaudio__tools_1_1_audio_f_f_t_result.html) or 
+- we can use the __result()__ method which provides the best [AudioFFTResult](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_audio_f_f_t_result.html) or 
 - if we want to get the N best values we can call the __resultArray()__ method to which we pass an array of AudioFFTResult.
 - The __magnitudes()__ method returns the array of all magnitudes and has the length that can be determinded by the size() method. You can determine the corresponding frequencies by calling __frequency(int idx)__
 - If you are limited on memory you can loop from 0 to size() and call the __magnitude(int idx)__ and __frequency(int idx)__ methods instead.
@@ -44,7 +44,7 @@ An [example can be found on Github](https://github.com/pschatzmann/arduino-audio
 
 
 ## Window Functions
-FFT windows reduce the effects of leakage but can not eliminate leakage entirely. In effect, they only change the shape of the leakage. In addition, each type of window affects the spectrum in a slightly different way. For further details, I recommend to consult [Wikipedia](https://en.wikipedia.org/wiki/Window_function). We support the the following [Window Functions](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_window_function.html), but you can easily add your own subclasses. If you have enough memory, I recommend that you use the buffered implementation:
+FFT windows reduce the effects of leakage but can not eliminate leakage entirely. In effect, they only change the shape of the leakage. In addition, each type of window affects the spectrum in a slightly different way. For further details, I recommend to consult [Wikipedia](https://en.wikipedia.org/wiki/Window_function). We support the the following [Window Functions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_window_function.html), but you can easily add your own subclasses. If you have enough memory, I recommend that you use the buffered implementation:
 
 ```
 RealFFT fft;
@@ -58,7 +58,7 @@ cfg.window_function = new Hamming();
 ## Other FFT Implementation
 
 Alternatively you can use the __KissFFT__, __ESP32-FFT__ which you will need to __install separately__:
-Some additional implementations are based on [ARM CMSIS DSP](https://arm-software.github.io/CMSIS_5/DSP/html/index.html) and [Espressif DSP Library](https://docs.espressif.com/projects/esp-dsp/en/latest/esp-dsp-library.html) which are part of the corresponding Arduino implementations.
+Some additional implementations are based on [ARM CMSIS DSP](https://arm-software.github.io/CMSIS_5/DSP/index.html) and [Espressif DSP Library](https://docs.espressif.com/projects/esp-dsp/en/latest/esp-dsp-library.html) which are part of the corresponding Arduino implementations.
 
 -----------------------------------------------
 | Ext Library |Include         | Class Name
