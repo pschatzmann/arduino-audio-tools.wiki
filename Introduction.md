@@ -1,6 +1,6 @@
 ## Audio Data
 Audio data on microcontrollers is usually represented as a __stream of signed integers__ that oscillate around 0. This audio format is usually called __PCM__ or __RAW__. 
-![Stream](https://pschatzmann.github.io/Resurces/img/serial_plotter.png)
+![Stream](https://pschatzmann.github.io/Resources/img/serial_plotter.png)
 
 
 To specify the __format__ of an audio stream we need to know:
