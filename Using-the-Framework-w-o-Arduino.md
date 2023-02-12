@@ -1,4 +1,4 @@
-I support the use of this framework w/o the Arduino API. So you can use it e.g. 
+We support the use of this framework w/o the Arduino API. So you can use it e.g. 
 
 - with a STM32 Cube IDE for STM32 programs
 - Espressif IDF
