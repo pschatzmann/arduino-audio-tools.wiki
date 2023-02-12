@@ -39,7 +39,7 @@ VDD  |	5V           | VBUS
 
 ### I2S 3W Class D Amplifier Breakout - MAX98357A
 
-<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A-CN.jpeg" width="300" />
+<img src="https://pschatzmann.github.io/Resources/img/MAX98357A-CN.jpeg" width="300" />
 
 This module provides an I2S DAC with a mono amplifier and you just need to connect a speaker. 
 ```
@@ -80,7 +80,7 @@ BCLK |	BCK (GPIO15) | GPIO27
 
 ### Adafuit / I2S 3W Class D Amplifier Breakout - MAX98357A
 
-<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/MAX98357A.jpg" width="300" />
+<img src="https://pschatzmann.github.io/Resources/img/MAX98357A.jpg" width="300" />
 
 It seems that most DACs from Adafruit have a different byte order then what the ESP32 expects and therefore you need to indicate the communication format as I2S_LSB: 
 ```
