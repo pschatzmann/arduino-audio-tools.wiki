@@ -1,6 +1,6 @@
 Here is a list of the __most frequent analog to digital converters__ that can be used as I2S source by the framework. When you have a new device I recommend to start with the [streams-i2s-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-i2s-serial) sketch so that you can verify the data that you receive. A typical 2 channel int16_t audio signal might look as this:
 
-![Signal](https://pschatzmann.github.io/arduino-audio-tools/resources//serial-plotter-01.png)
+![Signal](https://pschatzmann.github.io/Resources/img//serial-plotter-01.png)
 
 __Some modules only provide data on one channel and sometimes the other channel contains noise! So there is no point in trying any other sketch before you have a clear understanding of your module!__
 
@@ -40,7 +40,7 @@ Some processors (the ESP32) support __input and output at the same time__. For t
 
 __INMP441 Mems Microphone__
 
-![INMP441](https://pschatzmann.github.io/arduino-audio-tools/resources/inmp441.jpeg)
+![INMP441](https://pschatzmann.github.io/Resources/img/inmp441.jpeg)
 
 The INMP441 is a high-performance, low power, digital-output, omnidirectional MEMS microphone with a bottom port. The complete INMP441 solution consists of a MEMS sensor, signal conditioning, an analog-to-digital converter, anti-aliasing filters, power management, and an industry-standard 24-bit I²S interface. The I²S interface allows the INMP441 to connect directly to digital processors, such as DSPs and microcontrollers, without the need for an audio codec in the system.
 
@@ -84,7 +84,7 @@ the ESP32 is acting as master.
 
 ## Pins
 
-![i2s-adc](https://pschatzmann.github.io/arduino-audio-tools/resources/I2S-ADC.jpg)
+![i2s-adc](https://pschatzmann.github.io/Resources/img/I2S-ADC.jpg)
 
 
 | i2s-ADC  |  ESP32
