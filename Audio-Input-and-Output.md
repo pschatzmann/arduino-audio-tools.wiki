@@ -15,11 +15,11 @@ __Output Devices__
 The analog or pwm output is not powerful enough to drive any speakers, but it is sufficient for some 
 - Earphones
 
-![Earphones](https://pschatzmann.github.io/arduino-audio-tools/resources/earphones.jpg)
+![Earphones](https://pschatzmann.github.io/Resources/img/earphones.jpg)
 
 - Piezo Electric Elements
 
-![Piezo Element](https://pschatzmann.github.io/arduino-audio-tools/resources/piezo.jpeg)
+![Piezo Element](https://pschatzmann.github.io/Resources/img/piezo.jpeg)
 
 - Speakers
 
