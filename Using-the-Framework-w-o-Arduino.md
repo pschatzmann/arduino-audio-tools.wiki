@@ -1,8 +1,8 @@
 We support the use of this framework w/o the Arduino API. So you can use it e.g. 
 
-- with a STM32 Cube IDE for STM32 programs
-- Espressif IDF
-- use it with Jupyter in the xeus-cling kernel
+- with a __STM32 Cube IDE__ for STM32 programs
+- __Espressif IDF__
+- use it with __Jupyter__ in the xeus-cling kernel
 
 ## Overview 
 
