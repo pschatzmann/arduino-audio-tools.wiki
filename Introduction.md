@@ -12,7 +12,7 @@ To specify the __format__ of an audio stream we need to know:
 The number of bits define the supported value range: 16 bit values are between -32768 and 32767.
 So a typical stream of audio data on Microcontrollers uses 16 bits and 2 channels and looks as follows :
 
-![Stream](https://pschatzmann.github.io/arduino-audio-tools/resources/audio-layout.jpg)
+![Stream](https://pschatzmann.github.io/Resources/img/audio-layout.jpg)
 
 Please note that on regular computers you often also find floats which are scaled between -1.0 and 1.0. Since floating point operations are expensive, this is however usually avoided on Microcontrollers.
 
