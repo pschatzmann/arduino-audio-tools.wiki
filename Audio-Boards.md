@@ -1,5 +1,5 @@
 # ESP32-A1S Based Audio Boards
-There are several __ESP32-A1S__ based Audio Boards: The AI-Thinker AudioKit is a popular example, the LyraT is another. 
+There are several __ESP32-A1S__ based Audio Boards: The AI-Thinker AudioKit is a popular example, the Espressif LyraT is another. 
 The big advantage is that you don't need to bother about the wiring and you can just use the built in SD drive, microphone and amplifier.
 
 <img src="https://pschatzmann.github.io/Resources/img/audio-toolkit.png" alt="Audio Kit" />
