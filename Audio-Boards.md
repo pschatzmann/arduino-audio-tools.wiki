@@ -22,6 +22,8 @@ __Dependencies:__ Details how to install the related low level library can be fo
 
 # WM8960 Audio Codec Modules
 
+The WM8960Stream class can be used as audio source and audio sink.
+
 __Dependencies:__ Details how to install the related low level library can be found in the [arduino-wm8960 project](https://github.com/pschatzmann/arduino-wm8960.git) 
 
 
