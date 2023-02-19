@@ -137,13 +137,8 @@ GND  |	GND           |  GND
 VIN  |	5V            |  VBUS
 
 
-## SPI Devices
+## Audio Boards
 
-### VS1003 / VS1053 
-
-- [Overview](https://github.com/pschatzmann/arduino-vs1053)
-- [Breakout Boards](https://github.com/pschatzmann/arduino-vs1053/wiki/Pinouts-for-Processors-and-Tested-Boards)
-
-
+See the [next chapter](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
 
 
