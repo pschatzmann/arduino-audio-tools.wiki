@@ -4,9 +4,8 @@ This project is guided by the following goals:
 - Use base concept of Arduino __Streams__ to read and write Audio Data
 - Separate between __basic API__ (e.g I2SStream) and __platform specific driver classes__
 - __Avoid__ any other __Arduino__ or C++ __data structures__ that might not be available in all platforms (e.g. String, string)
-- If compiled outside of Arduino use our own Stream and Print implementation
 - Support __cmake__ so that software can be built on the desktop
-- Try to be as platform independent as possible
+- Try to be as platform independent as possible: If compiled outside of Arduino use our own Stream and Print implementation
 - Provide all basic classes by importing "AudioTools.h"
 - Extended functionality which relies on __external libraries__ needs to be imported separately:
   - [AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioCodecs)
