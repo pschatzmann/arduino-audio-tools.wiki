@@ -1,12 +1,11 @@
 This project is guided by the following goals:
 
-- __Header only__ implementation (so that there is no need for any compiled static or dynamic library)
+- __Header only__ implementation (so that there is no need for any compiled static or dynamic library). Provide all basic classes by importing "AudioTools.h"
 - Use base concept of Arduino __Streams__ to read and write Audio Data
 - Separate between __basic API__ (e.g I2SStream) and __platform specific driver classes__
 - Try to be as platform independent as possible: 
   - If compiled outside of Arduino use our own Stream and Print implementation
   - __Avoid__ any other __Arduino__ or C++ __data structures__ that might not be available in all platforms (e.g. Arduino String, c++ string)
-- Provide all basic classes by importing "AudioTools.h"
 - Extended functionality which relies on __external libraries__ needs to be imported separately:
   - [AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioCodecs)
   - [AudioLibs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioLibs)
