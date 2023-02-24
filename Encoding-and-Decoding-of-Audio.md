@@ -60,7 +60,7 @@ If you want to use a codec, do not forget that you need to install the related l
 
 I am also providing an integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) where you can use these libraries with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html) class:
 
-```
+```C++
 #include "Arduino.h"
 #include "AudioTools.h"
 #include "AudioCodecs/CodecMP3Helix.h"
@@ -94,7 +94,7 @@ __Ogg (FLACDecoder) and Vorbis VorbisDecoder__ are using an alternative method w
 
 - [StreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder.html)
 
-```
+```C++
 #include "AudioTools.h"
 #include "AudioCodecs/CodecVorbis.h"
 
@@ -129,7 +129,7 @@ void loop() {
 The encoding of audio data to a different format is also done with the help of the [EncodedAudioStream class](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html). The only difference (to the decoding examples) is that we pass an [Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_encoder.html) as argument. 
 
 Here is the related Arduino sketch:
-```
+```C++
 #include "AudioTools.h"
 #include "SdFat.h"
 
