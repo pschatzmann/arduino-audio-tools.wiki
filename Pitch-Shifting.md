@@ -14,7 +14,7 @@ Since a variable pitch ring buffer is key to this approach, I am providing __dif
 
 I am just __generating a sine wave__ and __run it thru the pitch conversion__. Here is the Arduino sketch that just prints out a signal. The result can then be __analysed in the Serial Plotter__:
 
-```
+```C++
 #include "AudioTools.h"
 
 float pitch_shift = 1.3;
