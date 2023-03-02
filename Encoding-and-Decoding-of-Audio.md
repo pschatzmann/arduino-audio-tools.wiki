@@ -168,3 +168,9 @@ void loop(){
 ```
 We create an input stream which is based on some sound generator. In the out_stream we indicate the final output stream (which is a file in the example) and the encoder that is used when the data is written: _GeneratedSoundStream -copy-> EncodedAudioStream -> File_
 
+Please note the following:
+
+- you need to make sure that the file content is written to the file by calling audioFile.close() at the end - or by flushing the individual writes.
+- call out_stream.begin() before you write to a new file, this makes sure that the header file is written.
+- delete the file or move to the beginning. Otherwise the content is just appended!
+
