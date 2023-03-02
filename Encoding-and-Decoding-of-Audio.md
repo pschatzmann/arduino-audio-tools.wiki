@@ -163,6 +163,7 @@ void setup(){
 
 void loop(){
     copier.copy();  
+    // audioFile.flush(); // force write down of data
 }
 ```
 We create an input stream which is based on some sound generator. In the out_stream we indicate the final output stream (which is a file in the example) and the encoder that is used when the data is written: _GeneratedSoundStream -copy-> EncodedAudioStream -> File_
