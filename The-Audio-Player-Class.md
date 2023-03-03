@@ -14,7 +14,7 @@ The AudioPlayer supports
 - __multiple processor architectures__
 
 ## File Based Audio Sources
-There are quite a few options to choose from.
+There are quite a few options to choose from (when using an ESP32).
 - [AudioSourceSD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_d.html): Using the [Arduino SD library](https://www.arduino.cc/reference/en/libraries/sd/)
 - [AudioSourceIdxSD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_idx_s_d.html): SD Library with an index file
 - [AudioSourceSDFAT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_d_f_a_t.html): [SDFAT library](https://github.com/greiman/SdFat)
@@ -25,6 +25,8 @@ There are quite a few options to choose from.
 - [AudioSourceLittleFS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_little_f_s.html): using the LittleFS file system
 
 If you select an index file based implementation, the system creates an index file and navigates using the content of the file. You can delete or reorder the content at your will to build your individual playlist! 
+
+For the other platforms (e.g. RP2040) I concentrated to have the SDFAT based implementation working. Please feel free to extend the support of the other implementations to other processors as well and help the project by submitting a pull request.
 
 ## Other Sources
 
