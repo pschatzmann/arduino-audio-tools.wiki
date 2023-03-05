@@ -50,12 +50,31 @@ This module provides an I2S DAC with a mono amplifier and you just need to conne
 ```
 DAC   |	ESP32         |  RP2040
 ----- |---------------|----------
-VDD   |	5V (or 3.3V)  | VBUS 
+VIN   |	5V (or 3.3V)  | VBUS 
 GND   |	GND           | GND
 LRC   |	WS (GPIO14)   | GPIO26
 BCLK  |	BCK (GPIO15)  | GPIO27
 DIN   |	OUT (GPIO22)  | GPIO28
 
+
+### Adafuit / I2S 3W Class D Amplifier Breakout - MAX98357A
+
+<img src="https://pschatzmann.github.io/Resources/img/MAX98357A.jpg" width="300" />
+
+It seems that most DACs from Adafruit have a different byte order then what the ESP32 expects and therefore you need to indicate the communication format as I2S_LSB: 
+```
+  auto config = i2sStream.defaultConfig(TX_MODE);
+  config.i2s_format = I2S_LSB_FORMAT;
+  i2sStream.begin(config);
+
+```
+DAC   |	ESP32         |  RP2040
+----- |---------------|----------
+VIN   |	5V (or 3.3V)  | VBUS 
+GND   |	GND           | GND
+LRC   |	WS (GPIO14)   | GPIO26
+BCLK  |	BCK (GPIO15)  | GPIO27
+DIN   |	OUT (GPIO22)  | GPIO28
 
 
 
@@ -77,25 +96,6 @@ GND  |	GND          | GND
 WSEL |	WS (GPIO14)  | GPIO26
 DIN  |	OUT (GPIO22) | GPIO28
 BCLK |	BCK (GPIO15) | GPIO27
-
-### Adafuit / I2S 3W Class D Amplifier Breakout - MAX98357A
-
-<img src="https://pschatzmann.github.io/Resources/img/MAX98357A.jpg" width="300" />
-
-It seems that most DACs from Adafruit have a different byte order then what the ESP32 expects and therefore you need to indicate the communication format as I2S_LSB: 
-```
-  auto config = i2sStream.defaultConfig(TX_MODE);
-  config.i2s_format = I2S_LSB_FORMAT;
-  i2sStream.begin(config);
-
-```
-DAC   |	ESP32         |  RP2040
------ |---------------|----------
-VDD   |	5V (or 3.3V)  | VBUS 
-GND   |	GND           | GND
-LRC   |	WS (GPIO14)   | GPIO26
-BCLK  |	BCK (GPIO15)  | GPIO27
-DIN   |	OUT (GPIO22)  | GPIO28
 
 
 ### 24-bit PCM5102 PCM5102A Stereo DAC Digital-to-analog Converter PLL Voice Module pHAT
