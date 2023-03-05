@@ -4,7 +4,7 @@ The big advantage is that you don't need to bother about the wiring and you can 
 
 <img src="https://pschatzmann.github.io/Resources/img/audio-toolkit.png" alt="Audio Kit" />
 
-The AudioKitStream class can be used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit).
+The [AudioKitStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_kit_stream.html) class can be used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit).
 
 __Dependencies:__ Details how to install the related low level library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
 
@@ -15,7 +15,7 @@ Not all Microcontrollers support I2S and many do not have enough memory or speed
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1053.jpg" alt="VS1053 Board" width="400"/>
 
 
-The __VS1053Stream__ class can be used as audio sink and you can use any SD library to access the audio files.
+The [VS1053Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_v_s1053_stream.html) class can be used as audio sink and you can use any SD library to access the audio files.
 
 Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
 
@@ -23,7 +23,7 @@ __Dependencies:__ Details how to install the related low level library can be fo
 
 # WM8960 Audio Codec Modules
 
-The WM8960Stream class can be used as audio source and audio sink.
+The [WM8960Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_w_m8960_stream.html) class can be used as audio source and audio sink.
 
 __Dependencies:__ Details how to install the related low level library can be found in the [arduino-wm8960 project](https://github.com/pschatzmann/arduino-wm8960.git) 
 
