@@ -48,6 +48,7 @@ Dependent on the example you might need to install some of the following librari
   - [TinyHttp](https://github.com/pschatzmann/TinyHttp) a http server that also supports audio for multiple users
 - Synthesizer
   - [YM2413](https://github.com/pschatzmann/MD_YM2413) a great API for the YM2413 paired with a not so great simulator
+  - [Commodore 64 SID](https://github.com/pschatzmann/SIDPlayer)
 - Machine Learning
   - [Tensorflow Lite](https://github.com/pschatzmann/tflite-micro-arduino-examples) Machine Learning for Arduino 
 
