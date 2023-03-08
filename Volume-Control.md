@@ -8,7 +8,7 @@ If you represent the sound with an int16_t then at maximum volume the values as 
 
 In order to be able to handle the volume for encoded data properly, I have created the [VolumeStream class](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_stream.html). You can just wrap your final PCM output class that should be controlled. In the following example we implement the following chain:  _URLStream -copy-> EncodedAudioStream -> VolumeStream -> I2SStream_.
 
-```
+```C++
 #include "AudioTools.h"
 #include "AudioCodecs/CodecMP3Helix.h"
 
@@ -63,7 +63,7 @@ The x axis represents the provided input value and the y axis the resulting mult
 
 By default the [VolumeStream class](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_stream.html) is using the [SimulatedAudioPot](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_simulated_audio_pot.html) implementation, but you can select a different implementation or a Simulated Pot with different parameter values:
 
-```
+```C++
 
 VolumeStream volume(i2s);
 LogarithmicVolumeControl lvc(0.1);
@@ -81,7 +81,7 @@ Last, but not least: if you already use an __physical audio potentiometer__ as i
 
 If the input is simple PCM data you can also use the [ConverterScaler](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_converter_scaler.html) class to set the volume. Here is an example sketch which just sends some generated output to the serial monitor :
 
-```
+```C++
 #include "AudioTools.h"
 
 using namespace audio_tools;  
