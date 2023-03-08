@@ -57,7 +57,7 @@ The volume can also be controlled for each channel separately by adding the chan
 
 Sound is not perceived in a linear way. Therefore the potentiometers that are used in audio are approximating a logarithmic curve. I am providing different [VolumeControl](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_control.html) implementations which try to represent different yield curves, so that you can still use a linear potentiometer to control the volume. 
 
-![DAC](https://pschatzmann.github.io/arduino-audio-tools/resources/VolumeControl.png)
+![DAC](https://pschatzmann.github.io/Resources/img/VolumeControl.png)
 
 The x axis represents the provided input value and the y axis the resulting multiplication factor.
 
