@@ -86,6 +86,9 @@ I am providing some __examples__ that demonstrate how to use Faust
 - to [processes an input signal - Guitarix ](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust/streams-i2s-faust_guitarix-i2s) 
 - [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust)
 
+#### Text to Speech TTS
+
+There are quite a [few alternative examples to do Text to Speech](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts)
 
 #### Building an executable for the Desktop
 
