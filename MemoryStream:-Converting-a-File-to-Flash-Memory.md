@@ -6,7 +6,7 @@ You can convert the original file to a c file with the __xxd__ tool.
 e.g. with "xxd -i file_example_WAV_1MG.raw file_example_WAV_1MG.c"
 
 After you generated the file you need to add the const qualifier to the generated array definition. E.g 
-```
+```C++
 const unsigned char file_example_WAV_1MG_raw[] = {
 ```
 to make sure that the data is ending up in PROGMEM.
