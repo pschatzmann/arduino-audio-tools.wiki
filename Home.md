@@ -32,7 +32,7 @@
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
   - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
-  - [Using AudioTools in Jupyterlab](https://nbviewer.org/github/pschatzmann/arduino-audio-tools/blob/main/jupyter/Jupyter.ipynb)
+  - [Using AudioTools in Jupyterlab](https://github.com/pschatzmann/arduino-audio-tools/wiki/Jupyterlab)
 - Supported Architectures
   - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
   - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
