@@ -6,8 +6,7 @@ I have adapted the MicroSpeech example from TensorFlow Lite to follow the philos
 
 Here is the complete Arduino Sketch:
 
-```
-
+```C++
 #include "AudioTools.h"
 #include "AudioLibs/AudioKit.h"
 #include "AudioLibs/TfLiteAudioStream.h"
