@@ -1,4 +1,4 @@
-- [Introduction](https://nbviewer.org/pschatzmann.github.io/Resources/jupyter/Jupyter.ipynb)
-- [Noise](https://nbviewer.org/github/pschatzmann/Resources/jupyter/JupyterNoise.ipynb)
-- [Effects](https://nbviewer.org/github/pschatzmann/Resources/jupyter/JupyterEffects.ipynb)
+- [Introduction](https://nbviewer.org/urls/pschatzmann.github.io/Resources/jupyter/Jupyter.ipynb)
+- [Noise](https://nbviewer.org/urls/pschatzmann.github.io/Resources/jupyter/JupyterNoise.ipynb)
+- [Effects](https://nbviewer.org/urls/pschatzmann.github.io/Resources/jupyter/JupyterEffects.ipynb)
 
