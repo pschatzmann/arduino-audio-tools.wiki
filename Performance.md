@@ -14,7 +14,7 @@ The i2s buffer definition can also be changed programmatically in your sketch wh
 
 When you define the StreamCopy you can specify the buffer size in the constructor
 
-```
+```C++
 StreamCopy(Print &to, Stream &from, int buffer_size=DEFAULT_BUFFER_SIZE);
 ```
 
@@ -22,7 +22,7 @@ StreamCopy(Print &to, Stream &from, int buffer_size=DEFAULT_BUFFER_SIZE);
 
 When you define the AudioSourceSdFat you can define the SPI speed in MHz in the constructor:
 
-```
+```C++
 AudioSourceSdFat(const char* startFilePath = "/", const char* ext = ".mp3", int chipSelect = PIN_CS, int speedMHz = 2);
 ```
 ## URLStream
@@ -36,7 +36,7 @@ The following is valid for the ESP32 only. The URLStreamBuffered uses it's own t
 - URL_STREAM_BUFFER_COUNT
 
 The following parameters are also relevant:
-```
+```C++
 #define URL_STREAM_CORE 0
 #define URL_STREAM_PRIORITY 2
 #define STACK_SIZE 30000
