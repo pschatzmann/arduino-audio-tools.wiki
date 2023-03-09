@@ -35,7 +35,7 @@ void loop(){
 ## Decreasing Output Channels
 The input is providing 2 channels. We convert the data to 1 channel so that we can output to a stream with 1 channels.
 
-```
+```C++
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
@@ -67,7 +67,7 @@ void loop(){
 ## Increasing Input Channels
 The input is providing 1 channel. We convert the data to 2 channels so that we can copy to a stream with 2 channels.
 
-```
+```C++
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
@@ -98,7 +98,7 @@ void loop(){
 ## Decreasing Input Channels
 The input is providing 2 channels. We convert the data to 1 channel so that we can copy to a stream with 1 channels.
 
-```
+```C++
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
@@ -130,8 +130,8 @@ void loop(){
 ## Alternative Logic: Using Converters
 
 We can also reduce the number of channels by using a __ChannelReducer__ Converters:
-```
 
+```C++
 #include "AudioTools.h"
 #include "AudioLibs/PortAudioStream.h"
 
