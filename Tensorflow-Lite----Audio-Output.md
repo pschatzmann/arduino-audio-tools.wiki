@@ -8,7 +8,7 @@ The starting point is the good overview provided by [the "Hallo World" example o
 
 We can use this model to output the result as a tone with the help o the following sketch:
 
-```
+```C++
 #include "AudioTools.h"
 #include "AudioLibs/TfLiteAudioStream.h"
 #include "model.h"
@@ -51,7 +51,7 @@ Like in any other audio sketch we copy the audio data from the __source (TfLiteA
 
 The heart of the processing is the __TfLiteSineReader__ class which is provided by the framework and has been defined as follows
 
-```
+```C++
 class TfLiteSineReader : public TfLiteReader {
   public: TfLiteSineReader(int16_t range=32767, float increment=0.01 ){
     this->increment = increment;
