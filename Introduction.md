@@ -37,7 +37,7 @@ It is also important, that the __format__ of the input and output stream are mat
 ### Generating a Test Tone
 
 Here is a sample sketch that sets up the input from a ```SineWaveGenerator``` and writes the output to a ```CsvStream```.
-```
+```C++
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
@@ -67,7 +67,7 @@ void setup(void) {
 ### Copy
 So far we have set up an audio source and an audio target and all we need to do is to copy the data in the loop.
 
-```
+```C++
 uint8_t buffer[1024];
 void loop() {
    size_t read = in.readBytes(1024);
@@ -76,7 +76,7 @@ void loop() {
 ```
 There is one slight complication however: For some Stream implementations a write might not (be blocking and) write out all data and we would need to implement some logic which is re-writing the remainder. To simplify things we can use the ```StreamCopy``` class, which will take care of this:
 
-```
+```C++
 StreamCopy copier(out, sound);                             
 void loop() {
   copier.copy();
@@ -89,7 +89,7 @@ The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
 You can easily change the signal by chaining [transformation stream classes](https://pschatzmann.github.io/arduino-audio-tools/group__transform.html):
 
-```
+```C++
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
