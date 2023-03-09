@@ -15,7 +15,7 @@ You will usually use these filter classes together with the [FilteredStream](htt
 Here is an example using the [AudioKit](https://github.com/pschatzmann/arduino-audiokit) which supports both I2S input and output on the same channel. We are reading the audio data from AUDIO_HAL_ADC_INPUT_LINE2, apply a FIR filter on each of the 2 channels and write the output to the built in amplifier:
 
 
-```
+```C++
 #include "AudioTools.h"
 #include "AudioLibs/AudioKit.h"
  
@@ -68,7 +68,7 @@ There a quite a few online filter design tools: I can recommend [https://fiiir.c
 
 Usually the filter values are proposed as real numbers (in the range between 0.0 and 1.0). To keep things simple I recommend that you use floats as a starting point when designing your filter:
 
-```
+```C++
 FilteredStream<int16_t, float> inFiltered(kit, channels); 
 float coef[] = { 0.0209967345, 0.0960112308, 0.1460005493, 0.0960112308, 0.0209967345};
 inFiltered.setFilter(0, new FIR<float>(coef));
@@ -76,7 +76,7 @@ inFiltered.setFilter(0, new FIR<float>(coef));
 
 When moving to an integer data type you could potentially run into calculation overflows. So you should start with a integer type which is bigger then the audio data. Because the parameters will need to be provided as integers as well, we apply a factor: 32767.
 
-```
+```C++
 FilteredStream<int16_t, int32_t> inFiltered(kit, channels); 
 int32_t coef[] = { 688, 3146, 4784, 3146, 688};
 inFiltered.setFilter(0, new FIR<int32>(coef, 32767));
@@ -98,7 +98,7 @@ The related test sketch can be found [here](https://github.com/pschatzmann/ardui
 
 We provide a finite impulse response (FIR) filter
 
-```
+```C++
 const float b_coefficients[] = { b_0, b_1, b_2, ... , b_N };
 ...
 inFiltered.setFilter(0, new FIR<float>(b_coefficients));
@@ -108,7 +108,7 @@ inFiltered.setFilter(0, new FIR<float>(b_coefficients));
 ## IIR Filter
 
 We also support a infinite impulse response (IIR) filter
-```
+```C++
 const float b_coefficients[] = { b_0, b_1, b_2, ... , b_P };
 const float a_coefficients[] = { a_0, a_1, a_2, ... , a_Q };
 ...
@@ -116,7 +116,7 @@ inFiltered.setFilter(0, new IIR<float>(b_coefficients, a_coefficients));
 ```
 ## BiQuadDF1 
 A first order BiQuadratic filter implementation.
-```
+```C++
 const double b_coefficients[] = { b_0, b_1, b_2 };
 const double a_coefficients[] = { a_0, a_1, a_2 };
 ...
@@ -126,7 +126,7 @@ inFiltered.setFilter(0, new BiQuadDF1<float>(b_coefficients, a_coefficients));
 ## BiQuadDF2
 When dealing with high-order IIR filters, they can get unstable. To prevent this, BiQuadratic filters (second order) are used.
 
-```
+```C++
 const double b_coefficients[] = { b_0, b_1, b_2 };
 const double a_coefficients[] = { a_0, a_1, a_2 };
 ...
@@ -137,7 +137,7 @@ inFiltered.setFilter(0, new BiQuadDF2<float>(b_coefficients, a_coefficients));
 
 Instead of manually cascading BiQuad filters, you can use a Second Order Sections filter (SOS).
 
-```
+```C++
 const double sosmatrix[][6] = {
     {b1_0, b1_1, b1_2,  a1_0, a1_1, a1_2 },
     {b2_0, b2_1, b2_2,  a2_0, a2_1, a2_2 }
@@ -150,7 +150,7 @@ inFiltered.setFilter(0, new SOSFilter<float,2> filter(sosmatrix, gainarray));
 ## Chained Filters 
 
 We can chain multiple filters, so that they are processed in sequence.
-```
+```C++
 const float coef[] = { b_0, b_1, b_2, ... , b_N };
 const float coef1[] = { b_10, b_11, b_12, ... , b_1N };
 ...
@@ -170,7 +170,7 @@ To test the filters, I came up with the following approach. In an Arduino Sketch
 
 There are plenty of internet sites that help you generate your custom filter code. To use this in our framework all you need to do is to implement a subclass of Filter<T>. In this example we create a filter based on int: 
 
-```
+```C++
 class MyFilter : public Filter<int> {
  public:
   Filter() {
@@ -186,7 +186,7 @@ class MyFilter : public Filter<int> {
 ```
 Here is a complete example which is based on code that was generated from http://t-filter.engineerjs.com/
 
-```
+```C++
 #include "AudioTools.h"
 
 class MyFilter : public Filter<int> {
