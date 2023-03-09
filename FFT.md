@@ -46,7 +46,7 @@ An [example can be found on Github](https://github.com/pschatzmann/arduino-audio
 ## Window Functions
 FFT windows reduce the effects of leakage but can not eliminate leakage entirely. In effect, they only change the shape of the leakage. In addition, each type of window affects the spectrum in a slightly different way. For further details, I recommend to consult [Wikipedia](https://en.wikipedia.org/wiki/Window_function). We support the the following [Window Functions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_window_function.html), but you can easily add your own subclasses. If you have enough memory, I recommend that you use the buffered implementation:
 
-```
+```C++
 RealFFT fft;
 auto cfg = fft.defaultConfig();
 // buffered
