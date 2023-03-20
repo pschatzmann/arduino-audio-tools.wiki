@@ -61,6 +61,7 @@ void app_main() {
 }
 ```
 __Related CMakeLists.txt:__
+Use -DESP32_IDF and make sure that all necessary pins and constants are defined
 ```
 # This file was automatically generated for projects
 # without default 'CMakeLists.txt' file.
