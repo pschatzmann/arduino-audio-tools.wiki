@@ -23,4 +23,56 @@ We provide quite a few sound effects and it is a challenge to test them all. In 
 
 Further info can be found [here](https://nbviewer.org/github/pschatzmann/arduino-audio-tools/blob/main/jupyter/Jupyter.ipynb)
 
+## IDF
+You can use the basic functionality of this framework in IDF: 
+__Example sketch:__
+```C++
+#include "AudioTools.h"
+
+uint16_t sample_rate=44100;
+uint8_t channels = 2;                                      // The stream will have 2 channels 
+SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
+GeneratedSoundStream<int16_t> sound(sineWave);             // Stream generated from sine wave
+I2SStream out; 
+StreamCopy copier(out, sound);                             // copies sound into i2s
+
+// Arduino Setup
+void setup(void) {  
+  // start I2S
+  auto config = out.defaultConfig(TX_MODE);
+  config.sample_rate = sample_rate; 
+  config.channels = channels;
+  config.bits_per_sample = 16;
+  out.begin(config);
+
+  // Setup sine wave
+  sineWave.begin(channels, sample_rate, N_B4);
+}
+
+// Arduino loop - copy sound to out 
+void loop() {
+  copier.copy();
+}
+
+
+void app_main() {
+    setup();
+    while(true) loop();
+}
+```
+__Related CMakeLists.txt:__
+```
+# This file was automatically generated for projects
+# without default 'CMakeLists.txt' file.
+
+FILE(GLOB_RECURSE app_sources ${CMAKE_SOURCE_DIR}/src/*.*)
+idf_component_register(SRCS ${app_sources})
+
+# add arduino-audio-tools
+include_directories("/Users/pschatzmann/Dev/Arduino/libraries/arduino-audio-tools/src")
+add_compile_definitions(-DESP32_IDF -DUSE_I2S -DPIN_I2S_WS=1 -DPIN_I2S_BCK=2 -DPIN_I2S_DATA_IN=3 -DPIN_I2S_DATA_OUT=4 -DI2S_USE_APLL=false -DI2S_AUTO_CLEAR=true)
+
+```
+
+
 
