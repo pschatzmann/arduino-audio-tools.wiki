@@ -61,7 +61,7 @@ void app_main() {
 }
 ```
 __Related CMakeLists.txt:__
-Define the location of the library with include_directories and use -DESP32_CMAKE and make sure that all necessary pins and constants are defined
+Define the location of the library with include_directories and use -DESP32_CMAKE and make sure that all necessary pins and constants are defined e.g. with add_compile_definitions:
 ```
 # This file was automatically generated for projects
 # without default 'CMakeLists.txt' file.
