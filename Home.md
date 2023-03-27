@@ -14,6 +14,7 @@
   - [Codecs / Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
   - [Converting the Number of Channels](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Number-of-Input-and-Output-Channels)
+  - [Converting the Format](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Data-Format)
   - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
   - [Splitting and Merging/Mixing Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Splitting-and-Merging-Audio)
   - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
