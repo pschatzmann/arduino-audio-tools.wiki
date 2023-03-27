@@ -4,6 +4,8 @@ You can use the more generic [FormatConverterStream](https://pschatzmann.github.
 
 This class is supporting both: the conversion on the input and on the output side. 
 
+## Converting on the Output Side
+
 ```C++
 #include "AudioTools.h"
 
@@ -30,6 +32,8 @@ void loop(){
     copier.copy();
 }
 ```
+
+## Converting on the Input Side
 
 
 ```C++
