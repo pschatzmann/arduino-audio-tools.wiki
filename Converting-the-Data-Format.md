@@ -7,7 +7,6 @@ This class is supporting both: the conversion on the input and on the output sid
 ```C++
 #include "AudioTools.h"
 
-uint16_t sample_rate=44100;
 SineWaveGenerator<int32_t> sine_wave;                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int32_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
