@@ -8,12 +8,12 @@ This class is supporting both: the conversion on the input and on the output sid
 #include "AudioTools.h"
 
 uint16_t sample_rate=44100;
-AudioInfo from(44100, 2, 32);                                           
-AudioInfo to(44100, 2, 16);                                           
 SineWaveGenerator<int32_t> sine_wave;                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int32_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
-ChannelFormatConverterStreamT<int16_t> conv(out);
+AudioInfo from(44100, 2, 32);                                           
+AudioInfo to(44100, 2, 16);                                           
+FormatConverterStream conv(out);
 StreamCopy copier(conv, in_stream);                                  // copies sound to out
 
 void setup(){
@@ -24,10 +24,40 @@ void setup(){
   in_stream.begin(from);
   conv.begin(from, to);
 
-  out.begin();
+  out.begin(to);
 }
 
 void loop(){
     copier.copy();
 }
 ```
+
+
+```C++
+#include "AudioTools.h"
+
+SineWaveGenerator<int32_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
+GeneratedSoundStream<int32_t> in_stream(sine_wave);                  // Stream generated from sine wave
+CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
+AudioInfo from(44100, 2, 32);                                           
+AudioInfo to(44100, 2, 16);                                           
+FormatConverterStream conv(out);
+StreamCopy copier(out, conv);                                       // copies converted sound to out
+
+void setup(){
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+
+  sine_wave.begin(from, N_B4);
+  conv.begin(from, to);
+  in_stream.begin();
+
+  out.begin(to);
+}
+
+void loop(){
+    copier.copy();
+}
+
+```
+
