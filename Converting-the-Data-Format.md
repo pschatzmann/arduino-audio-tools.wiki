@@ -1,6 +1,7 @@
-You can also use the more generic [FormatConverterStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_format_converter_stream.html) which also supports the change of the 
+You can also use the more generic [FormatConverterStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_format_converter_stream.html) to change of the 
 - bits_per_sample
 - number of channels
+
 This class is supporting both: the conversion on the input and on the output side. 
 
 ```C++
