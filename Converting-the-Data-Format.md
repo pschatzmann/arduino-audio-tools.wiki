@@ -49,8 +49,8 @@ void setup(){
   AudioLogger::instance().begin(Serial, AudioLogger::Info);  
 
   sine_wave.begin(from, N_B4);
+  in_stream.begin(from);
   conv.begin(from, to);
-  in_stream.begin();
 
   out.begin(to);
 }
