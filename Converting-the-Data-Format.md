@@ -9,7 +9,7 @@ This class is supporting both: the conversion on the input and on the output sid
 
 SineWaveGenerator<int32_t> sine_wave;                         // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int32_t> in_stream(sine_wave);                  // Stream generated from sine wave
-CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
+CsvStream<int16_t> out(Serial);                         // Output to Serial
 AudioInfo from(44100, 2, 32);                                           
 AudioInfo to(44100, 2, 16);                                           
 FormatConverterStream conv(out);
@@ -37,7 +37,7 @@ void loop(){
 
 SineWaveGenerator<int32_t> sine_wave;                                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int32_t> in_stream(sine_wave);                  // Stream generated from sine wave
-CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
+CsvStream<int16_t> out(Serial);                         // Output to Serial
 AudioInfo from(44100, 2, 32);                                           
 AudioInfo to(44100, 2, 16);                                           
 FormatConverterStream conv(out);
