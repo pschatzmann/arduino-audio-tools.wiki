@@ -36,7 +36,7 @@ void loop(){
 ```C++
 #include "AudioTools.h"
 
-SineWaveGenerator<int32_t> sine_wave(32000);                         // subclass of SoundGenerator with max amplitude of 32000
+SineWaveGenerator<int32_t> sine_wave;                                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int32_t> in_stream(sine_wave);                  // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, to_channels);                         // Output to Serial
 AudioInfo from(44100, 2, 32);                                           
