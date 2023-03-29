@@ -88,7 +88,7 @@ void loop(){
 The above stream is implementing the following flow: _mp3 MemoryStream -copy-> EncodedAudioStream -> I2SStream_
 This method is used by __most codecs__.
 
-## Decoding On the Input Side
+## Decoding on the Input Side
 
 You can also decode on the input side, which is less efficient, but sometimes more convenient.
 This is implementing the following flow: _mp3 MemoryStream -> EncodedAudioStream  -copy->  I2SStream_
