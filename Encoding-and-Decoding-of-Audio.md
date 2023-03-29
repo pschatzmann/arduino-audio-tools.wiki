@@ -62,7 +62,6 @@ If you want to use a codec, do not forget that you need to install the related l
 I am also providing an integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) where you can use these libraries with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html) class:
 
 ```C++
-#include "Arduino.h"
 #include "AudioTools.h"
 #include "AudioCodecs/CodecMP3Helix.h"
 #include "BabyElephantWalk60_mp3.h"
@@ -88,6 +87,36 @@ void loop(){
 ```
 The above stream is implementing the following flow: _mp3 MemoryStream -copy-> EncodedAudioStream -> I2SStream_
 This method is used by __most codecs__.
+
+## Decoding On the Input Side
+
+You can also decode on the input side, which is less efficient, but sometimes more convenient.
+This is implementing the following flow: _mp3 MemoryStream -> EncodedAudioStream  -copy->  I2SStream_
+
+```C++
+#include "AudioTools.h"
+#include "AudioCodecs/CodecMP3Helix.h"
+#include "BabyElephantWalk60_mp3.h"
+
+MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
+EncodedAudioStream dec(&mp3, new MP3DecoderHelix()); // Decoding stream
+I2SStream i2s; // final output of decoded stream
+StreamCopy copier(i2s, mp3); // copy in to out
+
+void setup(){
+  Serial.begin(115200);
+
+  i2s.begin();
+  dec.setNotifyAutoChange(i2s);
+  dec.begin();
+}
+
+void loop(){
+  copier.copy();
+}
+
+```
+
 
 ## Streaming Decoding
 
