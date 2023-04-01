@@ -65,6 +65,6 @@ void loop(){
 
 ```
 
-Examples:
+## Examples:
 - [streams-generator-formatconverter-i2s](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-formatconverter-i2s/streams-generator-formatconverter-i2s.ino)
 
