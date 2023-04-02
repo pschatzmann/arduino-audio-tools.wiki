@@ -57,6 +57,8 @@ With most of the examples above you needed to make sure that you connect the rig
 - [streams-pins-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-pins-audiokit) - FLITE Text to Speach Engine and Button Support
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
+Naturally you can use these examples w/o AudioKit or LyraT board. Just change the output or input to use a I2SStream instead of the AudioKitStream!
+
 #### VS1053 Audio Decoder
 If your microcontroller does not support I2S you can use a VS1053 Module. Here are some examples:
 - [streams-generator-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-generator-vs1053)
