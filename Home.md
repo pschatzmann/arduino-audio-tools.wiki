@@ -13,8 +13,8 @@
 - Transforming Audio Data
   - [Codecs / Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
-  - [Converting the Format](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Data-Format)
   - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
+  - [Converting the Format](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Data-Format)
   - [Splitting and Merging/Mixing Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Splitting-and-Merging-Audio)
   - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
   - [Pitch Shifting](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pitch-Shifting)
