@@ -57,7 +57,7 @@ Library  | Class           | Include                     | Function     | Format
 
 ## Installation
 
-If you want to use a codec, do not forget that you need to install the related library!
+If you want to use a codec, do not forget that you need to __install the related library__!
 
 ## Decoding 
 
