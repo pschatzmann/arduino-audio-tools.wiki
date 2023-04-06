@@ -19,6 +19,8 @@ Library  | Class           | Include                     | Function     | Format
 -| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
 -| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
 -| WavIMAEncoder | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
+-| DecoderBase64 | AudioCodecs/CodecBase64.h | Decoding | Base64 | -
+-| EncoderBase64 | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | -
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
