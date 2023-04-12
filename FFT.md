@@ -60,14 +60,14 @@ cfg.window_function = new Hamming();
 Alternatively you can use the __KissFFT__, __ESP32-FFT__ which you will need to __install separately__:
 Some additional implementations are based on [ARM CMSIS DSP](https://arm-software.github.io/CMSIS_5/DSP/index.html) and [Espressif DSP Library](https://docs.espressif.com/projects/esp-dsp/en/latest/esp-dsp-library.html) which are part of the corresponding Arduino implementations.
 
---------------------------------------------------------
-| Ext Library |Include         | Class Name   | Comment
-|-----------|----------------|-------------------------
-| -  | AudioLibs/AudioRealFFT.h  | AudioRealFFT | 
+|--------------------------------------------------------------------
+| Ext Library |Include                 | Class Name   | Comment
+|-----------|--------------------------|-----------------------------
+| -         | AudioLibs/AudioRealFFT.h  | AudioRealFFT | included in AudioTools
 | [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioKissFFT.h  | AudioKissFFT |
-| [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT |
-| - | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT | included in Arduino (esp-dsp)
-| - | AudioLibs/AudioCmsisFFT.h | AudioCmsisFFT | Included in Arduino RP2040
+| [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT | 
+| -         | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT | included in Arduino (esp-dsp)
+| -         | AudioLibs/AudioCmsisFFT.h | AudioCmsisFFT | Included in Arduino RP2040
 
 Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
 
