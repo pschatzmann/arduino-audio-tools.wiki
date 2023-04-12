@@ -63,9 +63,9 @@ Some additional implementations are based on [ARM CMSIS DSP](https://arm-softwar
 --------------------------------------------------------
 | Ext Library |Include         | Class Name   | Comment
 |-----------|----------------|-------------------------
-| -  | AudioLibs/AudioRealFFT.h  | AudioRealFFT
-| [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioKissFFT.h  | AudioKissFFT
-| [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT
+| -  | AudioLibs/AudioRealFFT.h  | AudioRealFFT | 
+| [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioKissFFT.h  | AudioKissFFT |
+| [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT |
 | - | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT | included in Arduino (esp-dsp)
 | - | AudioLibs/AudioCmsisFFT.h | AudioCmsisFFT | Included in Arduino RP2040
 
