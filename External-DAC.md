@@ -136,7 +136,7 @@ LCK  |	WS (GPIO15)   |  GPIO28
 GND  |	GND           |  GND
 VIN  |	5V            |  VBUS
 
-However some users reported some issues with [different versions of this board](https://github.com/pschatzmann/arduino-audio-tools/issues/773).
+However some users reported some issues with [different versions of this board](https://github.com/pschatzmann/arduino-audio-tools/issues/773). So you might change the i2s_format or close some solder bridges!
 
 ## Audio Boards
 
