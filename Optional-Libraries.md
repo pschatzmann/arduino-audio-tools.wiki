@@ -7,6 +7,7 @@ Dependent on the example you might need to install some of the following librari
 - Audio Boards
   - [arduino-audiokit](https://github.com/pschatzmann/arduino-audiokit) Support for the __ESP32 AudioKit__ and decoder chips (ES8388, A1S, etc) 
   - [arduino-vs1053](https://github.com/pschatzmann/arduino-vs1053) Support for __VS1053 audio modules__
+  - [arduino-wm8960](https://github.com/pschatzmann/arduino-wm8960) Support for __WM8960 audio modules__
 - MIDI
   - [arduino-midi](https://github.com/pschatzmann/arduino-midi) A simple __MIDI__ message parser and generator
   - [arduino-midi-fileparser](https://github.com/pschatzmann/arduino-midi-fileparser) A simple __MIDI__ file parser 
