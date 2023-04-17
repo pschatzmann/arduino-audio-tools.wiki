@@ -4,9 +4,9 @@ The big advantage is that you don't need to bother about the wiring and you can 
 
 <img src="https://pschatzmann.github.io/Resources/img/audio-toolkit.png" alt="Audio Kit" />
 
-The [AudioKitStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_kit_stream.html) class can be used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit).
+The [AudioKitStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_kit_stream.html) class can be used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). These examples work on any board or codec chip, that is supported by the HAL.
 
-__Dependencies:__ Details how to install the related low level library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
+__Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
 
 # VS1053 Audio Codec Modules
 
