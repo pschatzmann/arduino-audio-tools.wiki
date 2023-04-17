@@ -19,7 +19,7 @@ The [VS1053Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio_
 
 Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
 
-__Dependencies:__ Details how to install the related low level library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
+__Dependencies:__ Details how to install the required HAL library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
 
 # WM8960 Audio Codec Modules
 
