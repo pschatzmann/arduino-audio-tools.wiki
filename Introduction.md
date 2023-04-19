@@ -70,7 +70,7 @@ So far we have set up an audio source and an audio target and all we need to do 
 ```C++
 uint8_t buffer[1024];
 void loop() {
-   size_t read = in.readBytes(1024, buffer);
+   size_t read = in.readBytes(buffer, 1024);
    out.write(buffer, read);
 }
 ```
@@ -92,7 +92,7 @@ Some people are confused why the data used by the streams is defined as uint8_t.
 ```C++
 int16_t buffer[512];
 void loop() {
-   size_t samples_read = in.readBytes(uint8_t*) buffer, 512 * sizeof(int16_t)) / sizeof(int16_t);
+   size_t samples_read = in.readBytes((uint8_t*) buffer, 512 * sizeof(int16_t)) / sizeof(int16_t);
 }
 ```
 Or
@@ -101,7 +101,7 @@ int8_t buffer[1024];
 int16_t *samples = (int16_t*) buffer;
 
 void loop() {
-   size_t bytes_read = in.readBytes((uint8_t*) buffer, 1024);
+   size_t bytes_read = in.readBytes(buffer, 1024);
 }
 ```
 And you can e.g. access the first sample with samples[0]!
