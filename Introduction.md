@@ -70,7 +70,7 @@ So far we have set up an audio source and an audio target and all we need to do 
 ```C++
 uint8_t buffer[1024];
 void loop() {
-   size_t read = in.readBytes(1024);
+   size_t read = in.readBytes(1024, buffer);
    out.write(buffer, read);
 }
 ```
@@ -84,6 +84,18 @@ void loop() {
 ```
 The generated sound data will be displayed as csv on the serial monitor.
 The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
+
+## Data as array
+
+Some people are confused about the data is defined as uint8_t! This has been done this way so that we can process any data type. If you know that you have PCM data with bits_per_sample of 16 you can simply cast the data if you want to "interpret" them
+
+```C++
+int16_t buffer[512];
+void loop() {
+   size_t samples_read = in.readBytes(512 * sizeof(int16_t),(uint8_t*) buffer) / sizeof(int16_t);
+   
+}
+
 
 ## Changing the Signal
 
