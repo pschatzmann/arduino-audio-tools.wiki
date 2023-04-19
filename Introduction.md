@@ -98,13 +98,13 @@ void loop() {
 Or
 ```C++
 int8_t buffer[1024];
-int16_t *sample = (int16_t*) buffer;
+int16_t *samples = (int16_t*) buffer;
 
 void loop() {
    size_t bytes_read = in.readBytes(1024,(uint8_t*) buffer);
 }
 ```
-And you can e.g. access the first sample with sample[0]!
+And you can e.g. access the first sample with samples[0]!
 
 ## Changing the Signal
 
