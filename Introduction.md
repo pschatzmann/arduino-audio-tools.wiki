@@ -103,7 +103,7 @@ void loop() {
    int16_t *p_data = (int16_t*) buffer;
 }
 ```
-And you can access the first value e.g. with p_data[0]!
+And you can e.g. access the first sample with p_data[0]!
 
 ## Changing the Signal
 
