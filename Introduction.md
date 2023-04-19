@@ -93,9 +93,17 @@ Some people are confused why the data used by the streams is defined as uint8_t!
 int16_t buffer[512];
 void loop() {
    size_t samples_read = in.readBytes(512 * sizeof(int16_t),(uint8_t*) buffer) / sizeof(int16_t);
-   
 }
-
+```
+Or
+```C++
+int8_t buffer[1024];
+void loop() {
+   size_t bytes_read = in.readBytes(1024,(uint8_t*) buffer);
+   int16_t *p_data = (int16_t*) buffer;
+}
+```
+And you can access the first value e.g. with p_data[0]!
 
 ## Changing the Signal
 
