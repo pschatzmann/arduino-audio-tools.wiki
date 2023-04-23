@@ -48,6 +48,11 @@ If you want to be able to support multiple users you can use the [TinyHttp Serve
 - [streams-generator-webserverex_wav](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/streams-generator-webserverex_wav.ino)
 - [player-sd-webserverex_mp3](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/player-sd-webserverex_mp3.ino)
 
+#### Communication
+
+It is also quite easy to transmit and receive audio data.
+- [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication)
+
 #### The AI Thinker Audio Kit
 
 With most of the examples above you needed to make sure that you connect the right pins to the corresponding modules. If you use a Audio Kit which comes with all microphones, DACs and ADCs included, things get quite easy. Here are a couple of examples:
@@ -58,11 +63,6 @@ With most of the examples above you needed to make sure that you connect the rig
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
 Naturally you can use these examples w/o AudioKit or LyraT board. Just change the output or input to use a I2SStream instead of the AudioKitStream!
-
-#### Communication
-
-It is also quite easy to transmit and receive audio data.
-- [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication)
 
 #### VS1053 Audio Decoder
 If your microcontroller does not support I2S you can use a VS1053 Module. Here are some examples:
