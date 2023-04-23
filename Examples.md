@@ -59,6 +59,11 @@ With most of the examples above you needed to make sure that you connect the rig
 
 Naturally you can use these examples w/o AudioKit or LyraT board. Just change the output or input to use a I2SStream instead of the AudioKitStream!
 
+#### Communication
+
+It is also quite easy to transmit and receive audio data.
+- [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication)
+
 #### VS1053 Audio Decoder
 If your microcontroller does not support I2S you can use a VS1053 Module. Here are some examples:
 - [streams-generator-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-generator-vs1053)
