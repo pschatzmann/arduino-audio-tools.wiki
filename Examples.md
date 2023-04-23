@@ -83,9 +83,6 @@ The [Synthesis ToolKit in C++ (STK)](https://ccrma.stanford.edu/software/stk/) i
 #### Maximilian DSP
 Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. 
 The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
-#### Maximilian DSP
-Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. 
-The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
 
 #### Faust DSP
 [Faust](https://faust.grame.fr/) (Functional Audio Stream) is a functional programming language for sound synthesis and audio processing with a strong focus on the design of synthesizers, musical instruments, audio effects, etc. Faust targets high-performance signal processing applications and audio plug-ins for a variety of platforms and standards. 
