@@ -206,4 +206,5 @@ Please note the following:
 - Before you start to write to a file, delete the file or move to the beginning. Otherwise the content is just appended!
 
 ## Further Information
+
 - [Codecs and Containers](https://www.pschatzmann.ch/home/2023/04/28/arduino-audio-tools-codecs-and-containers/)
