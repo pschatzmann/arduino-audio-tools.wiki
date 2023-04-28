@@ -209,3 +209,4 @@ Please note the following:
 ## Further Information
 
 - [Codecs and Containers](https://www.pschatzmann.ch/home/2023/04/28/arduino-audio-tools-codecs-and-containers/)
+- [Codec related blogs](https://www.pschatzmann.ch/home/tag/codecs/)
