@@ -107,7 +107,14 @@ void loop() {
 }
 ```
 
-You can e.g. access the first sample with samples[0]!
+You can e.g. access the first sample with samples[0], so
+
+```C++
+for(int j=0; j<samples_read; j++){
+   Serial.println(samples[j]);
+}
+```
+is printing all received samples.
 
 ## Changing the Signal
 
