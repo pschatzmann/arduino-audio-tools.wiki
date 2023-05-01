@@ -26,7 +26,7 @@ make
 
 ## Examples
 
-A full example can be found in the [examples-desktop directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop).
+A full example can be found in the [examples-desktop directory](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop): e.g. [generator](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/generator)
 
 If you intend to debug, please use  ```cmake -DCMAKE_BUILD_TYPE=Debug ..``` instead.
 
@@ -34,7 +34,7 @@ If you intend to debug, please use  ```cmake -DCMAKE_BUILD_TYPE=Debug ..``` inst
 
 The example above is automatically using the [Arduino-Emulator](https://github.com/pschatzmann/Arduino-Emulator) which pretty much makes the full Arduino functionality available. 
 
-If you prefer to have a lean implementation w/o the Arduino functionality you can deactivate the Emulator. Here is a [working minimum example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/min-generator).
+If you prefer to have a lean implementation w/o the Arduino functionality you can deactivate the Emulator. Here is a [minimum example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/min-generator) w/o emulator.
 
 
 
