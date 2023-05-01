@@ -86,7 +86,8 @@ The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
 ## Additional Processing in the Loop 
 
-It is critical that the audio data is provided fast enough! Adding bigger delays is making that the Audio Sink is running out of data. This is not critical in the CsvStream example, but if you output e.g. to I2S any buffer underflow will be audible!
+The current proposed loop is quite lean and only contains a copy call.
+It is critical that the audio data is provided fast enough! Adding bigger delays can cause that the Audio Sink is running out of data. This is not critical in the CsvStream example above, but if you output e.g. to I2S any buffer underflow will be audible!
 
 Therefore consider the following for you logic in the loop:
 
