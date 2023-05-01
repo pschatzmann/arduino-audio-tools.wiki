@@ -87,7 +87,7 @@ The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
 ## Data as array
 
-Some people are confused why the data used by the streams is defined as uint8_t. This has been done, so that we can process any data type! If you know that you have PCM data with bits_per_sample of 16 you can simply cast the data to "interpret" it:
+Some people are confused why the data used by the streams is defined as uint8_t. This has been done, so that we can process any data type! If you know that you have PCM data with bits_per_sample of 16 you can simply cast the data to the proper type to process it:
 
 ```C++
 int16_t buffer[512];
