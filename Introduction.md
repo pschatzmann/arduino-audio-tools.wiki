@@ -92,7 +92,8 @@ Some people are confused why the data used by the streams is defined as uint8_t.
 ```C++
 int16_t samples[512];
 void loop() {
-   size_t samples_read = in.readBytes((uint8_t*) samples, 512 * sizeof(int16_t)) / sizeof(int16_t);
+   size_t bytes_read  = in.readBytes((uint8_t*) samples, 512 * sizeof(int16_t));
+   size_t samples_read = bytes_read/sizeof(int16_t);
 }
 ```
 Or
@@ -102,6 +103,7 @@ int16_t *samples = (int16_t*) buffer;
 
 void loop() {
    size_t bytes_read = in.readBytes(buffer, 1024);
+   size_t samples_read = bytes_read/sizeof(int16_t);
 }
 ```
 
