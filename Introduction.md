@@ -110,8 +110,8 @@ void loop() {
 You can e.g. access the first sample with samples[0], so
 
 ```C++
-for(int j=0; j<samples_read; j++){
-   Serial.println(samples[j]);
+for(int i=0; j<samples_read; i++){
+   Serial.println(samples[i]);
 }
 ```
 is printing all received samples.
