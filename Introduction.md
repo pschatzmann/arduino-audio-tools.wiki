@@ -114,7 +114,7 @@ for(int i=0; i<samples_read; i++){
    Serial.println(samples[i]);
 }
 ```
-is printing all received samples.
+is printing all received samples. Accessing data this way however is usually not necessary because there are better ways to process the data, as we will see in the next chapter.
 
 ## Changing the Signal
 
