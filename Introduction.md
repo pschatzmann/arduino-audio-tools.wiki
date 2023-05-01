@@ -16,6 +16,8 @@ So a typical stream of audio data on Microcontrollers uses 16 bits and 2 channel
 
 Please note that on regular computers you often also find floats which are scaled between -1.0 and 1.0. Since floating point operations are expensive, this is however usually avoided on Microcontrollers.
 
+In our library the format is represented with the [AudioInfo class](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_audio_info.html).
+
 ## Logging
 
 Logging is important to figure out what the program is actually doing. I recommend that you start with the log level __Info__.
@@ -40,8 +42,7 @@ Here is a sample sketch that sets up the input from a ```SineWaveGenerator``` an
 ```C++
 #include "AudioTools.h"
 
-uint16_t sample_rate=44100;
-uint8_t channels = 2;                                      // The stream will have 2 channels 
+AudioInfo info(44100, 2, 16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);                // Stream generated from sine wave
 CsvStream<int16_t> out(Serial); 
@@ -54,13 +55,11 @@ void setup(void) {
 
   // Define CSV Output
   auto config = out.defaultConfig();
-  config.sample_rate = sample_rate; 
-  config.channels = channels;
-  config.bits_per_sample = sizeof(int16_t)*8; 
+  config.copyFrom(info);
   out.begin(config);
 
   // Setup sine wave
-  sineWave.begin(config, N_B4); // frequency of note B4
+  sineWave.begin(info, N_B4); // frequency of note B4
 }
 
 ```
