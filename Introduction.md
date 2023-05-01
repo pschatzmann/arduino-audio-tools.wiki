@@ -29,10 +29,10 @@ If you need to see more details you can switch to the log level __Debug__ and af
 ## Arduino Audio Streams
 
 Both the input and output of audio are handled via Arduino streams, so you can process them exactly the same way like files, Serial etc. However we should avoid the single byte operations and use the methods which use a block of memory. The most important operations are:
-- int availableForWrite ()
-- size_t write (const uint8_t *buffer, size_t size)
-- int available()
-- size_t readBytes (const uint8_t *buffer, size_t size)
+- int __availableForWrite__ ()
+- size_t __write__ (const uint8_t *buffer, size_t size)
+- int __available__()
+- size_t __readBytes__(const uint8_t *buffer, size_t size)
 
 It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
 
