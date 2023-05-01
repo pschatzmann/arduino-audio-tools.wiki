@@ -110,7 +110,7 @@ void loop() {
 You can e.g. access the first sample with samples[0], so
 
 ```C++
-for(int i=0; j<samples_read; i++){
+for(int i=0; i<samples_read; i++){
    Serial.println(samples[i]);
 }
 ```
