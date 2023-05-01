@@ -32,7 +32,7 @@ If you intend to debug, please use  ```cmake -DCMAKE_BUILD_TYPE=Debug ..``` inst
 
 ## Runtime Alternatives
 
-The example above is automatically using the [Arduino-Emulator](https://github.com/pschatzmann/Arduino-Emulator) which pretty much makes the full Arduino functionality available. 
+The example above is automatically using the [Arduino-Emulator](https://github.com/pschatzmann/Arduino-Emulator) which pretty much makes the full Arduino functionality available on the desktop as well. 
 
 If you prefer to have a lean implementation w/o the Arduino functionality you can deactivate the Emulator. Here is a [minimum example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/min-generator) w/o emulator.
 
