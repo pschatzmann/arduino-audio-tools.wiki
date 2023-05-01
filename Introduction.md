@@ -90,9 +90,9 @@ The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 Some people are confused why the data used by the streams is defined as uint8_t. This has been done, so that we can process any data type! If you know that you have PCM data with bits_per_sample of 16 you can simply cast the data to the proper type to process it:
 
 ```C++
-int16_t buffer[512];
+int16_t samples[512];
 void loop() {
-   size_t samples_read = in.readBytes((uint8_t*) buffer, 512 * sizeof(int16_t)) / sizeof(int16_t);
+   size_t samples_read = in.readBytes((uint8_t*) samples, 512 * sizeof(int16_t)) / sizeof(int16_t);
 }
 ```
 Or
@@ -104,7 +104,8 @@ void loop() {
    size_t bytes_read = in.readBytes(buffer, 1024);
 }
 ```
-And you can e.g. access the first sample with samples[0]!
+
+You can e.g. access the first sample with samples[0]!
 
 ## Changing the Signal
 
