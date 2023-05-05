@@ -14,8 +14,10 @@ I started to collect the relevant libraries and in order to make things simple t
 
 Library  | Class           | Include                     | Function     | Format | Application |
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
--| Decoder8Bit | AudioCodecs/Codec8Bit.h | Decoding | PCM | Audio
--| Encoder8Bit | AudioCodecs/Codec8Bit.h   |  Encoding| PCM | Audio
+-| DecoderL8 | AudioCodecs/CodecL8.h | Decoding | PCM | Audio
+-| EncoderL8 | AudioCodecs/CodecL8.h   |  Encoding| PCM | Audio
+-| DecoderL16 | AudioCodecs/CodecL16.h | Decoding | PCM | Audio
+-| EncoderL16 | AudioCodecs/CodecL16.h   |  Encoding| PCM | Audio
 -| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
 -| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
 -| WavIMAEncoder | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
