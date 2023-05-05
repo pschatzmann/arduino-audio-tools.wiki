@@ -133,8 +133,7 @@ You can easily change the signal by chaining [transformation stream classes](htt
 ```C++
 #include "AudioTools.h"
 
-uint16_t sample_rate=44100;
-uint8_t channels = 2;                                      // The stream will have 2 channels 
+AudioInfo info(44100,2,16)
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);                // Stream generated from sine wave
 CsvStream<int16_t> csv(Serial); 
@@ -149,13 +148,14 @@ void setup(void) {
 
   // Define CSV Output
   auto config = out.defaultConfig();
-  config.sample_rate = sample_rate; 
-  config.channels = channels;
-  config.bits_per_sample = sizeof(int16_t)*8; 
+  config.copyFrom(info);
   out.begin(config);
 
   // setup volume
-  vol.begin(config);
+  auto config_vol = vol.defaultConfig();
+  config_vol.copyFrom(info);
+  config_vol.volume = 0.5;  // half the volume
+  volume.begin(config_vol);
 
   // Setup sine wave
   sineWave.begin(config, N_B4);
