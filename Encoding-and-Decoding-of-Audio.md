@@ -18,6 +18,8 @@ Library  | Class           | Include                     | Function     | Format
 -| EncoderL8 | AudioCodecs/CodecL8.h   |  Encoding| PCM | Audio
 -| DecoderL16 | AudioCodecs/CodecL16.h | Decoding | PCM | Audio
 -| EncoderL16 | AudioCodecs/CodecL16.h   |  Encoding| PCM | Audio
+-| DecoderFloat | AudioCodecs/CodecFloat.h | Decoding | PCM | Audio
+-| EncoderFloat | AudioCodecs/CodecFloat.h   |  Encoding| PCM | Audio
 -| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
 -| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
 -| WavIMAEncoder | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
