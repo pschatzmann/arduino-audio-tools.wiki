@@ -8,7 +8,7 @@ On the desktop we can use the [FFmpeg project](https://www.ffmpeg.org/) which co
 
 I started to collect the relevant libraries and in order to make things simple to use I also added __a simple C++ API__ on top of the available libraries:
 - [AudioDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_decoder.html) convert an encoded format to 16 bit PCM
-- [AudioEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_encoder.html) convert 16 bit PCM data to the encoded format.
+- [AudioEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_encoder.html) convert from 16 bit PCM data to the encoded format.
 
 ## Supported Codecs
 
