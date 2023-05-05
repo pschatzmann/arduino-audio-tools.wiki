@@ -13,6 +13,10 @@ The AudioPlayer supports
 - __Metadata__
 - __multiple processor architectures__
 
+## AudioSource
+
+An [AudioSource](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source.html) is the abstract API used by the AudioPlayer class to access the audio data and to navigate. You can create your own source or just use one of the existing ones.
+
 ## File Based Audio Sources
 There are quite a few options to choose from (when using an ESP32).
 - [AudioSourceSD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_d.html): Using the [Arduino SD library](https://www.arduino.cc/reference/en/libraries/sd/)
