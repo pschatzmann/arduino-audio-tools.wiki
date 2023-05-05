@@ -23,8 +23,6 @@
 - Advanced Topics
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
-  - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
-  - [Using AudioTools in Jupyterlab](https://github.com/pschatzmann/arduino-audio-tools/wiki/Jupyterlab)
   - Integration with other Audio DSP Libraries
     - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK) [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk)
     - [Maximilian](https://github.com/pschatzmann/Maximilian) cross-platform and multi-target audio synthesis and signal processing library [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
@@ -34,6 +32,8 @@
     - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
     - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
 - Supported Architectures
+  - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
+  - [Using AudioTools in Jupyterlab](https://github.com/pschatzmann/arduino-audio-tools/wiki/Jupyterlab)
   - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
   - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
   - [Supported Architectures](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
