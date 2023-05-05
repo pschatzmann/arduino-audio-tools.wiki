@@ -161,7 +161,7 @@ void setup(void) {
   sineWave.begin(config, N_B4);
 }
 ```
-In the example above we copy the audio data to the volume control, which forwards the output to the CsvStream
+In the example above we copy the audio data to the volume control, which forwards the output to the CsvStream after adjusting the volume (=amplitude) of the signal.
 
 ## Building your own Sketch
 
