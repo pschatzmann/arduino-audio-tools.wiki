@@ -65,9 +65,9 @@ Library  | Class           | Include                     | Function     | Format
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OggContainerDecoder | AudioCodecs/ContainerOgg.h | Decoding | Ogg | Audio  
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OggContainerEncoder | AudioCodecs/ContainerOgg.h | Encoding | Ogg | Audio 
--| EncoderBase64 | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | 
 -| BinaryContainerEncoder | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
 -| BinaryContainerDencoder | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
+-| AVIDecoder | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
 
 ## Installation
 
