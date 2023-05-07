@@ -1,0 +1,1 @@
+You can determine the volume with the help of the VolumeOutput class:
