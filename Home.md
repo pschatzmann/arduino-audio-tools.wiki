@@ -12,7 +12,7 @@
 - [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
 - Analyzing Audio
   - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
-  - [Determining the Volume]()
+  - [Determining the Volume](https://github.com/pschatzmann/arduino-audio-tools/wiki/Determining-the-Volume)
 - Transforming Audio Data
   - [Codecs / Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
