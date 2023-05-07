@@ -1,4 +1,4 @@
-You can determine the volume with the help of the [VolumeOutput]() class:
+You can determine the volume with the help of the [VolumeOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_output.html) class:
 
 ```C++
 
