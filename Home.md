@@ -10,6 +10,9 @@
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
 - [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
+- Analyzing Audio
+  - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
+  - [Determining the Volume]()
 - Transforming Audio Data
   - [Codecs / Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
@@ -19,7 +22,6 @@
   - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
   - [Pitch Shifting](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pitch-Shifting)
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
-  - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
 - Advanced Topics
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
