@@ -58,6 +58,8 @@ Library  | Class           | Include                     | Function     | Format
 [libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G723_40Encoder | AudioCodecs/CodecG7xx.h | Encoding | G.723 | Speech 
 [codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Decoder | AudioCodecs/CodecCodec2.h | Decoding | Codec2 | Speech 
 [codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
+[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMDecoder | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
+[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMEncoder | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
 
 ## Container
 
