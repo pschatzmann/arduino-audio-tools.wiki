@@ -63,7 +63,8 @@ void setup(void) {
 }
 
 ```
-SineGenerator is just one of [many other implementations](https://pschatzmann.github.io/arduino-audio-tools/group__generator.html). Try to replace it with some alternative.
+- SineGenerator is just one of [many other implementations](https://pschatzmann.github.io/arduino-audio-tools/group__generator.html). Try to replace it with some noise generator: Did you know about the [different colors of noise](https://nbviewer.org/urls/pschatzmann.github.io/Resources/jupyter/JupyterNoise.ipynb) ?
+- Try to replace the CsvStream with another [Audio Sink](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_print.html) class.
 
 
 ### Copy
