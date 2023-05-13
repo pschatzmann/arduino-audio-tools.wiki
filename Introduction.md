@@ -38,14 +38,14 @@ It is also important, that the __format__ of the input and output stream are mat
 
 ### Generating a Test Tone
 
-Here is a sample sketch that sets up the input from a ```SineWaveGenerator``` and writes the output to a ```CsvStream```.
+Here is a sample sketch that sets up the input from a [SineWaveGenerator](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_sine_wave_generator.html) and writes the output to a [CsvOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_csv_output.html).
 ```C++
 #include "AudioTools.h"
 
 AudioInfo info(44100, 2, 16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);                // Stream generated from sine wave
-CsvStream<int16_t> out(Serial); 
+CsvOutput<int16_t> out(Serial); 
 
 // Arduino Setup
 void setup(void) {  
@@ -63,6 +63,9 @@ void setup(void) {
 }
 
 ```
+SineGenerator is just one of [many other implementations](https://pschatzmann.github.io/arduino-audio-tools/group__generator.html). Try to replace it with some alternative.
+
+
 ### Copy
 So far we have set up an audio source and an audio target and all we need to do is to copy the data in the loop.
 
