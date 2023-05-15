@@ -5,7 +5,7 @@ Audio data on microcontrollers is usually represented as a __stream of signed in
 
 To specify the __format__ of an audio stream we need to know:
 
-- how many bits are used to represent the integer (e.g. 16 bits = int16_t)
+- how many bits are used to represent the integer (e.g. 16 bits = int16_t, 24 bits = int24_t or 32 bits = int32_t)
 - how many channels are available (e.g. 2 channels with left and right (=stereo) data or 1 for mono)
 - the sample rate (e.g. 44100 Hz)
 
