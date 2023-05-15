@@ -1,7 +1,7 @@
 An audio file (raw audio, wav, mp3, etc) can be stored as array in flash memory. 
 We can then use the [MemoryStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_memory_stream.html) class as a source to read the data.
 
-If you want to edit your audio file, I suggest to use a proper tool like [Audacity](https://www.audacityteam.org/)
+If you want to edit your audio file, I suggest to use a proper tool like [Audacity](https://www.audacityteam.org/): You can reduce the file size by decreasing the channels from 2 to 1 and by decreasing the sample rate.
 
 You can convert the original file to a c file with the __xxd__ tool. 
 
