@@ -7,6 +7,7 @@ This project is guided by the following goals:
   - __Avoid__ any other __Arduino__ or C++ __data structures__ that might not be available in all platforms (e.g. Arduino String, c++ string)
   - Use the AudioConfig.h to define global parameters and platform specific differences
 - Provide all basic classes by importing "AudioTools.h"
+- Provide a comprehensive and complete set of audio related functionality
 - Extended functionality which relies on __external libraries__ needs to be imported separately:
   - [AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioCodecs)
   - [AudioLibs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioLibs)
