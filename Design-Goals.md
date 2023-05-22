@@ -11,4 +11,4 @@ This project is guided by the following goals:
 - Extended functionality which relies on __external libraries__ needs to be imported separately:
   - [AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioCodecs)
   - [AudioLibs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioLibs)
-- Support __cmake__ so that software can be built on the desktop
+- Support __cmake__ so that software can be built on the desktop and other platforms
