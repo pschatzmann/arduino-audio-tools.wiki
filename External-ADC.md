@@ -4,6 +4,8 @@ Here is a list of the __most frequent analog to digital converters__ that can be
 
 __Some modules only provide data on one channel and sometimes the other channel contains noise! So there is no point in trying any other sketch before you have a clear understanding of your module!__
 
+The easiest way to analyze the data is to record a sine tone and then display the result in Arduino Serial Plotter: You are supposed to see a sine wave there as well! 
+
 ## Pins
 
 The framework uses the following default I2S pins for the ESP32:
