@@ -77,7 +77,7 @@ cfg.sample_rate = 44100;
 cfg.is_master = true; // optional because default setting
 i2sStream.begin(cfg);
 ```
-The sample_rate is just a proposal and you can adjust it to your needs. Please note that the __data is provided only on one channel as int32_t__ and that cfg.bits_per_sample = 16 might most likely just produce noise on one channel that you might have to filter out e.g. with a ConverterFillLeftAndRight!
+The sample_rate is just a proposal and you can adjust it to your needs. Please note that clean __data is provided only on one channel as int32_t__ and that cfg.bits_per_sample = 16 might most likely just produce noise on one channel that you might have to filter out e.g. with a ConverterFillLeftAndRight!
 
 ### 'I2S ADC Audio I2S Capture Card Module'
 
