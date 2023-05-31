@@ -25,7 +25,7 @@ To test the output I suggest that you start with a [sine generator that sends th
 Please note that if you change the bits_per_sample to 32, you also need to change the relevant template parameters from <int16_t> to <int32_t> or bad things will happen!
 
 ## Audio Source
-To test the input I suggest that you start with a [sketch that visualizes the audio waves](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-i2s-serial/streams-i2s-serial.ino): check if you get valid audio or just noise and get to know the parameters!
+To test the input I suggest that you start with a [sketch that visualizes the audio waves](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-i2s-serial/streams-i2s-serial.ino): check if you get valid audio or just noise and get to know the parameters! I recommend to record a sine wave e.g. from [here](https://onlinetonegenerator.com/) and to display it on the Serial Monitor: you should see a sine wave there as well!
 
 If you are unsure how sound wave should look like, you can find a picture in the introduction. You can also try out the built in WAV server, so you can listen to the sound on your PC.
 
