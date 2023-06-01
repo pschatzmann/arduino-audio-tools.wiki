@@ -36,5 +36,5 @@ You can use the [InputMerge](https://pschatzmann.github.io/arduino-audio-tools/c
 
 ### Splitting Multiple Channels into Mono Signals
 
-You can use the [ChannelSplitOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_channel_split_output.html) class to 1 mono channel from a stereo signal or to split the stereo signal into 2 mono signals.
+You can use the [ChannelSplitOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_channel_split_output.html) class to extract a mono channel from a stereo signal or to split the stereo signal into two separate mono signals. Just define for each relevant channel your selected output class.
 
