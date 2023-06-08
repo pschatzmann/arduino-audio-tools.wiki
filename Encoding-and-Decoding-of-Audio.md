@@ -42,8 +42,10 @@ Library  | Class           | Include                     | Function     | Format
 [libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXEncoder | AudioCodecs/CodecAPTX.h | Encoding | APTX | Audio 
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus | Audio  
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus | Audio 
-[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMDecoder | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
-[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMEncoder | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
+[adpcm](https://github.com/pschatzmann/adpcm) | ADPCMDecoder | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
+[adpcm](https://github.com/pschatzmann/adpcm) | ADPCMEncoder | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
+[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMDecoderXQ | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
+[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMEncoderXQ | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM | Speech 
 [libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM | Speech 
 [libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ALAWDecoder | AudioCodecs/CodecG7xx.h | Decoding | ALAW | Speech 
