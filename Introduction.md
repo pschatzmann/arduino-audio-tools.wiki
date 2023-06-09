@@ -78,7 +78,7 @@ void loop() {
    out.write(buffer, read);
 }
 ```
-There is one slight complication however: For most Stream implementations a write is not blocking and therefore it is not guaranteed that all byes could be processed. Therefore you need to implement some logic which is re-writing the unprocessed bytes. To simplify things we can use the ```StreamCopy``` class, which will take care of this:
+There is one slight complication however: For most Stream implementations a write is not blocking and therefore it is not guaranteed that all byes could be processed. Therefore you need to implement some logic which is re-writing the unprocessed bytes. To simplify things we can use the [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream_copy.html) class, which will take care of this:
 
 ```C++
 StreamCopy copier(out, sound);                             
@@ -88,6 +88,8 @@ void loop() {
 ```
 The generated sound data will be displayed as csv on the serial monitor.
 The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
+
+I also suggest that you study the available methods of the [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream_copy.html) class: you will discover that to use copy in individual small steps you can call copyAll or you can use specify the time in milliseconds with copyMs. 
 
 ## Additional Processing in the Loop 
 
