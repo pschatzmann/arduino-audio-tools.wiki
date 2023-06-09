@@ -89,7 +89,7 @@ void loop() {
 The generated sound data will be displayed as csv on the serial monitor.
 The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
-I also suggest that you study the available methods of the [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream_copy.html) class: you will discover that to use copy in individual small steps you can call copyAll or you can use specify the time in milliseconds with copyMs. 
+I also suggest that you study the available methods of the [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream_copy.html) class: you will discover that instead of using copy in individual small steps you can call copyAll or you can use specify the time in milliseconds with copyMs. 
 
 ## Additional Processing in the Loop 
 
