@@ -35,7 +35,7 @@ Some microphones produce noise on one channel using 16 bits, that can be filtere
 ## Core Functionality
 There are plenty of resources on the internet that teach you how to
 
-- analyze the [exception trace](https://github.com/me-no-dev/EspExceptionDecoder) 
+- analyze the [exception trace](https://github.com/me-no-dev/EspExceptionDecoder): [Additional Info](https://www.pschatzmann.ch/home/2023/01/25/analyzing-esp32-exceptions/) 
 - work with SD Cards and to read and write files
 - use Wifi
 
