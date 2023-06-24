@@ -167,6 +167,11 @@ void setup(void) {
   // Setup sine wave
   sineWave.begin(info, N_B4);
 }
+
+void loop() {
+  copier.copy();
+}
+
 ```
 In the example above we copy the audio data to the volume control, which forwards the output to the CsvStream after adjusting the volume (=amplitude) of the signal.
 
