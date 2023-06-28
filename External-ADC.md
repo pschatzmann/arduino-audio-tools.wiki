@@ -37,16 +37,15 @@ Some processors (the ESP32) support __input and output at the same time__. For t
 
 
 
-## Devices
+# Devices
 
-
-__INMP441 Mems Microphone__
+## INMP441 Mems Microphone
 
 ![INMP441](https://pschatzmann.github.io/Resources/img/inmp441.jpeg)
 
 The INMP441 is a high-performance, low power, digital-output, omnidirectional MEMS microphone with a bottom port. The complete INMP441 solution consists of a MEMS sensor, signal conditioning, an analog-to-digital converter, anti-aliasing filters, power management, and an industry-standard 24-bit I²S interface. The I²S interface allows the INMP441 to connect directly to digital processors, such as DSPs and microcontrollers, without the need for an audio codec in the system.
 
-## Pins
+### Pins
  
 | INMP441 |  ESP32
 | --------| ---------------
@@ -79,13 +78,13 @@ i2sStream.begin(cfg);
 ```
 The sample_rate is just a proposal and you can adjust it to your needs. Please note that clean __data is provided only on one channel as int32_t__ and that cfg.bits_per_sample = 16 might most likely just produce noise on one channel that you might have to filter out e.g. with a ConverterFillLeftAndRight!
 
-### 'PDM Digital MEMS MP34DT01 Microphone'
+## MP34DT01 - PDM Digital MEMS Microphone
 
-The ESP32 supports PDM via the I2S API. So we can use this Microphone as well.
-
-## Pins
+The ESP32 supports PDM via the I2S API. So we can use this Microphone as well. For all other processors you need to install a PDM library.
 
 ![i2s-adc](https://pschatzmann.github.io/Resources/img/pdm-mic.jpg)
+
+### Pins
 
 | i2s-mic  |  ESP32
 | ---------| ---------------
@@ -110,17 +109,17 @@ cfg.auto_clear = false;
 //cfg.is_master = true; // optional because default setting
 i2sStream.begin(cfg);
 ```
-## Additional Comments
+### Additional Comments
 Please note that the WS is connected to the CLK of the microphone!
 You can select if you receive only data on the left or right by setting SEL to high or low.
 
 
-### 'I2S ADC Audio I2S Capture Card Module'
+## I2S ADC Audio I2S Capture Card Module
 
 Usually you do not need any master clock, but unfortunately we need to feed this module with a __master clock signal__ from the ESP32, if
 the ESP32 is acting as master.
 
-## Pins
+### Pins
 
 ![i2s-adc](https://pschatzmann.github.io/Resources/img/I2S-ADC.jpg)
 
