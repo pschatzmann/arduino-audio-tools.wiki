@@ -111,9 +111,8 @@ cfg.auto_clear = false;
 i2sStream.begin(cfg);
 ```
 ## Additional Comments
-
-You can select if you receive only data on the left or right biy setting SEL to high or low.
 Please note that the WS is connected to the CLK of the microphone!
+You can select if you receive only data on the left or right by setting SEL to high or low.
 
 
 ### 'I2S ADC Audio I2S Capture Card Module'
