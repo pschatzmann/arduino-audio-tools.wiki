@@ -112,6 +112,8 @@ cfg.auto_clear = false;
 //cfg.is_master = true; // optional because default setting
 i2sStream.begin(cfg);
 ```
+[see example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-i2s_pdm-serial)
+
 ### Additional Comments
 Please note that the WS is connected to the CLK of the microphone!
 You can select if you receive only data on the left or right by setting SEL to high or low.
