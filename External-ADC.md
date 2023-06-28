@@ -89,7 +89,7 @@ The ESP32 supports PDM via the I2S API. So we can use this Microphone as well. F
 - CLK: Clock Pin
 - DAT: Data Pin
 
-| i2s-mic  |  ESP32
+| MP34DT01 |  ESP32
 | ---------| ---------------
 | 3V       |  3V
 | GND      |  GND
