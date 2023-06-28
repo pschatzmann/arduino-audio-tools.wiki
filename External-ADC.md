@@ -85,6 +85,9 @@ The ESP32 supports PDM via the I2S API. So we can use this Microphone as well. F
 ![i2s-adc](https://pschatzmann.github.io/Resources/img/pdm-mic.jpg)
 
 ### Pins
+- SEL: Select Left or Right
+- CLK: Clock Pin
+- DAT: Data Pin
 
 | i2s-mic  |  ESP32
 | ---------| ---------------
