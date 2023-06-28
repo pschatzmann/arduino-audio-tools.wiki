@@ -39,7 +39,7 @@ Some processors (the ESP32) support __input and output at the same time__. For t
 
 # Devices
 
-## INMP441 Mems Microphone
+## INMP441 - Mems Microphone
 
 ![INMP441](https://pschatzmann.github.io/Resources/img/inmp441.jpeg)
 
