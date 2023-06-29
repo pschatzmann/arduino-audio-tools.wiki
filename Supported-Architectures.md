@@ -11,6 +11,7 @@ Unfortunately Arduino does not provide an I2S functionality which is standardize
 | SAMD21         |  *    |  *    |     |     |        |           |       |   +    |
 | Raspberry Pico |       |  +    |     |     |        |   +       |   +   |   +    |
 | Nano BLE(MBED) |  *    |  *    | (1) |     |        |           |   *   |   +    |
+| UNO R4         |       |       |  *  |  +  |        |   +       |   +   |   +    |
  
 
 Legend:
