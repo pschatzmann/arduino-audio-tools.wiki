@@ -102,6 +102,8 @@ Therefore consider the following for you logic in the loop:
 - you can optimize the processing by increasing the copy buffer and/or I2S buffers
 - never add any (long) delays() in the loop!
 
+If your sketch does not allow you to follow this advice, then you can just move the copy() to a separate task!
+
 ## Samples as Array
 
 Some people are confused why the data used by the streams is defined as uint8_t. This has been done, so that we can process any data type! If you know that you have PCM data with bits_per_sample of 16 you can simply cast the data to the proper type to process it:
