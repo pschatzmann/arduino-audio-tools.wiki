@@ -1,6 +1,4 @@
-I had some [pitch shifting](https://en.wikipedia.org/wiki/Pitch_shift) effect on my to-do list for a long time now and finally managed to provide this in my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) Library.
-
-__Pitch shifting__ is the functionality to change the pitch of an input signal w/o changing the length. If you use a higher pitch you get a Mickey Mouse voice, if you use a lower pitch you create a Hulk voice.
+[Pitch shifting](https://en.wikipedia.org/wiki/Pitch_shift) is the functionality to change the pitch of an input signal w/o changing the length. If you use a higher pitch you get a Mickey Mouse voice, if you use a lower pitch you create a Hulk voice.
 
 In my first implementation I used the work from [Stephan Bernsee](http://blogs.zynaptiq.com/bernsee/pitch-shifting-using-the-ft/) and implemented an solution which was __based on FFT__. But it was a tremendous failure: the microcontroller was just not fast enough to process the signal, so the sound was breaking up badly!
 
