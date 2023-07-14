@@ -1,6 +1,6 @@
 It is pretty simple to build a simple audio player with the help of the Stream API. E.g. a SD file is a subclass of an Arduino Stream, so all you need to do is to copy from the file stream to the desired output stream. Finally you need to add some logic which handles the end of file to automatically process the next file and maybe a status flag to halt and continue the processing. In addition it adds only a little bit of additional complexity to add volume control and meta data support.
 
-In order to simplify things, I decided to provide this functionality as well and to prove the point: The [AudioPlayer class](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_player.html) took only 120 lines of code to implement!
+In order to simplify things, I decided to provide this functionality as well and to prove the point: The initial version of the [AudioPlayer class](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_player.html) took only 120 lines of code to implement!
 
 The AudioPlayer supports 
 
