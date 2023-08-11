@@ -222,6 +222,7 @@ Please note the following:
 - you need to make sure that the file content is written to the file by calling audioFile.close() at the end - or by flushing the individual writes.
 - call out_stream.begin() before you write to a new file, this makes sure that the header is written to the file if necessary (e.g. for WAV files).
 - Before you start to write to a file, delete the file or move to the beginning. Otherwise the content is just appended!
+- This example is using the sdfat library, but you can use any other Arduino file library implementation.
 
 
 ## Further Information
