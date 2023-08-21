@@ -11,6 +11,15 @@ __Dependencies:__ Details how to install the necessary HAL library can be found 
 The examples work on any board or codec chip, that is supported by the HAL.
 
 
+# ES8388 Audio Codec Module
+
+<img src="https://pschatzmann.github.io/Resources/img/es8388.png" alt="ES8388" />
+
+You can use a Module which uses the ES8388 Audio Codec. So you have both a DAC and ADC available. 
+__Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
+
+Use the AudioKitStream class to input and output the audio.
+
 # VS1053 Audio Codec Modules
 
 Not all Microcontrollers support I2S and many do not have enough memory or speed to do audio decoding. In this case you can use a __VS1053__ based module which can __decode Ogg Vorbis, MP3, AAC, WMA, FLAC and MIDI Audio__. The boards are using SPI and most boards provide also a built in SD drive.
