@@ -42,7 +42,8 @@ __Dependencies:__ Details how to install the related low level library can be fo
 
 
 ## PI WM8960 Hat 
-![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg)
+<img src="https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg" width="400" />
+
 
 ### Pins
 Func   | Module | Description
@@ -78,7 +79,7 @@ Button | GPIO 17    | -
 
 ## WM8960 Audio Board 
 
-<img src="https://pschatzmann.github.io/arduino-wm8960/docs/img/wm8960-audio-board.jpeg" width="500" />
+<img src="https://pschatzmann.github.io/arduino-wm8960/docs/img/wm8960-audio-board.jpeg" width="400" />
 
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
