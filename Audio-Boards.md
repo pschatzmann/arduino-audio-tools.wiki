@@ -16,9 +16,10 @@ The examples work on any board or codec chip, that is supported by the HAL.
 <img src="https://pschatzmann.github.io/Resources/img/es8388.png" alt="ES8388" width="50%" />
 
 You can use a Module which uses the ES8388 Audio Codec. So you have both a DAC and ADC available. 
+The [AudioKitStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_kit_stream.html) class is used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). 
+
 __Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
 
-Use the AudioKitStream class to input and output the audio.
 
 # VS1053 Audio Codec Modules
 
