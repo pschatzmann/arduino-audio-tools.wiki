@@ -13,7 +13,7 @@ The examples work on any board or codec chip, that is supported by the HAL.
 
 # ES8388 Audio Codec Module
 
-<img src="https://pschatzmann.github.io/Resources/img/es8388.png" alt="ES8388" width="20%" />
+<img src="https://pschatzmann.github.io/Resources/img/es8388.png" alt="ES8388" width="50%" />
 
 You can use a Module which uses the ES8388 Audio Codec. So you have both a DAC and ADC available. 
 __Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
