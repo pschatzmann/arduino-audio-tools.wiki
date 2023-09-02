@@ -18,4 +18,4 @@ Legend:
 
 - supported +
 - supported but not tested *
-- 1) Using the AudioMP34DT05 class
+- (1) Using the AudioMP34DT05 class
