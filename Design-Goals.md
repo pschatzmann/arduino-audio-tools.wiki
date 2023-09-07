@@ -1,7 +1,7 @@
 This project is guided by the following goals:
 
 - __Header only__ implementation (so that there is no need for any compiled static or dynamic library). 
-- Use base concept of Arduino __Streams__ to read and write Audio Data, so that we can easily use the existing Arduino classes
+- Use base concept of Arduino __Streams__ to read and write Audio Data, so that we can easily use the existing Arduino classes as input or output
 - Provide a comprehensive and complete set of audio related functionality
 - Separate between __basic API__ (e.g I2SStream) and __platform specific driver classes__
 - Try to be as platform independent as possible: 
