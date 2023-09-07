@@ -39,5 +39,5 @@
   - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
   - [Using AudioTools in Jupyterlab](https://github.com/pschatzmann/arduino-audio-tools/wiki/Jupyterlab)
   - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
-  - [Supported Architectures](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
+  - [Supported Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
   - [Project Status](https://github.com/pschatzmann/arduino-audio-tools/wiki/Project-Status)
