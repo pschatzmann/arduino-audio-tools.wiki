@@ -1,5 +1,5 @@
 
-Most of the functionality which I planned to provide is available:
+All of the functionality which I planned to provide is available:
 
 | Functionality          | Status  |
 |------------------------|---------|
