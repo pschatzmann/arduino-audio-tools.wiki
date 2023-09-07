@@ -136,7 +136,14 @@ LCK  |	WS (GPIO15)   |  GPIO28
 GND  |	GND           |  GND
 VIN  |	5V            |  VBUS
 
-However some users reported some issues with [different versions of this board](https://github.com/pschatzmann/arduino-audio-tools/issues/773). So you might change the i2s_format or close some solder bridges!
+Solder Bridges:
+
+H1L: FLT - Filter select : Normal latency (Low) / Low latency (High)
+H2L: DEMP - De-emphasis control for 44.1kHz sampling rate: Off (Low) / On (High)
+H3L: XSMT - Soft mute control: Soft mute (Low) / soft un-mute (High)
+H4L: FMT - Audio format selection : I2S (Low) / Left justified (High)
+Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try with FLT:Low, DEMP: Low, XSMT: High, FMT: Low
+
 
 ## Audio Boards
 
