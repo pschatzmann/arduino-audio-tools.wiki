@@ -72,7 +72,7 @@ Library  | Class           | Include                     | Function     | Format
 -| BinaryContainerEncoder | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
 -| BinaryContainerDencoder | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
 -| AVIDecoder | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
-
+[tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| MTSDecoder | AudioCodecs/CodecMTS.h | Decoding | MTS MPEG-TS | Audio Video
 ## Installation
 
 If you want to use a codec, do not forget that you need to __install the related library__!
