@@ -91,3 +91,33 @@ CustomStream *CustomStream::self = nullptr;
 
 } // namespace audio_tools
 ```
+After this you can test it e.g. with the following sketch:
+```
+#include "AudioTools.h"
+
+AudioInfo info(44100, 2, 16);
+SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
+GeneratedSoundStream<int16_t> sound(sineWave);             // Stream generated from sine wave
+CustomStream out; 
+StreamCopy copier(out, sound);                             // copies sound into i2s
+
+// Arduino Setup
+void setup(void) {  
+  // Open Serial 
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);
+
+  out.begin(info);
+  sound.begin(info);
+
+  // Setup sine wave
+  sineWave.begin(info, N_B4);
+}
+
+// Arduino loop - copy sound to out 
+void loop() {
+  copier.copy();
+}
+```
+
+
