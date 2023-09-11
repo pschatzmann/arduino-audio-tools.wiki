@@ -1,0 +1,91 @@
+To implement your custom input or output class you can can create a subclass of AudioStream and implement the following methods:
+- begin();
+- end();
+- setAudioInfo() // optionally 
+For output:
+- availableForWrite() 
+- write();
+
+For input:
+- available() 
+- readBytes();
+
+Here is a simple example:
+
+```C++
+#pragma once;
+
+#include "AudioToos/AudioStreams.h"
+
+namespace audio_tools {
+
+class CustomStream : public AudioStream {
+
+public:
+  CustomStream() { self = this; };
+
+  /// Starts the processing
+  bool begin() {
+    TRACEI();
+    // add your start logic
+    return true;
+  }
+
+  /// Stops the processing and releases the memory
+  void end() {
+    TRACEI();
+    // add your stop logic
+  }
+
+  void setAudioInfo(AudioInfo info) override {
+    TRACED();
+    AudioStream::setAudioInfo(info);
+    // add your custom logic for changing the sample rate, channels or bits_per_sample
+  }
+
+  /// Write audio data to buffer
+  size_t write(const uint8_t *buffer, size_t size) override {
+    // write to buffer
+    return write_buffer.writeArray(buffer, size);
+  }
+
+  /// Limit amount of data to be written
+  size availableForWrite() { return 1024; }
+
+  /// Write audio data to buffer
+  size_t write(const uint8_t *buffer, size_t size) override {
+    // write to buffer or use your custom logic
+    return write_buffer.writeArray(buffer, size);
+  }
+
+  /// amount of data available
+  size available() { return read_buffer.available(); }
+
+  /// Read from audio data to buffer
+  size_t readBytes(uint8_t *buffer, size_t size) override {
+    // write to buffer or use your custom logic
+    size_t result = read_buffer.readArray(buffer, size);
+    return result;
+  }
+
+protected:
+  // output buffer
+  NBuffer<uint8_t> *write_buffer(1024, 3);
+  NBuffer<uint8_t> *read_buffer(1024, 3);
+
+  // sometimes your IO needs to be handled via a callback
+  static void AudioCallback(uint8_t *in, uint8_t *out, size_t size) {
+
+      // get data from write buffer to fill out
+      self->write_buffer->readArray(out, size);
+
+      // fill read_buffer from in
+      self->read_buffer->writeArray(in, size);
+  }
+}
+};
+
+CustomStream *CustomStream::self = nullptr;
+
+} // namespace audio_tools
+```
