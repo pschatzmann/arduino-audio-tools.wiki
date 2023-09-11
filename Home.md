@@ -24,6 +24,8 @@
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
 - Advanced Topics
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
+  - [Writing your Custom Input&Output Class
+](https://github.com/pschatzmann/arduino-audio-tools/wiki/Writing-your-Custom-Input&Output-Class)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
   - Integration with other Audio DSP Libraries
     - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK) [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk)
@@ -33,8 +35,6 @@
   - Machine Learning
     - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
     - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
-  - [Writing your Custom Input&Output Class
-](https://github.com/pschatzmann/arduino-audio-tools/wiki/Writing-your-Custom-Input&Output-Class)
 - Supported Architectures
   - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
   - [Using the Framework w/o Arduino](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Framework-w-o-Arduino)
