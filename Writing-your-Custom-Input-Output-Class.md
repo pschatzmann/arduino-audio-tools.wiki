@@ -3,11 +3,11 @@ To implement your custom input or output class you can can create a subclass of 
 - end();
 - setAudioInfo() (optional)
  
-Output:
+__Output:__
 - availableForWrite() 
 - write();
 
-Input:
+__Input:__
 - available() 
 - readBytes();
 
