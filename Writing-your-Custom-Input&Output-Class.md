@@ -92,7 +92,8 @@ CustomStream *CustomStream::self = nullptr;
 } // namespace audio_tools
 ```
 After this you can test it e.g. with the following sketch:
-```
+
+```C++
 #include "AudioTools.h"
 
 AudioInfo info(44100, 2, 16);
