@@ -1,4 +1,4 @@
-To implement your custom input or output class you can can create a subclass of AudioStream and implement the following methods:
+To implement your custom input or output class you can create a subclass of AudioStream and implement the following methods:
 - begin() - add your logic to start the processing
 - end() - add your logic to end the processing
 - setAudioInfo() - optional: handle changes to the sample rate, channels or bits per sample.
