@@ -20,8 +20,10 @@ Here is a simple example for an environment where the input and output is automa
 
 namespace audio_tools {
 
+/**
+ * @brief Custom Stream 
+ */
 class CustomStream : public AudioStream {
-
 public:
   CustomStream() { self = this; };
 
@@ -51,7 +53,7 @@ public:
   }
 
   /// Limit amount of data to be written
-  size availableForWrite() { return 1024; }
+  int availableForWrite() { return 1024; }
 
   /// Write audio data to buffer
   size_t write(const uint8_t *buffer, size_t size) override {
@@ -60,7 +62,7 @@ public:
   }
 
   /// amount of data available
-  size available() { return read_buffer.available(); }
+  int available() { return read_buffer.available(); }
 
   /// Read from audio data to buffer
   size_t readBytes(uint8_t *buffer, size_t size) override {
@@ -73,17 +75,16 @@ protected:
   // output buffer
   NBuffer<uint8_t> *write_buffer(1024, 3);
   NBuffer<uint8_t> *read_buffer(1024, 3);
+  static CustomStream* self;
 
   // sometimes your IO needs to be handled via a callback
   static void AudioCallback(uint8_t *in, uint8_t *out, size_t size) {
-
       // get data from write buffer to fill out
       self->write_buffer->readArray(out, size);
-
       // fill read_buffer from in
       self->read_buffer->writeArray(in, size);
   }
-}
+
 };
 
 CustomStream *CustomStream::self = nullptr;
