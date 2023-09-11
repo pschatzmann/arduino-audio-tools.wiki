@@ -1,17 +1,17 @@
 To implement your custom input or output class you can can create a subclass of AudioStream and implement the following methods:
-- begin();
-- end();
-- setAudioInfo() (optional)
+- begin() - add your logic to start the processing
+- end() - add your logic to end the processing
+- setAudioInfo() - optional: handle changes to the sample rate, channels or bits per sample.
  
 __Output:__
-- availableForWrite() 
-- write();
+- availableForWrite() - report the bytes that we can write
+- write() - writes an array of audio data.
 
 __Input:__
-- available() 
-- readBytes();
+- available() - return the bytes that are available to read
+- readBytes() - read the bytes
 
-Here is a simple example for an environment where the input and output is automatically handled via a callback method.
+Here is a simple example for an environment where the input and output is automatically handled via a callback method. We just write the data to a buffer and let the callback handle the data from the buffer.
 
 ```C++
 #pragma once;
