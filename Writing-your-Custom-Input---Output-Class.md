@@ -1,7 +1,8 @@
 To implement your custom input or output class you can can create a subclass of AudioStream and implement the following methods:
 - begin();
 - end();
-- setAudioInfo() // optionally 
+- setAudioInfo() (optional)
+ 
 For output:
 - availableForWrite() 
 - write();
