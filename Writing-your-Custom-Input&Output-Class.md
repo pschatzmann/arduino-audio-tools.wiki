@@ -30,7 +30,7 @@ public:
   /// Starts the processing
   bool begin() {
     TRACEI();
-    // add your start logic
+    // add your start logic: e.g. start callbacks
     return true;
   }
 
