@@ -11,7 +11,7 @@ Input:
 - available() 
 - readBytes();
 
-Here is a simple example:
+Here is a simple example for an environment where the input and output is automatically handled via a callback method.
 
 ```C++
 #pragma once;
