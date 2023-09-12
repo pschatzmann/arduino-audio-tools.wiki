@@ -31,6 +31,7 @@ Library  | Class           | Include                     | Function     | Format
 [liblame](https://github.com/pschatzmann/arduino-liblame)   | MP3EncoderLAME   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 | Audio
 [libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
 [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACEncoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
+[libfaat](https://github.com/pschatzmann/arduino-libfaat)  | AACEncoderFAAT   | AudioCodecs/CodecAACFAAT.h   |  Decoding | AAC | Audio
 [libflac](https://github.com/pschatzmann/arduino-libflac) | FLACDecoder | AudioCodecs/CodecFLAC.h | Decoding | FLAC | Audio 
 [libflac](https://github.com/pschatzmann/arduino-libflac) | FLACEncoder | AudioCodecs/CodecFLAC.h | Encoding | FLAC | Audio  
 [minimp3](https://github.com/pschatzmann/arduino-minimp3)   | MP3DecoderMini  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 | Audio
