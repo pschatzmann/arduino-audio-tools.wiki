@@ -99,7 +99,7 @@ It is critical that the audio data is provided fast enough! Adding bigger delays
 Therefore consider the following for you logic in the loop:
 
 - only call methods that are processed fast 
-- you can optimize the processing by increasing the copy buffer and/or I2S buffers
+- you can optimize the processing by increasing the copy buffer or and/or I2S buffers or by calling copier.copyN(number) instead.
 - never add any (long) delays() in the loop!
 
 If your sketch does not allow you to follow this advice, then you can just move the copy() to a separate task!
