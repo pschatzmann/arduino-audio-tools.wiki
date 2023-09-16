@@ -1,4 +1,4 @@
-- [An Introduction](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction)
+- [The Introduction](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction) - Must Read!
 - [Design Goals](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Goals)
 - Hardware
   - [Audio Output and Input with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Input-and-Output)
