@@ -106,7 +106,7 @@ If your sketch does not allow you to follow this advice, then you can just move 
 
 ## Samples as Array
 
-Some people are confused why the data used by the streams is defined as uint8_t. This has been done, so that we can process any data type! If you know that you have PCM data with bits_per_sample of 16 you can simply cast the data to the proper type to process it:
+Some people are confused why the data used by the streams is defined as uint8_t. This has been done, so that we can process any data type! If you know that you have PCM data with bits_per_sample of 16 you can simply cast the data to the proper type if you want to access it as array:
 
 ```C++
 int16_t samples[512];
