@@ -65,7 +65,7 @@ void setup(void) {
 }
 
 ```
-- Instead of calling sineWave.begin(info, N_B4); you could also call sineWave.setFrequency(N_B4); N_B4 is the frequency of note B4 which is 493.88f; so instead of N_B4 you could directly give the value 493.88.
+- Instead of calling sineWave.begin(info, N_B4); you could also call sineWave.setFrequency(N_B4); Please note that N_B4 is the frequency of note B4 which is 493.88f; so instead of N_B4 you could directly give the value 493.88.
 - SineGenerator is just one of [many other implementations](https://pschatzmann.github.io/arduino-audio-tools/group__generator.html). Try to replace it with some noise generator: Did you know about the [different colors of noise](https://nbviewer.org/urls/pschatzmann.github.io/Resources/jupyter/JupyterNoise.ipynb) ?
 - Try to replace the CsvStream with another [Audio Sink](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_print.html) class.
 
