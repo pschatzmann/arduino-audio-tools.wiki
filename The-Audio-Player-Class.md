@@ -50,3 +50,10 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 - [A Simple Network Streaming Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-url-i2s)
 - [A Simple Callback Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-callback-i2s)
 - [A Simple SdFat Audio Player with Output to Bluetooth Speaker](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-sd-a2dp)
+
+## Precondition for Using File Based Audio Sources
+
+Do not try to use this functionality before making sure that your SD is working properly! You can find plenty of resources on the internet to learn how to create, open and read files...
+
+
+
