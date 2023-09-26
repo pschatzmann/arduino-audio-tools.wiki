@@ -53,7 +53,7 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 
 ## Precondition for Using File Based Audio Sources
 
-Do not try to use this functionality before making sure that your SD or file implementation is working properly! You can find plenty of resources on the internet to learn how to create, open and read files...
+Before using this functionality, make sure that your SD or file implementation is working properly! You can find plenty of resources on the internet to learn how to create, open and read files...
 
 
 
