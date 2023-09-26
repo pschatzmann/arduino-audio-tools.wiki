@@ -32,6 +32,10 @@ If you select an index file based implementation, the system creates an index fi
 
 For the other platforms (e.g. RP2040) I concentrated to have the SDFAT based implementation working. Please feel free to extend the support of the other implementations to other processors as well and help the project by submitting a pull request.
 
+## Precondition for Using File Based Audio Sources
+
+Before using this functionality, make sure that your SD or file implementation is working properly! You can find plenty of resources on the internet to learn how to create, open and read files...
+
 ## Other Sources
 
 - [AudioSource Callback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) Implement your own logic just by providing some simple callback methods
@@ -51,9 +55,6 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 - [A Simple Callback Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-callback-i2s)
 - [A Simple SdFat Audio Player with Output to Bluetooth Speaker](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-sd-a2dp)
 
-## Precondition for Using File Based Audio Sources
-
-Before using this functionality, make sure that your SD or file implementation is working properly! You can find plenty of resources on the internet to learn how to create, open and read files...
 
 
 
