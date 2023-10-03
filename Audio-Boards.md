@@ -10,7 +10,7 @@ __Dependencies:__ Details how to install the necessary HAL library can be found 
 
 The examples work on any board or codec chip, that is supported by the HAL.
 
-# ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4" c 2.4inch LCD TFT Module Capacitive Touch
+# ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4inch LCD TFT Module Capacitive Touch
 
 <img src="https://pschatzmann.github.io/Resources/img/s-l500.png" alt="ESP32" width="50%" />
 
