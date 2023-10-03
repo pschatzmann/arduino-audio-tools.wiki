@@ -20,7 +20,7 @@ This is a cool ESP32 based board that comes with
 - a built in mono amplifier
 - a SD drive
 
-Just select the [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html) as output device!
+Just connect a speaker to the SPEAK pins and select the [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html) as output device!
 
 # ES8388 Audio Codec Module
 
