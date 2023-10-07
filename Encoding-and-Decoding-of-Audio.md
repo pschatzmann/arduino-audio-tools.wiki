@@ -43,6 +43,8 @@ Library  | Class           | Include                     | Function     | Format
 [libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXEncoder | AudioCodecs/CodecAPTX.h | Encoding | APTX | Audio 
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus | Audio  
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus | Audio 
+[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusOggDecoder | AudioCodecs/CodecOpusOgg.h | Decoding | Opus | Audio  
+[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusOggEncoder | AudioCodecs/CodecOpusOgg.h | Encoding | Opus | Audio 
 [adpcm](https://github.com/pschatzmann/adpcm) | ADPCMDecoder | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
 [adpcm](https://github.com/pschatzmann/adpcm) | ADPCMEncoder | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
 [adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMDecoderXQ | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
