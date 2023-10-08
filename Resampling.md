@@ -3,7 +3,7 @@ I have implemented some simple functionality to resample from an input rate to a
 - If step_size is > 1.0 we perform an __upsamping__ and the pitch gets higher
 - If step_size is < 1.0  we perform an __downsamping__ and the pitch gets lower.
 
-
+There are quite a few other possibilities to specify the resampling: please have a look at the different begin methods in [the class documentation](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_resample_stream.html).
 
 We can resample both on the __input and on the output__ side:
 
