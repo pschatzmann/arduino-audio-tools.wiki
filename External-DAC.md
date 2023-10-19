@@ -12,7 +12,7 @@ The framework uses the following default pins for I2S for the ESP32:
 - PIN_I2S_WS = 15
 - PIN_I2S_DATA_OUT = 22
 
-Please double check the actual settings in AudioConfig.h for your Processor. There you can also modify the pins and other settings that will apply to all your sketches. You can also [configure I2S](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_config.html) in your individual sketch: 
+Please double check the actual settings in [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioConfig.h) for your Processor. There you can also modify the pins and other settings that will apply to all your sketches. You can also [configure I2S](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_config.html) in your individual sketch: 
 
 ```C++
   auto config = i2sStream.defaultConfig(TX_MODE);
