@@ -1,5 +1,7 @@
 The best sound quality can be achieved with an external digital to analog converter. Here is a quick overview of the most popular I2S DAC breakout boards that can be found. 
 
+The default pins are defined for each microcontroller architecture in the [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioConfig.h). 
+
 ## I2S Devices
 
 ### I2S Pins
