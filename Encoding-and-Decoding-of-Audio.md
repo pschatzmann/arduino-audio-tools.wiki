@@ -82,7 +82,7 @@ If you want to use a codec, do not forget that you need to __install the related
 
 ## Decoding 
 
-I am also providing an integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) where you can use these libraries with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html) class:
+Most decoders inherit from [AudioDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_decoder.html). I am also providing an integration into my [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) where you can use these libraries with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html) class:
 
 ```C++
 #include "AudioTools.h"
