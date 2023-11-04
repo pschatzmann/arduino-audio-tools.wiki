@@ -15,7 +15,7 @@ uint16_t sample_rate=44100;
 uint8_t channels = 2;                                      // The stream will have 2 channels 
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> sound(sineWave);             // Stream generated from sine wave
-ResampleStream<int16_t> resample(sound);
+ResampleStreamT<int16_t> resample(sound);
 CsvStream<int16_t> out(Serial); 
 StreamCopy copier(out, resample);                        // copies sound to out
 
@@ -58,7 +58,7 @@ uint8_t channels = 2;                                      // The stream will ha
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);             // Stream generated from sine wave
 CsvStream<int16_t> out(Serial); 
-ResampleStream<int16_t> resample(out);
+ResampleStreamT<int16_t> resample(out);
 StreamCopy copier(resample, in);                        // copies sound to out
 
 // Arduino Setup
@@ -90,4 +90,4 @@ void loop() {
 }
 
 ```
-
+Instead of using the typed ResampleStreamT you can use the untyped variant ResampleStream, but you need to make sure that the bits_per_sample are defined correctly in the configuration!
