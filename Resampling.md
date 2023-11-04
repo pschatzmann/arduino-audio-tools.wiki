@@ -11,11 +11,10 @@ We can resample both on the __input and on the output__ side:
 
 We wrap the original input stream in a ResampleStream. In the configuration we indicate the from rate and the target rate. In this example we perform a upsampling because the target rate is 1.5 times the input rate.
 ```C++
-uint16_t sample_rate=44100;
-uint8_t channels = 2;                                      // The stream will have 2 channels 
+AudioInfo info(44100,2,16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> sound(sineWave);             // Stream generated from sine wave
-ResampleStreamT<int16_t> resample(sound);
+ResampleStream resample(sound);
 CsvStream<int16_t> out(Serial); 
 StreamCopy copier(out, resample);                        // copies sound to out
 
@@ -27,7 +26,7 @@ void setup(void) {
 
   // define resampling info
   auto rcfg = resample.defaultConfig();
-  rcfg.channels = channels;
+  rcfg.copyFrom(info);
   rcrg.step_size = 1.5;
   resample.begin(rcfg);
 
@@ -53,12 +52,11 @@ void loop() {
 
 We can achieve the same result on the output side: We wrap the target output stream in a ResampleStream. In the configuration we indicate the from rate and the target rate. In this example we perform a upsampling because the target rate is 1.5 times the input rate.
 ```C++
-uint16_t sample_rate=44100;
-uint8_t channels = 2;                                      // The stream will have 2 channels 
+AudioInfo info(44100,2,16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);             // Stream generated from sine wave
 CsvStream<int16_t> out(Serial); 
-ResampleStreamT<int16_t> resample(out);
+ResampleStream resample(out);
 StreamCopy copier(resample, in);                        // copies sound to out
 
 // Arduino Setup
@@ -69,7 +67,7 @@ void setup(void) {
 
   // define resampling info
   auto rcfg = resample.defaultConfig();
-  rcfg.channels = channels;
+  rcfg.copyFrom(info);
   rcrg.step_size = 1.5;
   resample.begin(rcfg);
 
@@ -90,4 +88,3 @@ void loop() {
 }
 
 ```
-Instead of using the typed ResampleStreamT you can use the untyped variant ResampleStream, but you need to make sure that the bits_per_sample are defined correctly in the configuration!
