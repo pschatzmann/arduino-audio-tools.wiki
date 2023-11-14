@@ -3,14 +3,14 @@ Here are the related Stream classes with their supported operations that can be 
 | Class                   | Read | Write | Comments           |
 |-------------------------|------|-------|--------------------|
 | I2SStream               |   +  |   +   | i2s                |
-| PWMAduioStream          |      |   +   | pwm                |
+| PWMAduioOutput          |      |   +   | pwm                |
 | AnalogAudioStream       |   +  |   +   | adc, dac           |
 | MemoryStream            |   +  |   +   | memory             |
 | URLStream               |   +  |       | url                |
 | A2DPStream              |   +  |   +   | a2dp               |
 | GeneratedSoundStream    |   +  |       | gen                |
 | AudioOutputWithCallback |   +  |   +   |                    |
-| CsvStream               |      |   +   | csv                |
+| CsvOutput               |      |   +   | csv                |
 | File                    |   +  |   +   | From SD library    |
 | Serial, ...             |   +  |   +   | Std Arduino        |
 
