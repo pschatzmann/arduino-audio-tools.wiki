@@ -10,6 +10,8 @@ You have quite a few options to tweak the performance for your individual case. 
 Please note that increasing the values might improve if the audio is breaking up. Reducing the values is reducing the delays!  
 The i2s buffer definition can also be changed programmatically in your sketch when you define your [i2s config](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_config.html). 
 
+Since changing any values in the AudioConfig is affecting all your sketches, I generally recommend to update the values in the stream dependent configuration settings via the API.
+
 ## StreamCopy
 
 When you define the StreamCopy you can specify the buffer size in the constructor
