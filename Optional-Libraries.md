@@ -32,7 +32,7 @@ Dependent on the example you might need to install some of the following librari
   - [SdFat Library](https://github.com/greiman/SdFat) to read and write files supporting SD cards with FAT16/FAT32 and exFAT
   - [freertos-addons](https://github.com/pschatzmann/arduino-freertos-addons) elegant C++ API for FreeRTOS
   - [TinyHttp](https://github.com/pschatzmann/TinyHttp) a http server that also supports audio for multiple users
-  - [TinyFTPClient](https://github.com/pschatzmann/TinyFTPClient)
+  - [TinyFTPClient](https://github.com/pschatzmann/TinyFTPClient) A platform independent FTP client 
 - Synthesizer
   - [YM2413](https://github.com/pschatzmann/MD_YM2413) a great API for the YM2413 paired with a not so great simulator
   - [Commodore 64 SID](https://github.com/pschatzmann/SIDPlayer) A SID emulator driven by the SIDStream or SIDPlayer classes
