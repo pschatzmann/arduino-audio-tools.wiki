@@ -25,16 +25,16 @@ Library  | Class           | Include                     | Function     | Format
 -| WavIMAEncoder | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
 -| DecoderBase64 | AudioCodecs/CodecBase64.h | Decoding | Base64 | 
 -| EncoderBase64 | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | 
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
 [minimp3](https://github.com/pschatzmann/arduino-minimp3)   | MP3DecoderMini  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 | Audio
 [liblame](https://github.com/pschatzmann/arduino-liblame)   | MP3EncoderLAME   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 | Audio
-[libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
 [fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACEncoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
 [libfaad](https://github.com/pschatzmann/arduino-libfaad)  | AACEncoderFAAD   | AudioCodecs/CodecAACFAAD.h   |  Decoding | AAC | Audio
 [libflac](https://github.com/pschatzmann/arduino-libflac) | FLACDecoder | AudioCodecs/CodecFLAC.h | Decoding | FLAC | Audio 
 [libflac](https://github.com/pschatzmann/arduino-libflac) | FLACEncoder | AudioCodecs/CodecFLAC.h | Encoding | FLAC | Audio  
+[libvorbis-idec](https://github.com/pschatzmann/arduino-libvorbis-idec) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC | Audio 
 [libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC | Audio 
 [liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 | Audio 
