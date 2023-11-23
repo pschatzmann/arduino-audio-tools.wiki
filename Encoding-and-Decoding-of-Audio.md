@@ -73,7 +73,7 @@ Library  | Class           | Include                     | Function     | Format
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OggContainerDecoder | AudioCodecs/ContainerOgg.h | Decoding | Ogg | Audio  
 [libopus](https://github.com/pschatzmann/arduino-libopus) | OggContainerEncoder | AudioCodecs/ContainerOgg.h | Encoding | Ogg | Audio 
 -| BinaryContainerEncoder | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
--| BinaryContainerDencoder | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
+-| BinaryContainerDecoder | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
 -| AVIDecoder | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
 [tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| MTSDecoder | AudioCodecs/CodecMTS.h | Decoding | video/mp2t MPEG-TS MTS | Audio Video
 ## Installation
