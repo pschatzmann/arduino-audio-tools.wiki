@@ -25,7 +25,7 @@ Logging is important to figure out what the program is actually doing. I recomme
 ```C++
 AudioLogger::instance().begin(Serial, AudioLogger::Info);
 ```
-If you need to see more details you can switch to the log level __Debug__ and after things work you need to switch to __Warning__ or __Error__ to avoid any negative impact on the audio quality.
+__Recommendation:__ If you need to see more details you can switch to the log level __Debug__ and after things work you need to switch to __Warning__ or __Error__ to avoid any negative impact on the audio quality.
 
 ## Arduino Audio Streams
 
@@ -36,6 +36,8 @@ Both the input and output of audio are handled via Arduino streams, so you can p
 - size_t __readBytes__(const uint8_t *buffer, size_t size)
 
 It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
+
+__Recommendation:__ Keep the bits per sample at 16 for maximum processing speed!
 
 ### Generating a Test Tone
 
