@@ -46,11 +46,6 @@ public:
     // add your custom logic for changing the sample rate, channels or bits_per_sample
   }
 
-  /// Write audio data to buffer
-  size_t write(const uint8_t *buffer, size_t size) override {
-    // write to buffer
-    return write_buffer.writeArray(buffer, size);
-  }
 
   /// Limit amount of data to be written
   int availableForWrite() { return 1024; }
