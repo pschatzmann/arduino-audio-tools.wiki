@@ -34,7 +34,7 @@ Here is a simple [OutputMixer example](https://github.com/pschatzmann/arduino-au
 
 You can use the [InputMerge](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_input_merge.html) class to combine 2 mono input channels into a stereo signal. The first input stream is ending up on one channels and the second stream on the other. 
 
-[Merging Example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-merge-pwm/streams-generator-merge-pwm.ino)
+Here is a simple [Merging Example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-merge-pwm/streams-generator-merge-pwm.ino)
 
 ### Splitting Multiple Channels into Mono Signals
 
