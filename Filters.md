@@ -160,7 +160,7 @@ inFiltered.setFilter(0, new FilterChain<float, 2>({new FIR<float>(coef),new FIR<
 To test the filters, I came up with the following approach. In an Arduino Sketch I generate tones from musical notes from low to high on 2 channels. One channel is unprocessed and the second channel will go thru the low pass filter with a cut off frequency of 2000. The result is stored in a wav file. [Here you can find the related sketch](https://github.com/pschatzmann/arduino-audio-tools/blob/main/tests/filter-wav/filter-wav.cpp). Then we can do a frequency analysis on each channel in __Audacity__.
 
 - Unprocessed Frequencies:
-<img src="https://pschatzmann.github.io/arduino-audio-tools/resources/FreqUnfiltered.png" alt="unfiltered" />
+<img src="https://pschatzmann.github.io/resources/img/FreqUnfiltered.png" alt="unfiltered" />
 
 - Frequencies after Filter:
 <img src="https://pschatzmann.github.io/arduino-audio-tools/resources/FreqFiltered.png" alt="filtered" />
