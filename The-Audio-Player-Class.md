@@ -38,8 +38,9 @@ Before using this functionality, make sure that your SD or file implementation i
 
 ## Other Sources
 
-- [AudioSource Callback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) Implement your own logic just by providing some simple callback methods
-- [AudioSource URL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_u_r_l.html) Provide the Audio from the internet via different URLs
+- [AudioSourceCallback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) Implement your own logic just by providing some simple callback methods
+- [AudioSourceURL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_u_r_l.html) Provide the Audio from the internet via different URLs
+- [AudioSourceDynamicURL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_dynamic_u_r_l.html) Same as above, but you can add new urls dynamically
 
 
 ## Examples
