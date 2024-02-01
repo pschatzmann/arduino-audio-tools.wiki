@@ -106,6 +106,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">8.2</TD>
+		<TD ALIGN="RIGHT">86.1</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioEspressifFFT</TD>
