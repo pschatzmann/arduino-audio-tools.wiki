@@ -111,6 +111,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD HEIGHT="22" ALIGN="LEFT">AudioEspressifFFT</TD>
 		<TD ALIGN="RIGHT">3.5</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
 	</TR>
 
 </TABLE>
