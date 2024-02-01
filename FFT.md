@@ -80,7 +80,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	<COLGROUP SPAN="2" WIDTH="115"></COLGROUP>
 	<TR>
 		<TD HEIGHT="23" ALIGN="LEFT"><BR></TD>
-		<TD ALIGN="RIGHT">ESP32</TD>
+		<TD ALIGN="RIGHT"><b>ESP32</b></TD>
 		<TD ALIGN="RIGHT">STM32F411</TD>
 		<TD ALIGN="RIGHT">RP2040</TD>
 	</TR>
