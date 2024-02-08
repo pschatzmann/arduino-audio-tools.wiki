@@ -5,9 +5,11 @@ Dependent on the example you might need to install some of the following librari
 - [Many Codec Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) which are described in the Wiki
 - [ESP32-A2DP Library](https://github.com/pschatzmann/ESP32-A2DP) to support A2DP Bluetooth Audio
 - Audio Boards
-  - [arduino-audiokit](https://github.com/pschatzmann/arduino-audiokit) Support for the __ESP32 AudioKit__ and decoder chips (ES8388, A1S, etc) 
+  - [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver) Support for many audio boards and codecs
   - [arduino-vs1053](https://github.com/pschatzmann/arduino-vs1053) Support for __VS1053 audio modules__
-  - [arduino-wm8960](https://github.com/pschatzmann/arduino-wm8960) Support for __WM8960 audio modules__
+  - Obsolete
+      - [arduino-wm8960](https://github.com/pschatzmann/arduino-wm8960) Support for __WM8960 audio modules__
+      - [arduino-audiokit](https://github.com/pschatzmann/arduino-audiokit) Support for the __ESP32 AudioKit__ and decoder chips (ES8388, A1S, etc) 
 - MIDI
   - [arduino-midi](https://github.com/pschatzmann/arduino-midi) A simple __MIDI__ message parser and generator
   - [arduino-midi-fileparser](https://github.com/pschatzmann/arduino-midi-fileparser) A simple __MIDI__ file parser 
