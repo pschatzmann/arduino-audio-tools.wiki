@@ -4,7 +4,7 @@ You can use boards or modules which are using i2s based Audio Codecs. In this ca
 
 The [AudioBoardStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_board_stream.html) class is used both as audio source and audio sink. 
 
-This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). 
+This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). But you can also use these examples with other boards. You would just change the device in the constructor.
 
 __Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audio-driver project](https://github.com/pschatzmann/arduino-audio-driver) 
 
