@@ -2,7 +2,7 @@
 
 You can use many boards or modules which are using i2s based audio codecs. In this case you usually have both a DAC and an ADC available. 
 
-The [AudioBoardStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_board_stream.html) and [I2SCodecStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_codec_stream.html) classes can used both as audio source and audio sink. 
+The [I2SCodecStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_codec_stream.html) and [AudioBoardStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_board_stream.html) classes can used both as audio source and audio sink. The latter provides some additional key handling functionality. 
 
 This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). But you can also use these examples with other boards. You would just change the device in the constructor.
 
