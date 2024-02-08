@@ -19,6 +19,7 @@ You can use a Module which uses the ES8388 Audio Codec. So you have both a DAC a
 The [AudioKitStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_kit_stream.html) class is used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). 
 
 __Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
+
 ## WM8960 Audio Codec Modules
 
 The [WM8960Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_w_m8960_stream.html) class can be used as audio source and audio sink.
@@ -30,7 +31,7 @@ __Dependencies:__ Details how to install the related low level library can be fo
 <img src="https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg" width="400" />
 
 
-### Pins
+#### Pins
 Func   | Module | Description
 -------|--------|-----------------------------------
 5V     | 5V	    | Power positive (5V power input)
@@ -47,7 +48,7 @@ __Rasperry PI Zero Module Pins__
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/12/Screen-Shot-2022-12-21-at-12.06.52.png" width="200">
 
-### Connections
+#### Connections
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
 Func   | Module     | ESP32 Audio Tools
@@ -79,21 +80,6 @@ LRCLK  | WS         | GPIO 15
 DAC    | RXSDA      | GPIO 22
 ADC    | TXSDA      | GPIO 32
 
-
-# ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4inch LCD TFT Module
-
-<img src="https://pschatzmann.github.io/Resources/img/s-l500.png" alt="ESP32" width="50%" />
-
-This is a cool ESP32 based board that comes with
-
-- a 2.4inch LCD TFT Module with capacitive touch 
-- a built in mono amplifier
-- a SD drive
-
-Just connect a speaker to the SPEAK pins and select the [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html) as output device!
-
-
-
 # Boards using SPI
 ## VS1053 Audio Codec Modules
 
@@ -107,4 +93,17 @@ The [VS1053Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio_
 Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
 
 __Dependencies:__ Details how to install the required HAL library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
+
+# Analog Boards
+## ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4inch LCD TFT Module
+
+<img src="https://pschatzmann.github.io/Resources/img/s-l500.png" alt="ESP32" width="50%" />
+
+This is a cool ESP32 based board that comes with
+
+- a 2.4inch LCD TFT Module with capacitive touch 
+- a built in mono amplifier
+- a SD drive
+
+Just connect a speaker to the SPEAK pins and select the [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html) as output device!
 
