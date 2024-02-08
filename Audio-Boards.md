@@ -1,30 +1,24 @@
 # Boards using I2S
+
+You can use boards or modulse which are using i2s based Audio Codecs. So you have both a DAC and ADC available. 
+The [AudioBoardStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_board_stream.html) class is used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). 
+
+__Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audio-driver project](https://github.com/pschatzmann/arduino-audio-driver) 
+
+
 ## ESP32-A1S Based Audio Boards
 There are several __ESP32-A1S__ based Audio Boards: The __AI-Thinker AudioKit__ is a popular example, the __Espressif LyraT__ is another. 
 The big advantage is that you don't need to bother about the wiring and you can just use the built in SD drive, microphone and amplifier.
 
 <img src="https://pschatzmann.github.io/Resources/img/audio-toolkit.png" alt="Audio Kit" />
 
-The [AudioKitStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_kit_stream.html) class can be used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). 
-
-__Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
-
-The examples work on any board or codec chip, that is supported by the HAL.
 
 ## ES8388 Audio Codec Module
 
 <img src="https://pschatzmann.github.io/Resources/img/es8388.png" alt="ES8388" width="50%" />
 
-You can use a Module which uses the ES8388 Audio Codec. So you have both a DAC and ADC available. 
-The [AudioKitStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_kit_stream.html) class is used both as audio source and audio sink. This project provides many [examples for the AudioKit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit). 
-
-__Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audiokit project](https://github.com/pschatzmann/arduino-audiokit) 
 
 ## WM8960 Audio Codec Modules
-
-The [WM8960Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_w_m8960_stream.html) class can be used as audio source and audio sink.
-
-__Dependencies:__ Details how to install the related low level library can be found in the [arduino-wm8960 project](https://github.com/pschatzmann/arduino-wm8960.git) 
 
 
 ### PI WM8960 Hat 
@@ -81,6 +75,7 @@ DAC    | RXSDA      | GPIO 22
 ADC    | TXSDA      | GPIO 32
 
 # Boards using SPI
+
 ## VS1053 Audio Codec Modules
 
 Not all Microcontrollers support I2S and many do not have enough memory or speed to do audio decoding. In this case you can use a __VS1053__ based module which can __decode Ogg Vorbis, MP3, AAC, WMA, FLAC and MIDI Audio__. The boards are using SPI and most boards provide also a built in SD drive.
