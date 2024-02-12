@@ -124,7 +124,7 @@ __Rasperry PI Zero Module Pins__
 #### Connections
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
-Func   | Module     | ESP32 Audio Tools
+Func   | Module     | e.g ESP32 
 -------|------------|-----------------------------------
 5V     | 5V  	    | 
 GND    | GND	    | GND
@@ -142,7 +142,7 @@ Button | GPIO 17    | -
 
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
-Func   | Module     | ESP32 Audio Tools
+Func   | Module     | e.g. ESP32
 -------|------------|-----------------------------------
 5V     | 5V  	    | 
 GND    | GND	    | GND
