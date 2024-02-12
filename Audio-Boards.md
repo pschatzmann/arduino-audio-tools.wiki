@@ -11,12 +11,31 @@ Further informatation can be found in [this wiki](https://github.com/pschatzmann
 __Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audio-driver project](https://github.com/pschatzmann/arduino-audio-driver) 
 
 
-## ESP32-A1S Based Audio Boards
+## ESP32-A1S Based Audio Boards (AudioKit, Lyrat)
 There are several __ESP32-A1S__ based Audio Boards: The __AI-Thinker AudioKit__ is a popular example, the __Espressif LyraT__ is another. 
 The big advantage is that you don't need to bother about the wiring and you can just use the built in SD drive, microphone and amplifier.
 
 <img src="https://pschatzmann.github.io/Resources/img/audio-toolkit.png" alt="Audio Kit" />
 
+```C++
+
+#include "AudioTools.h"
+#include "AudioLibs/I2SCodecStream.h"
+
+I2SCodecStream i2s(LyratV43); // or LyratV42,AudioKitAC101,AudioKitEs8388V1,AudioKitEs8388V2
+
+void setup() {
+  // setup i2s and codec
+  auto cfg = i2s.defaultConfig();
+  cfg.sample_rate = 44100;
+  cfg.bits_per_sample = 16;
+  cfg.channels = 1;
+  i2s.begin();
+  // set volume
+  i2s.setVolume(0.5);
+}  
+
+```
 
 ## ES8388 Audio Codec Module
 
