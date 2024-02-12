@@ -1,4 +1,4 @@
-# Boards using I2S
+# Boards with I2S Audio Chip
 
 You can use many boards or modules which are using i2s based audio codecs. In this case you usually have both a DAC and an ADC available which needs to be configured via I2C. 
 
