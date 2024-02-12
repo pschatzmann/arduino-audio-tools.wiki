@@ -1,6 +1,6 @@
 - [The Introduction](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction) - The most important basics!
 - [Design Goals](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Goals)
-- Hardware
+### Hardware
   - [Audio Output and Input with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Input-and-Output)
   - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
   - [External ADCs and Microphones](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
@@ -13,7 +13,7 @@
 - Analyzing Audio
   - [Determining the Volume](https://github.com/pschatzmann/arduino-audio-tools/wiki/Determining-the-Volume)
   - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
-- Transforming Audio Data
+### Transforming Audio Data
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
   - [Codecs: Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
   - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
@@ -22,7 +22,7 @@
   - [Audio Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects)
   - [Pitch Shifting](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pitch-Shifting)
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
-- Advanced Topics
+### Advanced Topics
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Writing your Custom Input&Output Class
 ](https://github.com/pschatzmann/arduino-audio-tools/wiki/Writing-your-Custom-Input&Output-Class)
@@ -35,7 +35,7 @@
   - Machine Learning
     - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
     - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
-- Supported Architectures
+### Supported Architectures
   - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
   - [Using the Framework w/o Arduino](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Framework-w-o-Arduino)
   - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
