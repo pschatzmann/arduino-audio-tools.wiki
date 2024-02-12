@@ -75,6 +75,31 @@ void setup() {
 
 ## WM8960 Audio Codec Modules
 
+There are no predefined pins, so you need to define them yourself:
+
+#include "AudioTools.h"
+#include "AudioLibs/I2SCodecStream.h"
+
+I2SCodecStream i2s(GenericWM8960); 
+
+void setup() {
+  // setup I2C
+  Wire.begin();  
+
+  // setup i2s and codec
+  auto cfg = i2s.defaultConfig();
+  cfg.sample_rate = 44100;
+  cfg.bits_per_sample = 16;
+  cfg.channels = 2;
+  config.pin_bck = 14; // define your i2s pins
+  config.pin_ws = 15;
+  config.pin_data = 22;
+  i2s.begin();
+
+  // set volume
+  i2s.setVolume(0.5);
+}  
+
 
 ### PI WM8960 Hat 
 <img src="https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg" width="400" />
