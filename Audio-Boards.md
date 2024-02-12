@@ -43,6 +43,33 @@ void setup() {
 
 <img src="https://pschatzmann.github.io/Resources/img/es8388.png" alt="ES8388" width="50%" />
 
+```C++
+
+#include "AudioTools.h"
+#include "AudioLibs/I2SCodecStream.h"
+
+I2SCodecStream i2s(GenericES8388); 
+
+void setup() {
+  // setup I2C
+  Wire.begin();  
+
+  // setup i2s and codec
+  auto cfg = i2s.defaultConfig();
+  cfg.sample_rate = 44100;
+  cfg.bits_per_sample = 16;
+  cfg.channels = 2;
+  config.pin_bck = 14; // define your i2s pins
+  config.pin_ws = 15;
+  config.pin_data = 22;
+  i2s.begin();
+
+  // set volume
+  i2s.setVolume(0.5);
+}  
+
+```
+
 
 ## WM8960 Audio Codec Modules
 
