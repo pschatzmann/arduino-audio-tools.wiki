@@ -17,6 +17,8 @@ The big advantage is that you don't need to bother about the wiring and you can 
 
 <img src="https://pschatzmann.github.io/Resources/img/audio-toolkit.png" alt="Audio Kit" />
 
+Example use:
+
 ```C++
 
 #include "AudioTools.h"
