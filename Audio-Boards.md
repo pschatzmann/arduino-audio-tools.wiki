@@ -20,7 +20,6 @@ The big advantage is that you don't need to bother about the wiring and you can 
 Example use:
 
 ```C++
-
 #include "AudioTools.h"
 #include "AudioLibs/I2SCodecStream.h"
 
@@ -46,7 +45,6 @@ void setup() {
 There are no predefined pins, so you need to define them yourself:
 
 ```C++
-
 #include "AudioTools.h"
 #include "AudioLibs/I2SCodecStream.h"
 
@@ -77,6 +75,7 @@ void setup() {
 
 There are no predefined pins, so you need to define them yourself:
 
+```C++
 #include "AudioTools.h"
 #include "AudioLibs/I2SCodecStream.h"
 
@@ -99,7 +98,7 @@ void setup() {
   // set volume
   i2s.setVolume(0.5);
 }  
-
+```
 
 ### PI WM8960 Hat 
 <img src="https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg" width="400" />
