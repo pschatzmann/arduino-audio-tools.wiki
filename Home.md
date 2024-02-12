@@ -38,7 +38,7 @@
 ### Supported Architectures
   - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
   - [Using the Framework w/o Arduino](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Framework-w-o-Arduino)
-  - [Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
+  - [Building and Running an Audio Sketch on the Desktop](https://github.com/pschatzmann/arduino-audio-tools/wiki/Running-an-Audio-Sketch-on-the-Desktop)
   - [Using AudioTools in Jupyterlab](https://github.com/pschatzmann/arduino-audio-tools/wiki/Jupyterlab)
   - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
   - [Supported Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
