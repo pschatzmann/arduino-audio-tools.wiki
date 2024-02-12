@@ -43,6 +43,8 @@ void setup() {
 
 <img src="https://pschatzmann.github.io/Resources/img/es8388.png" alt="ES8388" width="50%" />
 
+There are no predefined pins, so you need to define them yourself:
+
 ```C++
 
 #include "AudioTools.h"
