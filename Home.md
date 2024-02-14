@@ -1,3 +1,4 @@
+### Introduction
 - [The Introduction](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction) - The most important basics!
 - [Design Goals](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Goals)
 ### Hardware
