@@ -98,7 +98,7 @@ The Arduino __Serial Plotter__ is the perfect tool to visualize the result.
 
 I also suggest that you study the available methods of the [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream_copy.html) class: you will discover that instead of using copy in individual small steps you can call copyAll or you can use specify the time in milliseconds with copyMs. 
 
-And last but not least the copier.copy() returns the number of bytes that were copied. You can use this information e.g. to determine if the source has ended and you can then take any action.
+And last but not least the copier.copy() __returns the number of bytes__ that were copied. You can use this information e.g. to determine if the source has ended and you can then take any action.
 
 ## Additional Processing in the Loop 
 
