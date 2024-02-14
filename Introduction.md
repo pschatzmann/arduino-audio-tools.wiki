@@ -59,7 +59,9 @@ void setup(void) {
 
   // Define CSV Output
   auto config = out.defaultConfig();
-  config.copyFrom(info);
+  // change the sample rate, channels, and bits_per_sample
+  config.copyFrom(info); 
+  // instead you could also call config.sample_rate = 44100; ...
   out.begin(config);
 
   // Setup sine wave
