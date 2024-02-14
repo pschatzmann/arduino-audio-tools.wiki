@@ -1,6 +1,5 @@
 ### Introduction
-- [The Introduction](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction) - The most important basics!
-- [Design Goals](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Goals)
+- [The most important basics!](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction) - - [Design Goals](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Goals)
 ### Hardware
   - [Audio Output and Input with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Input-and-Output)
   - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
