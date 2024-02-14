@@ -2,7 +2,7 @@
 
 In my first implementation I used the work from [Stephan Bernsee](http://blogs.zynaptiq.com/bernsee/pitch-shifting-using-the-ft/) and implemented an solution which was __based on FFT__. But it was a tremendous failure: the microcontroller was just not fast enough to process the signal, so the sound was breaking up badly!
 
-So I needed another approach: Thats' when I found [YetAnotherElectronicsChannel](https://github.com/YetAnotherElectronicsChannel/STM32_DSP_PitchShift)'s explanation to use a __ring buffer__ instead. 
+So I needed another approach: Thats' when I found [YetAnotherElectronicsChannel](https://github.com/YetAnotherElectronicsChannel/STM32_DSP_PitchShift)'s suggestion to use a __ring buffer__ instead. 
 
 Though audio waves are varying vastly, they tend to __remain stable__ during a __short period of time__.  So we just need to provide a ring buffer where we can write at constant speed and where we can read the audio data back with variable floating point offsets (= variable speed): The only challenge with this approach, is that we need to implement some special logic when the read pointer is __overrunning__ the write pointer (or vice versa). 
 
