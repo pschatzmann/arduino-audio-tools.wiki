@@ -1,4 +1,4 @@
-Sound is propagating in the form of waves. The __amplitude__ of a wave is the distance from the centre line (or the still position) to the top of a crest or to the bottom. 
+Sound is propagating in the form of waves. The __amplitude__ of a wave is the distance from the center line (or the still position) to the top of a crest or to the bottom. 
 
 When talking about sound waves, the __volume__ is the __perception of loudness__ from the intensity of a sound wave. The higher the intensity of a sound, the louder it is perceived in our ears, and the higher volume and the __amplitude__ it has. 
 
