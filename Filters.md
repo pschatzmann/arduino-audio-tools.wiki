@@ -2,6 +2,7 @@ I am supporting the following Filter implementations:
 - IIR Filter
 - FIR Filter
 - Bi-Quad Filter (first and second order)
+- Median Filter
 - Second Order Filter
 - A Chain of Filters
 - Any Custom Filter Implementation
