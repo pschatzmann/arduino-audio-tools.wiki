@@ -8,7 +8,7 @@ I am supporting the following Filter implementations:
 
 Here is the [link to the documentation](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_filter.html) 
 
-You will usually use these filter classes together with the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_filtered_stream.html) class. The use of this class is quite flexible since the filter is applied when you __read__ and when you __write__ the data: So you can wrap either the copy source or the copy target stream in this class to achieve the same result.
+You will usually use these filter classes together with the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_filtered_stream.html) class. The use of this class is quite flexible since the filter is applied when you __read__ and when you __write__ the data: So you can wrap either the __copy source or the copy target__ stream in this class to achieve the same result.
 
 ## Filter Example
 
