@@ -6,7 +6,7 @@
   - [External DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
   - [External ADCs and Microphones](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
   - [Audio Boards/Modules](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
-### Functionality
+### Basic Functionality
 - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Optional Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Optional-Libraries)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
