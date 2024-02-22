@@ -68,8 +68,8 @@ public:
 
 protected:
   // output buffer
-  NBuffer<uint8_t> *write_buffer(1024, 3);
-  NBuffer<uint8_t> *read_buffer(1024, 3);
+  NBuffer<uint8_t> write_buffer(1024, 3);
+  NBuffer<uint8_t> read_buffer(1024, 3);
   static CustomStream* self;
 
   // sometimes your IO needs to be handled via a callback
