@@ -82,7 +82,7 @@ protected:
 
 };
 
-CustomStream *CustomStream::self = nullptr;
+static CustomStream *CustomStream::self = nullptr;
 
 } // namespace audio_tools
 ```
