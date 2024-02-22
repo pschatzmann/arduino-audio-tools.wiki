@@ -20,6 +20,8 @@ Here is a simple example for an environment where the input and output is automa
 
 namespace audio_tools {
 
+#include "AudioTools.h"
+
 /**
  * @brief Custom Stream 
  */
@@ -68,21 +70,21 @@ public:
 
 protected:
   // output buffer
-  NBuffer<uint8_t> write_buffer(1024, 3);
-  NBuffer<uint8_t> read_buffer(1024, 3);
+  NBuffer<uint8_t> write_buffer{1024, 3};
+  NBuffer<uint8_t> read_buffer{1024, 3};
   static CustomStream* self;
 
   // sometimes your IO needs to be handled via a callback
   static void AudioCallback(uint8_t *in, uint8_t *out, size_t size) {
       // get data from write buffer to fill out
-      self->write_buffer->readArray(out, size);
+      self->write_buffer.readArray(out, size);
       // fill read_buffer from in
-      self->read_buffer->writeArray(in, size);
+      self->read_buffer.writeArray(in, size);
   }
 
 };
 
-static CustomStream *CustomStream::self = nullptr;
+CustomStream *CustomStream::self = nullptr;
 
 } // namespace audio_tools
 ```
