@@ -25,7 +25,7 @@ In my test sketch I was measuring a thruput of 36.57-37.93 Mbytes per second.
 Here is an example how to use the SynchronizedBuffer class. Just wrap one of the existing buffer classes. Here is an example of a thread-save  __Double Buffer__:
 
 ```C++
-#include "AudioLibs/SynchronizedBuffer.h"
+#include "AudioTools.h"
 
 audio_tools::Mutex mutex;
 NBuffer<int16_t> nbuffer(512,2);
@@ -35,7 +35,7 @@ In my test sketch this was giving a thuput of only 1.68 Mbytes per second.
 
 Here is a thread-save __RingBuffer__
 ```C++
-#include "AudioLibs/SynchronizedBuffer.h"
+#include "AudioTools.h"
 
 audio_tools::Mutex mutex;
 RingBuffer<int16_t> nbuffer(512*4);
