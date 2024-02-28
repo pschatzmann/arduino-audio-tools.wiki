@@ -2,7 +2,7 @@ Pure Data (or just "Pd") is an open source __visual programming language for mul
 
 I wanted to have the possibility to run PD sketches on microcontrollers. In order to achieve this I am using the __hvcc hcompiler__ that can translate a pd file to c and c++ code.
 
-Here are the steps to produce a working sketch using the AudioTools library. I am assuming that you have the AudioTools library already installed.
+Here are the steps to produce a working sketch using the __AudioTools__ library. I am assuming that you have the AudioTools library already installed.
 
 1. Install [PureData](https://puredata.info/) on your desktop
 2. Install Python3 and hvcc with ```pip3 install hvcc```
