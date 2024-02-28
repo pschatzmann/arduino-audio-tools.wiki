@@ -1,4 +1,4 @@
-Pure Data (or just "Pd") is an open source visual programming language for multimedia. Pure Data is developed by Miller Puckette since 1996 and you can find it on [his official website](https://msp.ucsd.edu/) along with the official documentation and other related resources. 
+Pure Data (or just "Pd") is an open source __visual programming language for multimedia__. Pure Data is developed by Miller Puckette since 1996 and you can find it on [his official website](https://msp.ucsd.edu/) along with the official documentation and other related resources. 
 
 I wanted to have the possibility to run PD sketches on microcontrollers and I am using the hvcc hcompiler to achieve this.
 Here are the steps to produce a working sketch using the AudioTools library. I am assuming that you have the AudioTools library already installed.
