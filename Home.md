@@ -34,6 +34,7 @@
   - [Maximilian](https://github.com/pschatzmann/Maximilian) cross-platform and multi-target audio synthesis and signal processing library [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian)
   - [Mozzi](https://github.com/pschatzmann/Mozzi) A sound synthesis library for Arduino
   - [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust) A functional programming language for sound synthesis and audio
+  - [Pure Data](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pure-Data)
 ####  Machine Learning
   - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
   - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
