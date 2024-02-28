@@ -17,7 +17,7 @@ Here are the steps to produce a working sketch using the __AudioTools__ library.
 #X obj 132 178 dac~;
 #X connect 0 0 1 0;
 ```
-5. Now you can __generate the c and c++ code__ with ```hvcc -n <name> <pd-file> ``` e.g. ```hvcc -n test test.pd```. The -n parameter gives your generated code a unique name: The generated Heavy__test_ class will be used in our sketch.
+5. Now you can __generate the c and c++ code__ with ```hvcc -n <name> <pd-file> ``` e.g. ```hvcc -n test test.pd```. The -n parameter gives your generated code a unique name: The generated Heavy_test class will be used in our sketch.
 6. Create a new __Arduino Sketch__:
 
 ```C++
