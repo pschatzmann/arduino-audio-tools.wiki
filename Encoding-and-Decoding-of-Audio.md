@@ -130,7 +130,7 @@ void setup(){
   Serial.begin(115200);
 
   i2s.begin();
-  dec.setNotifyAutoChange(i2s);
+  dec.addNotifyAutoChange(i2s);
   dec.begin();
 }
 
