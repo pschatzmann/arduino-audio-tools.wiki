@@ -6,11 +6,11 @@ Here are the steps to produce a working sketch using the __AudioTools__ library.
 
 1. Install [PureData](https://puredata.info/) on your desktop
 2. Install Python3 and hvcc with ```pip3 install hvcc```
-3. __Start PureData__ and define your audio. I was using a minimum example which outputs a sine tone
+3. __Start PureData__ and define your patch. I was using a minimum example which outputs a sine tone
 
 ![image](https://github.com/pschatzmann/arduino-audio-tools/assets/2078916/c2e0f48e-5418-46b5-bd94-188b3b3033e9)
 
-4. __Save it as a file__: The file content of test.pd was:
+4. __Save your patch as a file__: The file content of test.pd was:
 ```
 #N canvas 349 94 450 300 12;
 #X obj 134 65 osc~ 220;
