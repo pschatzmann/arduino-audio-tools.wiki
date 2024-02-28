@@ -21,14 +21,13 @@ Here are the steps to produce a working sketch using the __AudioTools__ library.
 6. Create a new __Arduino Sketch__:
 
 ```C++
-#include "AudioLibs/AudioBoardStream.h"  // install https://github.com/pschatzmann/arduino-audio-driver
-#include "AudioLibs/PureDataStream.h"
 #include "AudioTools.h"
 #include "Heavy_test.hpp"  // import before PureDataStream!
+#include "AudioLibs/PureDataStream.h"
 
 Heavy_test pd_test(44100);
 PureDataStream pd(pd_test);
-AudioBoardStream out(AudioKitEs8388V1);
+I2SStream out; // or use any other output stream
 StreamCopy copier(out, pd);  // copy kit to kit
 
 void setup() {
