@@ -52,3 +52,9 @@ Here you can find further information on [how to use the Heavy API](https://gith
 8. __Save__ the sketch and then __close__ it!
 9. __Copy__ the generated files from the c subdirectory to the sketch directory.
 10. Open the project in Arduino, compile and __deploy__ it on your microcontroller.
+
+You need to use a microcontroller with quite some big Progmem: On an ESP32 you get
+```
+Sketch uses 612817 bytes (46%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 32392 bytes (9%) of dynamic memory, leaving 295288 bytes for local variables. Maximum is 327680 bytes.
+```
