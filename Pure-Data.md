@@ -49,6 +49,7 @@ void loop() { copier.copy(); }
 ```
 
 Here you can find further information on [how to use the Heavy API](https://github.com/Wasted-Audio/hvcc?tab=readme-ov-file)  
+
 8. __Save__ the sketch and then __close__ it!
-7. __Copy__ the generated files from the c subdirectory to the sketch directory.
-8. Open the project in Arduino, compile and __deploy__ it on your microcontroller.
+9. __Copy__ the generated files from the c subdirectory to the sketch directory.
+10. Open the project in Arduino, compile and __deploy__ it on your microcontroller.
