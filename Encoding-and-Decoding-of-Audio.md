@@ -164,6 +164,8 @@ void setup() {
   i2s.begin(i2s.defaultConfig(TX_MODE));
 
   url.begin("http://marmalade.scenesat.com:8086/bitjam.ogg","application/ogg");
+
+  // setup decoder
   dec.setInputStream(url);
   dec.setOutputStream(i2s);
   dec.begin();
