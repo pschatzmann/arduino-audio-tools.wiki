@@ -1,11 +1,17 @@
 It is important that the audio source and audio destination use the same audio format (sample rate, channels and bits per sample). Usually you do this yourself when setting up your sketch.
 
+### Automatic Notification
+
 However, there are situations where the format is not known or can dynamically change. E.g when using an AudioDecoder, the decoder determines the audio format when processing the file. The following __automatic logic__ is in place:
 
 - The decoder __notifies the EncodedAudioStream__ object.
 - The EncodedAudioStream object __notifies the registered destination object__, if this is subclass of AudioStream (e.g. I2SStream) or AudioOutput. 
 
-This covers most of the cases. However, accordingly you need to make sure yourself that the audio destination is notified when there is no direct connection. This is e.g. the case when you do the decoding on the input side:
+This covers most of the cases. 
+
+### Programmatic Notification
+
+However, accordingly you need to make sure yourself that the audio destination is notified when there is no direct connection. This is e.g. the case when you do the decoding on the input side:
 
 ```C++
 #include "AudioTools.h"
