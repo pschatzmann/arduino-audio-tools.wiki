@@ -145,7 +145,7 @@ void loop(){
 
 __Ogg (FLACDecoder) and Vorbis VorbisDecoder__ are using an alternative method which is pulling the data directly from an input stream:
 
-- [StreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder.html)
+In this case a [StreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder.html) is used.
 
 ```C++
 #include "AudioTools.h"
@@ -174,7 +174,7 @@ void loop() {
 }
 
 ```
-
+You can transform any AudioDecoder into a StreamingDecoder with the help of a [StreamingDecoderAdapter](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder_adapter.html).
 
 
 ## Encoding
