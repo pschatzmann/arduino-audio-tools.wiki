@@ -25,7 +25,7 @@ __Recommendation:__ I recommend to to define the pins and other settings in your
   i2sStream.begin(config);
 
 ```
-Use TX_MODE if you want to transmit (write) audio data from the processor to the external DAC or RXTX_MODE if you receive and transmit at the same time.
+Use TX_MODE if you want to transmit (write) audio data from the processor to the external DAC. With RXTX_MODE you can receive and transmit at the same time if you have a audio codec chip that supports this function (see chapter Audio Boards).
 
 ### Pcm5102-Dac-Decoder
 
