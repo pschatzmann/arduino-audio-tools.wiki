@@ -76,7 +76,7 @@ The file name  does not matter but is should have a __cpp__ or __ino__ extension
 
 4. Compile the project
 
-This step also automatically installs the dependencies into the __.pio/libdeps/esp32dev/ directory.
+This step also automatically installs the dependencies into the .pio/libdeps/esp32dev/ directory.
 
 5. Upload the binary
 
