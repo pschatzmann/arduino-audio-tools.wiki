@@ -35,6 +35,7 @@ Dependent on the example you might need to install some of the following librari
   - [freertos-addons](https://github.com/pschatzmann/arduino-freertos-addons) elegant C++ API for FreeRTOS
   - [TinyHttp](https://github.com/pschatzmann/TinyHttp) a http server that also supports audio for multiple users
   - [TinyFTPClient](https://github.com/pschatzmann/TinyFTPClient) A platform independent FTP client 
+  - [arduino-snapclient](https://github.com/pschatzmann/arduino-snapclient) An Arduino client for Snapcast
 - Synthesizer
   - [YM2413](https://github.com/pschatzmann/MD_YM2413) a great API for the YM2413 paired with a not so great simulator
   - [Commodore 64 SID](https://github.com/pschatzmann/SIDPlayer) A SID emulator driven by the SIDStream or SIDPlayer classes
