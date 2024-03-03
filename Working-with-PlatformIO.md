@@ -1,4 +1,4 @@
-The library has been developed to be used in Arduino, but it can also be used easily in [PlatformIO](https://platformio.org/).
+The library has been developed to be used in Arduino, but it can also be used easily in [PlatformIO](https://platformio.org/). When 
 
 1. Create a new PlatformIO Project.
 
@@ -21,6 +21,15 @@ monitor_filters = esp32_exception_decoder
 ```
 
 Please note that: 
+- If you use another platform you need to adapt the settings depending your needs. e.g for the RP2040 use
+```
+[env:pico]
+platform = https://github.com/maxgerhardt/platform-raspberrypi.git
+board = pico
+framework = arduino
+board_build.core = earlephilhower
+```
+
 - you might need to add additional dependencies e.g. ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/greiman/SdFat```
 - to get the best sound quality, I suggest to set build_flags = -DCORE_DEBUG_LEVEL=2 // stands for Warning
 - if you need to support multiple translation units add -DUSE_INLINE_VARS=1 to the build_flags
