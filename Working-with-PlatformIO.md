@@ -21,7 +21,7 @@ monitor_filters = esp32_exception_decoder
 ```
 
 Please note that: 
-- If you use another platform you need to adapt the settings depending your needs. e.g for the RP2040 use
+- If you use another platform you need to adapt the settings depending your needs. e.g for the [RP2040](https://arduino-pico.readthedocs.io/en/latest/platformio.html) use
 ```
 [env:pico]
 platform = https://github.com/maxgerhardt/platform-raspberrypi.git
