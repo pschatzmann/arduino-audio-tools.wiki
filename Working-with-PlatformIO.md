@@ -32,8 +32,6 @@ Please note that:
 #include <Arduino.h>
 #include "AudioTools.h"
 
-using namespace audio_tools;  
-
 typedef int16_t sound_t;                                   // sound will be represented as int16_t (with 2 bytes)
 uint16_t sample_rate=44100;
 uint8_t channels = 2;                                      // The stream will have 2 channels 
