@@ -13,7 +13,7 @@ default_envs = esp32dev
 platform = https://github.com/platformio/platform-espressif32.git
 board = esp32dev
 framework = arduino
-lib_deps = https://github.com/pschatzmann/arduino-audio-tools
+lib_deps = https://github.com/pschatzmann/arduino-audio-tools.git
 build_flags = -DCORE_DEBUG_LEVEL=5 -Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-function -Wno-format-extra-args 
 monitor_speed = 115200
 monitor_filters = esp32_exception_decoder
