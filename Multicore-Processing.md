@@ -9,14 +9,14 @@ Unfortunately a StreamBuffer was missing and I wanted to have a platform indepen
 - [LockGuard](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_lock_guard.html): a RAII class for managing the Mutex
 - [SynchronizedBuffer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_synchronized_buffer.html): which allows you to use any BaseBuffer implementation in a save way
 
-## SynchronizedBufferRTOS
+## BufferRTOS
 
 If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. Just write the data with __writeArray()__ on one Task and read it back with __readArray()__ from the other task. It is the same API you would use with any other class which is based on [BaseBuffer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_base_buffer.html)
 
 ```C++
 #include "AudioTools.h"
 
-SynchronizedBufferRTOS<int16_t> buffer(2048, 512);
+BufferRTOS<int16_t> buffer(2048, 512);
 ```
 In my test sketch I was measuring a thruput of 36.57-37.93 Mbytes per second.
 
