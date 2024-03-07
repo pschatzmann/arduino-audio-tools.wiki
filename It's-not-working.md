@@ -14,7 +14,7 @@ So if __something is not working__, __take one step back__ and figure out how yo
 - the SD is not working because of the above or an improper formatting or you did not install the right library or you just use a file that does not exist.
 - Wifi does not connect e.g. because of a wrong ssid, password or insufficient available RAM
 - Your own sketch is inconsistent and you update variables that are not used
-- You forgot to change the log level to Warning or Error
+- You forgot to change the __log level to Warning or Error__
 - You introduced some delays which causes the audio to underflow. This is also the case if you forgot to set the log level to Warning! And you are pulling your own leg if you add print statements in the loop...
 - You forgot to set up the audio component correctly
 
