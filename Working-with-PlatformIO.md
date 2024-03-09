@@ -87,23 +87,6 @@ This step also automatically installs the dependencies into the .pio/libdeps/esp
 - After you confirmed that everything is working you should consider to lower the debug level in platformio.ini because a high log level might impact the sound quality!
 
 
-### Audiokit
-In order to use the Audiokit with PlatformIO you need to add the arduino-audiokit library and define the AUDIOKIT_BOARD. Here is a platformio.ini example:
-
-```
-[env:esp32dev]
-platform = https://github.com/platformio/platform-espressif32.git
-board = esp32dev
-framework = arduino
-lib_deps =  https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/pschatzmann/arduino-audiokit, https://github.com/greiman/SdFat
-lib_ldf_mode = deep+
-build_flags =  -DCORE_DEBUG_LEVEL=5 -DAUDIOKIT_BOARD=5 
-monitor_speed = 115200
-monitor_filters = esp32_exception_decoder
-```
-
-Finally, do not forget to replace the I2SStream with the AudioKitStream class!
-
 ### Final Deployment Comments
 I was using the lib_deps functionality. As an alternative you could remove the ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools``` and do a git clone ```https://github.com/pschatzmann/arduino-audio-tools``` into the __lib folder__ 
 
