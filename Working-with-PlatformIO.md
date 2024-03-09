@@ -32,7 +32,6 @@ board_build.core = earlephilhower
 
 - you might need to add additional dependencies e.g. ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/greiman/SdFat```
 - to get the best sound quality, I suggest to set build_flags = -DCORE_DEBUG_LEVEL=2 // stands for Warning
-- if you need to support multiple translation units add -DUSE_INLINE_VARS=1 to the build_flags
 - if you use #platform = espressif32 inline variables are not supported. Change the platforms as indicated above.
 
 
