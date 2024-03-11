@@ -4,7 +4,6 @@ This library supports __ID3__ and __Icecast__ Metadata.
 
 ### ID3 Metadata
 
-I have extended my [arduino-audio-tools]() project to provide access to __MP3 Meta Data__.
 [ID3 is the metadata container](https://en.wikipedia.org/wiki/ID3) which is most often used in conjunction with the __MP3__ audio file format. It allows information such as the title, artist, album, track number, and other information about the file to be stored in the file itself.
 
 Both versions of ID3 (__ID3v1__ and __ID3v2__) are supported. I currently however only provide the information that is available in both which is:
