@@ -45,7 +45,7 @@ void loop(){
 }
 ```
 
-The [complete example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/streams-memory_mp3-metadata) is available on Github. In your final application you will most likely use a MultiOutput, so that you can also send the MP3 data stream to a decoder, so that you can play the related audio.
+The [complete example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-memory_mp3-metadata) is available on Github. In your final application you will most likely use a MultiOutput, so that you can also send the MP3 data stream to a decoder, so that you can play the related audio.
 
 ### Icecast
 
