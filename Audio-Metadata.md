@@ -19,8 +19,6 @@ The [MetaDataID3](https://pschatzmann.github.io/arduino-audio-tools/html/classau
 #include "AudioTools.h"
 #include "sample-12s.h"
 
-
-
 MemoryStream mp3(sample_12s_mp3, sample_12s_mp3_len);
 MetaDataOutput out;
 StreamCopy copier(out, mp3); // copy in to out
@@ -44,11 +42,7 @@ void setup(){
 }
 
 void loop(){
-  if (mp3) {
     copier.copy();
-  } else {
-    stop();
-  }
 }
 ```
 
