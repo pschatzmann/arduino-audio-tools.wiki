@@ -1,6 +1,6 @@
 Music metadata is the identifying data embedded in a music file, comprised of text-based meta tags that are attached via metadata containers (ID3v1 and ID3v2 being by far the most widespread), providing information like the artist’s name and the song’s title, associated genres.
 
-This library supports ID3 and Icecast Metadata.
+This library supports __ID3__ and __Icecast__ Metadata.
 
 ### ID3 Metadata
 
