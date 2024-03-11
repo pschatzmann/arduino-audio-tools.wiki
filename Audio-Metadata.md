@@ -87,7 +87,7 @@ void setup(){
 
   // aac radio
   url.setMetadataCallback(printMetaData);
-  url.begin("http://peacefulpiano.stream.publicradio.org/peacefulpiano.aac","audio/aac");
+  url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mp3");
 
 }
 
