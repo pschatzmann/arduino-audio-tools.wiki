@@ -87,7 +87,7 @@ void loop(){
 
 ```
 
-The Icecast protocol is also directly providing metadata: In this case you can just use an IcyStream.
+The Icecast protocol is also directly providing metadata: In this case you can just use an IcyStream and add the callback method to it.
 
 ```C++
 
