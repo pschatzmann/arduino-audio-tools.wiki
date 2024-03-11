@@ -22,7 +22,6 @@ The [MetaDataID3](https://pschatzmann.github.io/arduino-audio-tools/html/classau
 MemoryStream mp3(sample_12s_mp3, sample_12s_mp3_len);
 MetaDataID3 out;
 StreamCopy copier(out, mp3); // copy in to out
-bool title_printed = false;
 
 // callback for meta data
 void printMetaData(MetaDataType type, const char* str, int len){
