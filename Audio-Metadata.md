@@ -50,7 +50,44 @@ The [complete example](https://github.com/pschatzmann/arduino-audio-tools/tree/m
 
 ### Icecast
 
-The Icecast protocol is also providing metadata: In this case you can just use an IcyStream.
+The MetaDataOutput also supports Icecast Metadata, however you need to configure this in the begin method, e.g. by calling out.begin(true);
+
+```C++
+#include "AudioTools.h"
+#include "AudioCodecs/CodecMP3Helix.h"
+
+
+ICYStream url("Phil Schatzmann","sabrina01");
+MetaDataOutput out; // final output of decoded stream
+StreamCopy copier(out, url); // copy url to decoder
+
+// callback for meta data
+void printMetaData(MetaDataType type, const char* str, int len){
+  Serial.print("==> ");
+  Serial.print(toStr(type));
+  Serial.print(": ");
+  Serial.println(str);
+}
+
+void setup(){
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+
+// mp3 radio
+  url.httpRequest().header().put("Icy-MetaData","1");
+  url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mp3");
+
+  out.setCallback(printMetaData);
+  out.begin(url.httpRequest()); // determine of ICE metadata
+}
+
+void loop(){
+  copier.copy();
+}
+
+```
+
+The Icecast protocol is also directly providing metadata: In this case you can just use an IcyStream.
 
 ```C++
 
