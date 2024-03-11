@@ -86,7 +86,7 @@ void setup(){
   dec.begin();
 
   // aac radio
-  url.setCallback(printMetaData);
+  url.setMetadataCallback(printMetaData);
   url.begin("http://peacefulpiano.stream.publicradio.org/peacefulpiano.aac","audio/aac");
 
 }
