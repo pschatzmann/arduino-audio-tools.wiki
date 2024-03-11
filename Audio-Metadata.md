@@ -30,7 +30,6 @@ void printMetaData(MetaDataType type, const char* str, int len){
   Serial.print(MetaDataTypeStr[type]);
   Serial.print(": ");
   Serial.println(str);
-  title_printed = true;
 }
 
 void setup(){
@@ -71,7 +70,6 @@ void printMetaData(MetaDataType type, const char* str, int len){
   Serial.print(MetaDataTypeStr[type]);
   Serial.print(": ");
   Serial.println(str);
-  title_printed = true;
 }
 
 void setup(){
