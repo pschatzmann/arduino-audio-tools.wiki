@@ -26,6 +26,7 @@
   - [Determining the Volume](https://github.com/pschatzmann/arduino-audio-tools/wiki/Determining-the-Volume)
   - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
 ### Advanced Topics
+  - [Audio Metadata](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Metadata)
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Vector, Allocators & PSRAM](https://github.com/pschatzmann/arduino-audio-tools/wiki/Vector,-Allocators-&-PSRAM)
   - [Writing your Custom Input&Output Class
