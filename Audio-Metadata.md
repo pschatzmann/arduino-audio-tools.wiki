@@ -50,7 +50,7 @@ The [complete example](https://github.com/pschatzmann/arduino-audio-tools/tree/m
 
 ### Icecast
 
-The MetaDataOutput also supports Icecast Metadata, however you need to configure this in the begin method, e.g. by calling out.begin(true);
+The MetaDataOutput also supports __Icecast Metadata__, however you need to configure this in the begin method, e.g. by calling out.begin(true);
 
 ```C++
 #include "AudioTools.h"
