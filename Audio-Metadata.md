@@ -13,7 +13,7 @@ Both versions of ID3 (__ID3v1__ and __ID3v2__) are supported. I currently howeve
 - Title
 - Genre
 
-The [MetaDataID3](https://pschatzmann.github.io/arduino-audio-tools/html/classaudio__tools_1_1_meta_data_i_d3.html) class is used as stream output destination and you register your callback method with ```setCallback()```:
+The [MetaDataOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_meta_data_output.html) class is used as stream output destination and you register your callback method with ```setCallback()```:
 
 ```C++
 #include "AudioTools.h"
