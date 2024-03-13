@@ -121,6 +121,6 @@ I am providing some __examples__ that demonstrate how to use Faust
 - [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-dsp/examples-faust)
 
 ##### Mozzi
-Mozzi is a integer based DSP library which works even with slow, low end microcontrollers. I am providing an Arduino Stream based API, so that you can read out the generated audio as stream of data.
+[Mozzi](https://sensorium.github.io/Mozzi/) is a integer based DSP library which works even with slow, low end microcontrollers. I am providing an Arduino Stream based API, so that you can read out the generated audio as stream of int16_t data.
 - [Mozzi Example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-dsp/examples-mozzi/control_gain/control_gain.ino)
 
