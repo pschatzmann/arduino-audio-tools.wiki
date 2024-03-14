@@ -49,5 +49,4 @@ The following parameters are also relevant:
 #define URL_CLIENT_TIMEOUT 60000;
 #define URL_HANDSHAKE_TIMEOUT 120000
 ```
-If you are running low on memory you might consider to comment out the USE_URLSTREAM_TASK 
 
