@@ -14,7 +14,7 @@ The i2s buffer definition can also be changed programmatically in your sketch wh
 Since changing any values in the AudioConfig is affecting all your sketches, I generally recommend to update the values in the stream dependent configuration settings via the API.
 
 ## Logging
-If you have activated logging please note the following: A log level of __Info__ or below is leading to a __poor audio quality__ or that the audio is breaking up. So after your sketch is working do not forget to set the Log level back to __Warning or Error__!
+If you have activated logging please note the following: A log level of __Info__ or below is leading to a __poor audio quality__ or that the audio is breaking up. So after your sketch is working do not forget to set the Log level to __Warning or Error__!
 
 ## StreamCopy
 
