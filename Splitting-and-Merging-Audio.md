@@ -40,6 +40,10 @@ Here is a simple [Merging Example](https://github.com/pschatzmann/arduino-audio-
 
 You can use the [ChannelSplitOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_channel_split_output.html) class to extract a mono channel from a stereo signal or to split the stereo signal into two separate mono signals. Just define for each relevant channel your selected output class.
 
+### Splitting Multiple Channels 
+
+The [ChannelsSelectOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_channels_select_output.html) class can be used do extract one or multiple channels to one or more outputs. Just select the channels: e.g. 2,3 creates a stereo signal consisting of channel 2 and channel 3. 
+
 ### Further Information
 
 - [Mixing Output from a A2DP Sink with a Sine Signal](https://www.pschatzmann.ch/home/2023/07/08/esp32-mixing-a2dp-with-a-sine-signal/)
