@@ -186,6 +186,47 @@ void loop() {
 ```
 In the example above we copy the audio data to the volume control, which forwards the output to the CsvStream after adjusting the volume (=amplitude) of the signal.
 
+## Building an Internet Radio
+
+We should be able now to build a simple internet radio:
+
+```C++
+#include "AudioTools.h"
+#include "AudioCodecs/CodecMP3Helix.h"
+
+URLStream url("ssid","password");
+I2SStream i2s; // final output of decoded stream
+EncodedAudioStream dec(&i2s, new MP3DecoderHelix()); // Decoding stream
+StreamCopy copier(dec, url); // copy url to decoder
+
+
+void setup(){
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+
+  // setup i2s
+  auto config = i2s.defaultConfig(TX_MODE);
+  // you could define e.g your pins and change other settings
+  //config.pin_ws = 10;
+  //config.pin_bck = 11;
+  //config.pin_data = 12;
+  //config.mode = I2S_STD_FORMAT;
+  i2s.begin(config);
+
+  // setup I2S based on sampling rate provided by decoder
+  dec.begin();
+
+// mp3 radio
+  url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mp3");
+
+}
+
+void loop(){
+  copier.copy();
+}
+```
+We just copy the data that is provided by the URLStream to the EncodedAudioStream which decodes the MP3 to PCM data and sends the output to I2S. Further information can be found in the chapter about Encoding and Decoding of Audio.
+
 ## Building your own Sketch
 
 You can build your own sketch by replacing the input (source) and/or the output (sink) with an alternative implementation. But before you start with any complicated combination I suggest that you test first
