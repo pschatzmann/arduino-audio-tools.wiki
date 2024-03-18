@@ -196,7 +196,8 @@ We should be able now to build a simple internet radio. The audio data that is p
 
 URLStream url("ssid","password");
 I2SStream i2s; // final output of decoded stream
-EncodedAudioStream dec(&i2s, new MP3DecoderHelix()); // Decoding stream
+MP3DecoderHelix codec;
+EncodedAudioStream dec(&i2s, &codec); // Decoding stream
 StreamCopy copier(dec, url); // copy url to decoder
 
 void setup(){
