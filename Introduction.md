@@ -229,9 +229,7 @@ We start the URLStream audio source and I2SStream and EncodedAudioStream sink by
 
 ## Building your own Sketch
 
-You can build your own sketch by replacing the [input (source) and/or the output (sink)](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Sources-and-Sinks) with an alternative implementation. But before you start with any complicated combination I suggest that you test first
-- a new input together with the CsvStream
-- a new output together with the GeneratedSoundStream
+You can build your own sketch by replacing the [input (source) and/or the output (sink)](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Sources-and-Sinks) with an alternative implementation of you can add a VolumeStream into the chain to control the volume. 
 
 Happy Coding...
 
