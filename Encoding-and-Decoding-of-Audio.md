@@ -194,7 +194,8 @@ NoiseGenerator<int16_t> noise(32000);                             // subclass of
 GeneratedSoundStream<int16_t> in_stream(noise);                   // Stream generated from sine wave
 SdFat SD;
 File audioFile;                                                   // final output stream
-EncodedAudioStream out_stream(&audioFile, new WAVEncoder());             // encode as wav file
+WAVEncoder encoder;
+EncodedAudioStream out_stream(&audioFile, &encoder);             // encode as wav file
 StreamCopy copier(out_stream, in_stream);                                // copies sound to out
 
 void setup(){
@@ -228,7 +229,7 @@ Please note the following:
 - call out_stream.begin() before you write to a new file, this makes sure that the header is written to the file if necessary (e.g. for WAV files).
 - Before you start to write to a file, delete the file or move to the beginning. Otherwise the content is just appended!
 - This example is using the sdfat library, but you can use any other Arduino file library implementation.
-
+- MP3 and AAC are quire popular audio format, but they require a lot of memory and are at the edge what a Microcontroller can do. I recommend to avoid them and to prefer a lean format like ADPCM.
 
 ## Further Information
 
