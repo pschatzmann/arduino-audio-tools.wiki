@@ -49,3 +49,5 @@ As “Audio Sinks” we will have e.g:
 - Communication - [ESPNowStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_e_s_p_now_stream.html), [UDPStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_u_d_p_stream.html)
 - Multiuser-Webserver for PCM Output - [AudioWAVServerEx](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_w_a_v_server_ex.html)
 - Any other Arduino Classes implementing Streams: SD, Ethernet etc
+
+Subclasses of the [Arduino Print](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_print.html) class act always __as Sink__. Subclasses of [Arduino Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream.html) act as __Source__ and can usually also act as __Sink__.
