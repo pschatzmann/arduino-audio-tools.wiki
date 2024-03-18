@@ -16,7 +16,7 @@ So a typical stream of audio data on Microcontrollers uses 16 bits and 2 channel
 
 In our library the format is represented with the [AudioInfo class](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_audio_info.html).
 
-Please note that on regular desktop computers you often also find floats which are scaled between -1.0 and 1.0. Since floating point operations are expensive, this is however usually avoided on Microcontrollers. Also the processing of 8 bit numbers are not supported by most of the classes, but you can easily read and write floats or signed or unsigned 8 bit numbers by [using a Codec](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio).
+Please note that on regular desktop computers you often also find floats which are scaled between -1.0 and 1.0. Since floating point operations are expensive and use more space then integers, this is however usually avoided on Microcontrollers. Also the processing of 8 bit numbers are not supported by most of the classes, but you can easily read and write floats or signed or unsigned 8 bit numbers by [using a Codec](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio).
 
 __Recommendation:__ Set the bits_per_sample to 16 for maximum processing speed!
 
