@@ -225,11 +225,11 @@ We create an input stream which is based on some sound generator. In the out_str
 
 Please note the following:
 
-- you need to make sure that the file content is written to the file by calling audioFile.close() at the end - or by flushing the individual writes.
-- call out_stream.begin() before you write to a new file, this makes sure that the header is written to the file if necessary (e.g. for WAV files).
-- Before you start to write to a file, delete the file or move to the beginning. Otherwise the content is just appended!
-- This example is using the sdfat library, but you can use any other Arduino file library implementation.
-- MP3 and AAC are quire popular audio format, but they require a lot of memory and are at the edge what a Microcontroller can do. I recommend to avoid them and to prefer a lean format like ADPCM.
+- you need to make sure that the file content is written to the file by calling __audioFile.close()__ at the end - or by flushing the individual writes.
+- call __out_stream.begin()__ before you write to a __new file__, this makes sure that the header is written to the file if necessary (e.g. for WAV files).
+- Before you start to write to a file, __delete the file__ or move to the beginning. Otherwise the content is just appended!
+- This example is using the sdfat library, but you can use __any other Arduino file library__ implementation.
+- __MP3 and AAC__ are quire popular audio format, but they require a lot of memory and are at the edge what a Microcontroller can do. I recommend to avoid them and to __prefer a lean format__ like ADPCM.
 
 ## Further Information
 
