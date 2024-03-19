@@ -11,6 +11,6 @@ architecture. An SPI port is included, allowing a microcontroller to adjust volu
 
 ## CS42448
 
-The CS42448 CODEC from Cirrus Logic provides six multi-bit analog-to-digital and eight multi-bit digital-to-analog delta-sigma converters.
+The CS42448 CODEC from Cirrus Logic provides six multi-bit analog-to-digital and eight multi-bit digital-to-analog delta-sigma converters.The DAC is configured with the help of I2C.
 
 <img src="https://pschatzmann.github.io/Resources/img/CS42448.jpg" width="300" />
