@@ -7,7 +7,7 @@
   - [External I2S DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
   - [External TDM DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-TDS-DACs)
   - [External ADCs and Microphones](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
-  - [Audio Boards/Modules](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
+  - [Configurable Audio Boards and Modules](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
 ### Basic Functionality
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [DSP Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/DSP-Libraries)
