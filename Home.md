@@ -11,6 +11,7 @@
 - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Optional Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Optional-Libraries)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
+- [Communication](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
 - [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
 ### Transforming Audio Data
