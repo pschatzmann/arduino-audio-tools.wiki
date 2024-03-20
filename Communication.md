@@ -17,4 +17,4 @@ Therefore should also consider to use [one of the many supported CODECs](https:/
 - [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
 - [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
 - [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
-- [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream) (all examples starting with streams-url)
+- [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client) 
