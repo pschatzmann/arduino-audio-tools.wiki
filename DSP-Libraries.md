@@ -1,6 +1,6 @@
 #### DSP Libraries
 
-I have integrated quite a few DSP libraries into my AudioTools:
+I have integrated quite a few powerful DSP libraries into my AudioTools:
 
 ##### STK
 The [Synthesis ToolKit in C++ (STK)](https://ccrma.stanford.edu/software/stk/) is a set of open source audio signal processing and algorithmic synthesis classes written in the C++ programming language. 
