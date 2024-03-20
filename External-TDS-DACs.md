@@ -1,4 +1,4 @@
-Regular I2S DACs support only 2 channels. With TDS we can get much more channels.
+Regular I2S DACs support only 2 channels. With TDS we can get much more channels. However you need to use a microcontroller that supports TDS!
 
 ## AD1938
 
