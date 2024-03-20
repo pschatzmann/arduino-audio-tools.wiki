@@ -7,6 +7,7 @@ Therefore should also consider to use [one of the many supported CODECs](https:/
 ## Protocols
 
 - [serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
+- [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
 - [tcp/ip](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
 - [udp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/udp)
 - [esp-now](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
