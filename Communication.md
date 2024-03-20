@@ -1,0 +1,15 @@
+You can transmit audio information over a wire or (e.g. if you have an ESP32) wirelessly. It is important that you make sure that the transmitted amount of audio data is below the transmission capacity of the medium (e.g. by limiting the channels, the sample rate or the bits per sample).
+
+You should also consider to use [one of the many supported CODECs](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) to decrease the transmitted amount of data!
+
+- [serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
+- [tcp/ip](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
+- [udp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/udp)
+- [esp-now](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
+- [ftp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ftp)
+- [mqtt](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/mqtt)
+- [rtsp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/rtsp)
+- [snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
+- [vban](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
+- [http server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
+- [http client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream) examples starting with streams-url
