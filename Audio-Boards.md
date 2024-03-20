@@ -1,4 +1,4 @@
-# Boards with I2S Audio Chip
+# Boards with an I2S Audio Chip
 
 You can use many boards or modules which are using __I2S__ based __audio codecs__. In this case you usually have both a DAC and an ADC available which needs to be __configured via I2C__. 
 
