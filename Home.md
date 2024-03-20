@@ -8,9 +8,9 @@
   - [External ADCs and Microphones](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
   - [Audio Boards/Modules](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
 ### Basic Functionality
-- [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [DSP Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/DSP-Libraries)
+- [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Communication](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
 - [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
