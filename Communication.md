@@ -12,4 +12,4 @@ You should also consider to use [one of the many supported CODECs](https://githu
 - [snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
 - [vban](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
 - [http server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
-- [http client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream) examples starting with streams-url
+- [http client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream) (all examples starting with streams-url)
