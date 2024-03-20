@@ -1,5 +1,7 @@
 You can transmit audio information over a __wire__ or (e.g. if you have an ESP32) __wirelessly__. It is important that you make sure that the transmitted amount of audio data is below the __transmission capacity__ of the medium (e.g. by limiting the channels, the sample rate or the bits per sample).
 
+For a sample rate of 44100 with 2 channels and 16 bit data you need to be able to transmit faster then 44100 * 2 * 2 = 176400 bytes per second. In serial communication with a stop bit this gives 176400 * 9 = 1'587'600 bps!  
+
 You should also consider to use [one of the many supported CODECs](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) to decrease the transmitted amount of data!
 
 - [serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
