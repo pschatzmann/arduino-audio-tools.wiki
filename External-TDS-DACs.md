@@ -1,5 +1,7 @@
 Regular I2S DACs support only 2 channels. With TDS we can get much __more channels__. However you need to use a microcontroller that supports TDS!
 
+This is not yet supported by the AudioTools, but I am working on it. Please let me know if you want to help me...
+
 ## AD1938
 
 The AD1938 is a high performance, single-chip codec from Analog Devices, that provides four analog-to-digital converters (ADCs) with input and __eight digital-to-analog converters (DACs)__ with single-ended output.  An SPI port is included, allowing a microcontroller to adjust volume and many other parameters.
