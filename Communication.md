@@ -18,3 +18,5 @@ Therefore should also consider to use [one of the many supported CODECs](https:/
 - [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
 - [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
 - [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client) 
+
+Further information can be found in my [blogs](https://www.pschatzmann.ch/home/tag/communications/)...
