@@ -1,4 +1,4 @@
-Regular I2S DACs support only 2 channels. With TDS we can get much __more channels__. However you need to use a microcontroller that supports TDS!
+Regular I2S DACs support only 2 channels. With TDM we can get much __more channels__. However you need to use a microcontroller that supports TDS!
 
 This is not yet supported by the AudioTools, but I am working on it. Please let me know if you want to help me...
 
