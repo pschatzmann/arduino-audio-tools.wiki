@@ -155,6 +155,8 @@ Normally it's working w/o any soldering! However if you encounter any issues I s
 
 <img src="https://pschatzmann.github.io/Resources/img/es9018k2m.jpg" width="300" />
 
+This module is sold as high end HIFI DAC.(e.g. to be used with a Rasperry PI).
+
 DAC  |	ESP32         |  RP2040
 -----|----------------|------------
 GND  |	GND           |  GND
