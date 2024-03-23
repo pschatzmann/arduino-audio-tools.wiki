@@ -6,6 +6,8 @@ Therefore should also consider to use [one of the many supported CODECs](https:/
 
 ## Protocols
 
+I am currently providing examples for:
+
 - [Serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
 - [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
 - [TCP/IP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
