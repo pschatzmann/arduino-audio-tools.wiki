@@ -153,7 +153,7 @@ Normally it's working w/o any soldering! However if you encounter any issues I s
 
 ### ES9018k2m
 
-<img src="https://pschatzmann.github.io/Resources/img/ES9018k2m.jpg" width="300" />
+<img src="https://pschatzmann.github.io/Resources/img/es9018k2m.jpg" width="300" />
 
 DAC  |	ESP32         |  RP2040
 -----|----------------|------------
@@ -164,8 +164,9 @@ LRCK |	WS (GPIO15)   |  GPIO28
 DATA |	OUT (GPIO22)  |  GPIO27
 MCLK |	- |  -
 
-The masterclock does not need to be connected.
-This DAC is quite difficult to use because it does not support the output of 16 bit samples. You need to resample your output to use 32 bits e.g. with the help of a NumberFormatConverterStream:
+The masterclock is optional and does not need to be connected.
+
+This DAC is quite __difficult to use__ because it does not support the output of 16 bit samples. You need to resample your output to use 32 bits e.g. with the help of a NumberFormatConverterStream:
 
 ```C++
 I2SStream i2s; // final output of decoded stream
