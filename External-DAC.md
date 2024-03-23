@@ -170,7 +170,8 @@ This DAC is quite __difficult to use__ because it does not support the output of
 
 ```C++
 I2SStream i2s; // final output of decoded stream
-NumberFormatConverterStream fc(i2s);
+NumberFormatConverterStream fc(i2s); // write the 16bit data to fc
+// conigure 16 -> 32 bit
 fc.begin(16, 32);
 ```
 
