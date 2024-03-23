@@ -175,6 +175,7 @@ NumberFormatConverterStream fc(i2s); // write the 16bit data to fc
 fc.begin(16, 32);
 ```
 
+It's a pity that this module does not provide any I2C pins which would allow to configure the es9018.
 
 ## Audio Boards
 
