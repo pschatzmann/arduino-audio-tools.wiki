@@ -4,6 +4,17 @@ For a sample rate of 44100 with 2 channels and 16 bit data you need to be able t
 
 Therefore should also consider to use [one of the many supported CODECs](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) to decrease the transmitted amount of data!
 
+## Wifi and Ethernet
+Networking is considered to be part of the core functionality of this library. In the AudioConfig.h you can define the networking functionality that should be activated
+
+```C++
+
+#define USE_ETHERNET  // Use the Arduino Ethernet library (e.g. for the Ethernet Shield)
+#define USE_WIFI      // Use the (ESP) WiFi library
+#define USE_AUDIO_SERVER // Activate the Server functionality
+#define USE_URL_ARDUINO  // Activate the URLStream
+```
+
 ## Protocols
 
 I am currently providing examples for:
