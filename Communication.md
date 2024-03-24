@@ -4,7 +4,7 @@ For a sample rate of 44100 with 2 channels and 16 bit data you need to be able t
 
 Therefore should also consider to use [one of the many supported CODECs](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) to decrease the transmitted amount of data!
 
-## Wifi and Ethernet
+## Network
 Networking is considered to be part of the core functionality of this library. In the AudioConfig.h you can define the networking functionality that should be activated
 
 ```C++
@@ -18,18 +18,18 @@ Networking is considered to be part of the core functionality of this library. I
 ## Protocols
 
 I am currently providing examples for:
-
-- [TCP/IP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
-- [UDP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/udp)
+- Network 
+  - [TCP/IP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
+  - [UDP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/udp)
+  - [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
+  - [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client) 
+  - [FTP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ftp)
+  - [MQTT](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/mqtt)
+  - [RTSP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/rtsp)
+  - [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
+  - [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
 - [Serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
 - [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
 - [ESP-NOW](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
-- [FTP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ftp)
-- [MQTT](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/mqtt)
-- [RTSP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/rtsp)
-- [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
-- [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
-- [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
-- [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client) 
 
 Further information can be found in my [blogs](https://www.pschatzmann.ch/home/tag/communications/)...
