@@ -137,5 +137,7 @@ Since we have a new object, we must not forget to configure and start it.
 With these changes the clicks and pops should not happen any more. 
 
 
-
-
+## Further Information
+- For this tutorial I have [adapted the following blog
+](https://www.pschatzmann.ch/home/2021/12/17/ai-thinker-audio-kit-building-a-simple-synthesizer-with-the-audiotools-library/)
+- Other [Synthesizer Blogs](https://www.pschatzmann.ch/home/tag/synthesizer/)
