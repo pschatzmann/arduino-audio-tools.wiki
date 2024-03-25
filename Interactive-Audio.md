@@ -13,7 +13,7 @@ StreamCopy copier(i2s, in);
 AudioActions action;
 ```
 Nothing fancy so far: we just copy the sine tone to the I2S output. 
-The AudioAction is the new thing here.
+The [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) is the new thing here. Check out the documentation: it is possible to add only one action method instead of two.
 
 ## The Actions
 We want to play a tone when we press a key and stop when we release it. So we define a separate method for each. Please note that the method have the active, the pin number and some additional information as parameters: 
