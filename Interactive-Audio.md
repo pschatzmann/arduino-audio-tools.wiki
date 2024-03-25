@@ -2,7 +2,7 @@ By having read the [Introduction](https://github.com/pschatzmann/arduino-audio-t
  
 It is quite easy to build some simple interactive audio: In the next example I will use a sine generator as audio source together with some buttons. When the button is pressed you should get some audio, when it is released the tone should stop. 
 
-You could write your own button control, but to make things easy and concise, I have added the [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) class. 
+You could write your own button control, but to make things easy and concise, I have added the [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) class that can detect pin status changes and act on them. 
 
 ## The Objects
 We define the global objects.
