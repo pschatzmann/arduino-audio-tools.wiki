@@ -55,6 +55,8 @@ void setupActions(){
   action.add(10, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[4])); // G3
   action.add(11, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[5])); // A3
 }
+We just define 6 actions for the GPIO 6 to GPIO 11.
+
 ```
 
 ## The Arduino Setup
