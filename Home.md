@@ -38,7 +38,7 @@
 ](https://github.com/pschatzmann/arduino-audio-tools/wiki/Writing-your-Custom-Input&Output-Class)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
 #### Integration with other Audio DSP Libraries
-  - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK) [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stk)
+  - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK) [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-dsp/examples-stk)
   - [Maximilian](https://github.com/pschatzmann/Maximilian) cross-platform and multi-target audio synthesis and signal processing library [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-dsp/examples-maximilian)
   - [Mozzi](https://github.com/pschatzmann/Mozzi) A sound synthesis library for Arduino
   - [Faust](https://github.com/pschatzmann/arduino-audio-tools/wiki/Faust) A functional programming language for sound synthesis and audio
