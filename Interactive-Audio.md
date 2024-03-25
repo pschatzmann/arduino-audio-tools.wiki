@@ -71,6 +71,7 @@ void setup() {
   setupActions();
 
 }
+```
 
 ## The Arduino Loop
 
