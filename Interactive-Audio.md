@@ -16,6 +16,7 @@ Nothing fancy so far: we just copy the sine tone to the I2S output.
 The [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) is the new thing here. Check out the documentation: it is possible to add only one action method instead of two.
 
 ## The Actions
+
 We want to play a tone when we press a key and stop when we release it. So we define a separate method for each. Please note that the method have the active, the pin number and some additional information as parameters: 
 
 ```C++
@@ -84,3 +85,49 @@ void loop() {
   action.processActions();
 }
 ```
+
+## Summary
+
+This is a simple example on how to create interactive sound. I was just picking a sine generator as source, but you can replace it with any other audio source: e.g. a MemoryStream. Just set it to loop mode by calling setLoop(true) to generate an endless signal or a [FileLoop](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_file_loop.html) which wraps a File.
+
+This sketch has one weak point: when you press or release a button there might be some clicking or popping sound. This is happening because the signal is changing abruptly and if the sine wave is around a peak this generates the artifact. The solution to prevent this is to use some __Fade In and Fade Out__.
+
+## Fade: the Objects
+
+In order to prepare the fade operation we add a [FadeStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_fade_stream.html) to our processing chain. In the example below we apply it to the input side, but it would also work on the output side by wrapping the I2SStrem.
+ 
+```C++
+#include "AudioTools.h"
+
+I2SStream i2s;
+SineWaveGenerator<int16_t> sine;
+GeneratedSoundStream<int16_t> in(sine);
+FadeStream fade(in) 
+StreamCopy copier(i2s, fade); 
+AudioActions action;
+```
+## Extending the Actions
+
+Next we need to trigger the fade in when the key is pressed and fade out when the key is released.
+ 
+```C++
+void actionKeyOn(bool active, int pin, void* ptr){
+  int freq = *((float*)ptr);
+  sine.setFrequency(freq);
+  fade.setFadeInActive(true);
+  in.begin();
+}
+
+void actionKeyOff(bool active, int pin, void* ptr){
+  fade.setFadeOutActive(true);
+  copier.copy();
+  in.end();
+}
+```
+There is on small complication on the fade out: we need to provide some samples to apply the fade out operation. This can be done easily by calling copier.copy() before switching off the output. 
+
+With these changes the clicks and pops should not happen any more. 
+
+
+
+
