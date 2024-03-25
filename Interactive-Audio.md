@@ -102,7 +102,7 @@ In order to prepare the fade operation we add a [FadeStream](https://pschatzmann
 I2SStream i2s;
 SineWaveGenerator<int16_t> sine;
 GeneratedSoundStream<int16_t> in(sine);
-FadeStream fade(in) 
+FadeStream fade(in); 
 StreamCopy copier(i2s, fade); 
 AudioActions action;
 ```
