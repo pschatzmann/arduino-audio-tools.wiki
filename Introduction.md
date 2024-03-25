@@ -156,7 +156,7 @@ SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundG
 GeneratedSoundStream<int16_t> in(sineWave);                // Stream generated from sine wave
 CsvStream<int16_t> csv(Serial); 
 VolumeStream volume(csv);
-StreamCopy copier(vol, in);                             
+StreamCopy copier(volume, in);                             
 
 // Arduino Setup
 void setup(void) {  
@@ -165,12 +165,12 @@ void setup(void) {
   AudioLogger::instance().begin(Serial, AudioLogger::Info);
 
   // Define CSV Output
-  auto config = out.defaultConfig();
+  auto config = csv.defaultConfig();
   config.copyFrom(info);
-  out.begin(config);
+  csv.begin(config);
 
   // setup volume
-  auto config_vol = vol.defaultConfig();
+  auto config_vol = volume.defaultConfig();
   config_vol.copyFrom(info);
   config_vol.volume = 0.5;  // half the volume
   volume.begin(config_vol);
