@@ -1,6 +1,6 @@
 By having read the [Introduction](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction), you should now be able to follow this chapter w/o any problems. 
  
-It is quite easy to build some simple interactive audio. In the next example I will use a sine generator as audio source together with some buttons. When the button is pressed you should get some audio, when it is released the tone should stop. You can write your own button control, but to make things easy, I have added the [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) class. 
+It is quite easy to build some simple interactive audio: In the next example I will use a sine generator as audio source together with some buttons. When the button is pressed you should get some audio, when it is released the tone should stop. You can write your own button control, but to make things easy, I have added the [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) class. 
 
 ## The Objects
 We define the global objects.
