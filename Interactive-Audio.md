@@ -38,7 +38,7 @@ On the Key On action, we just define the frequency and start the sound stream. T
 
 ## Setting up the Actions
 
-Next we define the actions that should be executed for each pin: as additional parameter we can just provide a pointer to a frequency value. 
+Next we define the actions that should be executed for each pin: as additional parameter we can just provide a pointer to a frequency value that we store in an static array. We could also move this array to our global objects: but you must not use any local variable that is stored on the stack! 
 
 ```C++
 // We want to play some notes on the Audioi2s keys 
