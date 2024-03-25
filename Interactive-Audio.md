@@ -30,7 +30,7 @@ void actionKeyOff(bool active, int pin, void* ptr){
   in.end();
 }
 ```
-On the Key On action, we just define the frequency and start the sound stream. To stop the output of sound we just call end
+On the Key On action, we just define the frequency and start the sound stream. To stop the output of sound we just call end or we could set the frequency to 0.
 
 ## Setting up the Actions
 
