@@ -21,7 +21,7 @@ We want to play a tone when we press a key and stop when we release it. So we de
 
 ```C++
 void actionKeyOn(bool active, int pin, void* ptr){
-  int freq = *((float*)ptr);
+  float freq = *((float*)ptr);
   sine.setFrequency(freq);
   in.begin();
 }
