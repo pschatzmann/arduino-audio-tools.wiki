@@ -57,7 +57,7 @@ void setupActions(){
 
 ## The Arduino Setup
 
-No surprises here as well, we just setup I2S and make sure that the sound generation uses the same sample rate, channels and bits_per_sample  like i2s. As a last thing we just call the setupActions() that has been explained in the last chapter.
+No surprises here as well, we just setup I2S and make sure that the sound generation uses the same sample rate, channels and bits_per_sample  like i2s. As a last thing we just call the setupActions() that has been explained in the chapter above.
  
 ```C++
 void setup() {
