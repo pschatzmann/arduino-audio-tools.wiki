@@ -34,7 +34,7 @@ On the Key On action, we just define the frequency and start the sound stream. T
 
 ## Setting up the Actions
 
-Next we define the actions that should be executed for each pin: as additional parameter we just provide a pointer to a frequency value. 
+Next we define the actions that should be executed for each pin: as additional parameter we can just provide a pointer to a frequency value. 
 
 ```C++
 // We want to play some notes on the Audioi2s keys 
