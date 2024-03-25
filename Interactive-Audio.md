@@ -60,7 +60,7 @@ void setup() {
 
   // Setup output
   auto cfg = i2s.defaultConfig(TX_MODE);
-  cfg.sd_active = false;
+  // add additional settings e.g. to define your pins
   i2s.begin(cfg);
 
   // Setup sound generation based on Audioi2s settins
