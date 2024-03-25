@@ -130,7 +130,8 @@ There is on small complication on the fade out: we need to provide some samples 
 Since we have a new object, we must not forget to configure and start it.
 
 ```C++
-fade.begin()
+  // Setup fade
+  fade.begin(cfg);
 ```
 
 With these changes the clicks and pops should not happen any more. 
