@@ -151,11 +151,11 @@ You can easily change the signal by chaining [transformation stream classes](htt
 ```C++
 #include "AudioTools.h"
 
-AudioInfo info(44100,2,16)
+AudioInfo info(44100,2,16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);                // Stream generated from sine wave
 CsvStream<int16_t> csv(Serial); 
-VolumeStream vol(csv);
+VolumeStream volume(csv);
 StreamCopy copier(vol, in);                             
 
 // Arduino Setup
@@ -182,7 +182,6 @@ void setup(void) {
 void loop() {
   copier.copy();
 }
-
 ```
 In the example above we copy the audio data to the volume control, which forwards the output to the CsvStream after adjusting the volume (=amplitude) of the signal.
 
