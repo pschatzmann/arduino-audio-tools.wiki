@@ -21,7 +21,7 @@ The [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio_
 
 ## The Actions
 
-We want to play a tone when we press a key and stop when we release it. So we define a separate method for each. Please note that the method signature is fixed and we have an active flag, the pin number and some additional information as parameters: 
+We want to play a tone when we press a key and stop when we release it. So we define a separate method for each. Please note that the method signature is fixed and we have an active flag, the pin number and a pointer to any additional information as parameters: 
 
 ```C++
 void actionKeyOn(bool active, int pin, void* ptr){
