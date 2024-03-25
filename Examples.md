@@ -80,7 +80,7 @@ We provide some generic output which will also work on Linux, Windows and OS/X T
 
 #### Basic API
 
-Just some examples using the basic API. Though this continues to work, we recommend that you use the Stream API because it is easier to use. However, these A2DP examples are more efficient then the Stream based examples.
+Just some examples using the basic API. Though this continues to work, we recommend that you use the Stream API because it is easier to use. However, the Bluetooth Audio A2DP examples are more efficient than the Stream based examples.
 
 - [base-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-adc-serial) - Sample analog sound and write it to Serial
 - [base-adc-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-adc-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
