@@ -139,7 +139,7 @@ With these changes the clicks and pops should not happen any more.
 
 ## Further Information
 
-Fading is a primitive method to shape the sound. A much more sophisticated method is [ADSR](https://en.wikipedia.org/wiki/Envelope_(music)). which is available [using Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects).   
+Fading is a primitive method to shape the sound. A much more sophisticated method is [ADSR](https://en.wikipedia.org/wiki/Envelope_(music)) which is available [using Effects](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Effects).   
 
 - For this tutorial I have [adapted the following blog
 ](https://www.pschatzmann.ch/home/2021/12/17/ai-thinker-audio-kit-building-a-simple-synthesizer-with-the-audiotools-library/)
