@@ -9,7 +9,8 @@ We can resample both on the __input and on the output__ side:
 
 ## Resampling of Input
 
-We wrap the original input stream in a [ResampleStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_resample_stream.html). In the [configuration](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_resample_config.html) we can indicate the from rate and the __(fixed) target rate__ or a step size. In this example we perform a upsampling because we define a __step size__ (factor) 1.5 times the input rate.
+We wrap the original input stream in a [ResampleStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_resample_stream.html). In the [configuration](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_resample_config.html) we can indicate the from rate and the __(fixed) target rate__ or a step size. In this example we perform a upsampling because we define a __step size__ (factor) 1.5 times the input rate. There are also quite a few begin() method alternatives that let you do define the same thing.
+
 ```C++
 AudioInfo info(44100,2,16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
