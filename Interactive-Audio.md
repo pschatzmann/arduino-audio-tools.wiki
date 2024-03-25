@@ -25,7 +25,6 @@ void actionKeyOn(bool active, int pin, void* ptr){
   in.begin();
 }
 
-
 void actionKeyOff(bool active, int pin, void* ptr){
   in.end();
 }
