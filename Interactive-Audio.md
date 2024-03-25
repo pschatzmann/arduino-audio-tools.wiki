@@ -42,12 +42,12 @@ void setupActions(){
   // assign buttons to notes
   auto act_low = AudioActions::ActiveLow;
   static float note[] = {N_C3, N_D3, N_E3, N_F3, N_G3, N_A3}; // frequencies
-  action.add(6, actionKeyOn, actionKeyOff, ActiveLow, &(note[0])); // C3
-  action.add(7, actionKeyOn, actionKeyOff, ActiveLow, &(note[1])); // D3
-  action.add(8, actionKeyOn, actionKeyOff, ActiveLow, &(note[2])); // E3
-  action.add(9, actionKeyOn, actionKeyOff, ActiveLow, &(note[3])); // F3
-  action.add(10, actionKeyOn, actionKeyOff, ActiveLow, &(note[4])); // G3
-  action.add(11, actionKeyOn, actionKeyOff, ActiveLow, &(note[5])); // A3
+  action.add(6, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[0])); // C3
+  action.add(7, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[1])); // D3
+  action.add(8, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[2])); // E3
+  action.add(9, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[3])); // F3
+  action.add(10, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[4])); // G3
+  action.add(11, actionKeyOn, actionKeyOff, AudioActions::ActiveLow, &(note[5])); // A3
 }
 
 ## The Arduino Setup
@@ -125,6 +125,13 @@ void actionKeyOff(bool active, int pin, void* ptr){
 }
 ```
 There is on small complication on the fade out: we need to provide some samples to apply the fade out operation. This can be done easily by calling copier.copy() before switching off the output. 
+
+## Extending the Setup
+Since we have a new object, we must not forget to configure and start it.
+
+```C++
+fade.begin()
+```
 
 With these changes the clicks and pops should not happen any more. 
 
