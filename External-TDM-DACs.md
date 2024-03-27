@@ -2,13 +2,6 @@ Regular I2S DACs support only 2 channels. With [TDM](https://www.eeweb.com/tdm-a
 
 This is not yet supported by the AudioTools, but I am working on it. Please let me know if you want to help me...
 
-## AD1938
-
-The AD1938 is a high performance, single-chip codec from Analog Devices, that provides four analog-to-digital converters (ADCs) with input and __eight digital-to-analog converters (DACs)__ with single-ended output.  An SPI port is included, allowing a microcontroller to adjust volume and many other parameters.
-
-<img src="https://pschatzmann.github.io/Resources/img/AD1938.jpg" width="500" />
-
-
 ## CS42448
 
 The [CS42448 CODEC](https://statics.cirrus.com/pubs/proDatasheet/CS42448_F5.pdf) from Cirrus Logic provides six multi-bit analog-to-digital and __eight multi-bit digital-to-analog__ delta-sigma __converters__.The DAC is configured with the help of I2C.
@@ -25,3 +18,10 @@ GND | NC  | NC  | 5V | NC
 
 The SPI pins are provided via the Master Control. Unfortunatly the pins are not indicated, so I am documenting them here. SCL is on the colum 2 and SDAa on colum 3 of the first row, if you position the board so that the master control is on the top.
  
+## AD1938
+
+The AD1938 is a high performance, single-chip codec from Analog Devices, that provides four analog-to-digital converters (ADCs) with input and __eight digital-to-analog converters (DACs)__ with single-ended output.  An SPI port is included, allowing a microcontroller to adjust volume and many other parameters.
+
+<img src="https://pschatzmann.github.io/Resources/img/AD1938.jpg" width="500" />
+
+
