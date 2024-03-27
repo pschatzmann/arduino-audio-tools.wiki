@@ -14,3 +14,9 @@ The AD1938 is a high performance, single-chip codec from Analog Devices, that pr
 The CS42448 CODEC from Cirrus Logic provides six multi-bit analog-to-digital and __eight multi-bit digital-to-analog__ delta-sigma __converters__.The DAC is configured with the help of I2C.
 
 <img src="https://pschatzmann.github.io/Resources/img/CS42448.jpg" width="500" />
+
+
+ NC | SCL | SDA | NC | NC
+GND | NC  | NC  | 5V | NC
+                       Master Control
+ 
