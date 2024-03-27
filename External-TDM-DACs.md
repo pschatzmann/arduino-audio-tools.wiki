@@ -22,4 +22,6 @@ The CS42448 CODEC from Cirrus Logic provides six multi-bit analog-to-digital and
 GND | NC  | NC  | 5V | NC 
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Master Control
+
+The SPI pins are provided via the Master Control. Unfortunatly the pins are not indicated, so I am documenting them here. SCL is on the colum 2 and SDAa on colum 3 of the first row, if the master control of the board is on the top.
  
