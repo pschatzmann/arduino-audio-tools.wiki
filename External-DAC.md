@@ -12,7 +12,7 @@ The framework uses the following default pins for I2S for the ESP32:
 - PIN_I2S_WS = 15
 - PIN_I2S_DATA_OUT = 22
 
-Please double check the actual settings in [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioConfig.h) for your Processor. There you can also modify the pins and other settings that will apply to all your sketches. You can also configure I2S in your individual sketch. The available settings are processor specific, so [consult the documentation](https://pschatzmann.github.io/arduino-audio-tools/group__platform.html).
+So the output goes to GPIO 14, 15 and 22. Please double check the actual settings in [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioConfig.h) for your Processor. There you can also modify the pins and other settings that will apply to all your sketches. You can also configure I2S in your individual sketch. The available settings are processor specific, so [consult the documentation](https://pschatzmann.github.io/arduino-audio-tools/group__platform.html).
 
 __Recommendation:__ I recommend to to define the pins and other settings in your sketch!
  
