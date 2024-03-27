@@ -16,6 +16,7 @@ The CS42448 CODEC from Cirrus Logic provides six multi-bit analog-to-digital and
 <img src="https://pschatzmann.github.io/Resources/img/CS42448.jpg" width="500" />
 
 
+----|-----|-----|----|
  NC | SCL | SDA | NC | NC
 GND | NC  | NC  | 5V | NC
                        Master Control
