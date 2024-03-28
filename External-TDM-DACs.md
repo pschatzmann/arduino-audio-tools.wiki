@@ -20,7 +20,7 @@ The SPI pins are provided via the Master Control. Unfortunatly the pins are not 
  
 ## AD1938
 
-The AD1938 is a high performance, single-chip codec from Analog Devices, that provides four analog-to-digital converters (ADCs) with input and __eight digital-to-analog converters (DACs)__ with single-ended output.  An SPI port is included, allowing a microcontroller to adjust volume and many other parameters.
+The [AD1938](https://www.analog.com/media/en/technical-documentation/data-sheets/ad1938.pdf) is a high performance, single-chip codec from Analog Devices, that provides four analog-to-digital converters (ADCs) with input and __eight digital-to-analog converters (DACs)__ with single-ended output.  An SPI port is included, allowing a microcontroller to adjust volume and many other parameters.
 
 <img src="https://pschatzmann.github.io/Resources/img/AD1938.jpg" width="500" />
 
