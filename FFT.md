@@ -81,29 +81,34 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	<TR>
 		<TD HEIGHT="23" ALIGN="LEFT"><BR></TD>
 		<TD ALIGN="RIGHT"><b>ESP32</b></TD>
+		<TD ALIGN="RIGHT"><b>ESP32-S3</b></TD>
 		<TD ALIGN="RIGHT"><b>STM32F411</b></TD>
 		<TD ALIGN="RIGHT"><b>RP2040</b></TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioRealFFT</TD>
 		<TD ALIGN="RIGHT">3.3</TD>
+		<TD ALIGN="RIGHT">2.6</TD>
 		<TD ALIGN="RIGHT">12.1</TD>
 		<TD ALIGN="RIGHT">71.0</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioKissFFT</TD>
 		<TD ALIGN="RIGHT">5.9</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">26.9</TD>
 		<TD ALIGN="RIGHT">20.5</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="23" ALIGN="LEFT">AudioESP32FFT</TD>
 		<TD ALIGN="RIGHT">1.1</TD>
+		<TD ALIGN="RIGHT">1.25</TD>
 		<TD ALIGN="RIGHT">5.9</TD>
 		<TD ALIGN="RIGHT">68.2</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">8.2</TD>
 		<TD ALIGN="RIGHT">86.1</TD>
@@ -111,6 +116,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioEspressifFFT</TD>
 		<TD ALIGN="RIGHT">3.5</TD>
+		<TD ALIGN="RIGHT">3.2</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
 	</TR>
