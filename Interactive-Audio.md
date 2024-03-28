@@ -17,7 +17,7 @@ StreamCopy copier(i2s, in);
 AudioActions action;
 ```
 Nothing fancy so far: we just copy the sine tone to the I2S output. 
-The [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) is the new thing here. Check out the documentation: it is possible to add only one action method instead of two.
+The [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) is the new thing here. Check out the documentation: it is possible to add only one action method or two.
 
 ## The Actions
 
