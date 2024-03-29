@@ -23,7 +23,8 @@ SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundG
 GeneratedSoundStream<int16_t> sound(sineWave);             // Stream generated from sine wave
 CsvStream<int16_t> out(Serial, 1);                         // Final output to Serial
 //use one of VariableSpeedRingBufferSimple, VariableSpeedRingBuffer, VariableSpeedRingBuffer180 
-PitchShiftStream<int16_t, VariableSpeedRingBuffer<int16_t>> pitchShift(out);
+PitchShiftOutput<int16_t, VariableSpeedRingBuffer<int16_t>> pitchShift(out);
+<int16_t, VariableSpeedRingBuffer<int16_t>> pitchShift(out);
 StreamCopy copier(pitchShift, sound);                       // copies sound to out
 
 // Arduino Setup
