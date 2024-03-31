@@ -1,13 +1,21 @@
 So far I never needed to use any of the __ESP32 multicore functionality__ because all the examples are very simple and everything is fitting on a single core. However if you write some more complex scenarios which are e.g. updating a screen, process user input w/o impacting the audio, you should consider to use __multiple tasks__. Then you need to use a __save__ way to communicate data __between the tasks__.
 
-In this case I __strongly recommend__ to use the [arduino-freertos-addons](https://github.com/pschatzmann/arduino-freertos-addons) which provides all the functionality you need in an elegant way: Just read the Readme of the project.
-
-Unfortunately a StreamBuffer was missing and I wanted to have a platform independent solution, so I have added some additional functionality to my audio-tools:
-
+- [Task](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_task.html)
 - [BufferRTOS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_buffer_r_t_o_s.html): a FreeRTOS StreamBuffer implementation using the BaseBuffer API
 - [Mutex](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mutex.html): with different implementations per platform.
 - [LockGuard](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_lock_guard.html): a RAII class for managing the Mutex
 - [SynchronizedBuffer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_synchronized_buffer.html): which allows you to use any BaseBuffer implementation in a save way
+
+## Task
+If you use an processor that supports FreeRTOS, you can start multiple tasks
+```C++
+#include "AudioTools.h"
+#include "Concurrency/Concurrency.h"
+
+Task task("write", 3000, 10, 0);
+void method(){}
+task.begin(method);
+```
 
 ## BufferRTOS
 
@@ -15,6 +23,7 @@ If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. J
 
 ```C++
 #include "AudioTools.h"
+#include "Concurrency/Concurrency.h"
 
 BufferRTOS<int16_t> buffer(2048, 512);
 ```
@@ -26,6 +35,7 @@ Here is an example how to use the SynchronizedBuffer class. Just wrap one of the
 
 ```C++
 #include "AudioTools.h"
+#include "Concurrency/Concurrency.h"
 
 audio_tools::Mutex mutex;
 NBuffer<int16_t> nbuffer(512,2);
@@ -36,6 +46,7 @@ In my test sketch this was giving a thuput of only 1.68 Mbytes per second.
 Here is a thread-save __RingBuffer__
 ```C++
 #include "AudioTools.h"
+#include "Concurrency/Concurrency.h"
 
 audio_tools::Mutex mutex;
 RingBuffer<int16_t> nbuffer(512*4);
@@ -43,9 +54,11 @@ SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 ```
 and I was measuring 2.35 Mbytes per second.
 
-
 ## Examples
 
 - [SynchronizedBufferRTOS](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-basic-api/base-SynchronizedBufferRTOS/base-SynchronizedBufferRTOS.ino)
 - [Tests](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/tests/concurrency)
 
+## Summary
+
+I am providing the most important multi core functionality as C++ classes. Alternatively I __recommend__ to use the [arduino-freertos-addons](https://github.com/pschatzmann/arduino-freertos-addons) which provides all the functionality you need in an elegant way: Just read the Readme of the project.
