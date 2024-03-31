@@ -1,6 +1,6 @@
 So far I never needed to use any of the __ESP32 multicore functionality__ because all the examples are very simple and everything is fitting on a single core. However if you write some more complex scenarios which are e.g. updating a screen, process user input w/o impacting the audio, you should consider to use __multiple tasks__. Then you need to use a __save__ way to communicate data __between the tasks__.
 
-- [Task](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_task.html)
+- [Task](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_task.html): a simple FreeRTPS task.
 - [BufferRTOS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_buffer_r_t_o_s.html): a FreeRTOS StreamBuffer implementation using the BaseBuffer API
 - [Mutex](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mutex.html): with different implementations per platform.
 - [LockGuard](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_lock_guard.html): a RAII class for managing the Mutex
