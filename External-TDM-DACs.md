@@ -28,10 +28,11 @@ The [AD1938](https://www.analog.com/media/en/technical-documentation/data-sheets
 <img src="https://pschatzmann.github.io/Resources/img/AD1938.jpg" width="500" />
 
 ### Configuration
-Unfortunately this board does not make the SPI pins available, but you can configure the device as follows:
+Unfortunately this board does not make the SPI pins available, but you can configure the device with the help of the SIP3:
 
 ![image](https://github.com/pschatzmann/arduino-audio-tools/assets/2078916/c222eaa4-156f-427c-8fd2-1b57ace2eb97)
 
+To use DTM at 48000, just remove the bridge.
 
 ### Pinout
 
