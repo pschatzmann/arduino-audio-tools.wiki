@@ -26,5 +26,5 @@ The [AD1938](https://www.analog.com/media/en/technical-documentation/data-sheets
 
 ### Pinout
 
-![image](https://github.com/pschatzmann/arduino-audio-tools/assets/2078916/d6816158-e750-4553-9b31-d33a9e850eb6)
+![image](https://github.com/pschatzmann/arduino-audio-tools/assets/2078916/1b693040-9544-433d-b11e-a604e3f328fb)
 
