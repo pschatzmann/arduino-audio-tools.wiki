@@ -11,7 +11,7 @@ I only can discourage you to do this: You need to __get to know the board__ and 
 So if __something is not working__, __take one step back__ and figure out how you can find the root cause of your problem. The most frequent errors are:
 
 - wiring of the components does not correspond with the pins defined in the software
-- If your sketch does not fit into the available program memory you just forgot to set a proper partition scheme in the Arduino Tools menu!
+- If your sketch does not fit into the available __program memory of an ESP32__ you just forgot to set a proper __partition scheme__ in the Arduino Tools menu!
 - the SD is not working because of the above or an improper formatting or you did not install the right library or you just use a file that does not exist.
 - Wifi does not connect e.g. because of a wrong ssid, password or insufficient available RAM
 - Your own sketch is inconsistent and you update variables that are not used
