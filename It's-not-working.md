@@ -18,6 +18,7 @@ So if __something is not working__, __take one step back__ and figure out how yo
 - You forgot to change the __log level to Warning or Error__
 - You introduced some delays which causes the audio to underflow. This is also the case if you forgot to set the log level to Warning! And you are pulling your own leg if you add print statements in the loop...
 - You forgot to set up the audio component correctly
+- If the sketch does not fit to an ESP32, you just forgot to select a proper partition scheme in the Arduino Tools menu
 
 You can change the __log level__ to Info or even Debug, to see in detail what the application is doing.
 Sometimes it can also be a bug in the library, that might have been corrected already, so try to use the latest version. Try to proof first that the basic functionality is working w/o my library!
