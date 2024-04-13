@@ -44,7 +44,7 @@ void setup(void) {
 
   // start I2S input and output
   Serial.println("starting KIT...");
-  auto config = kit.defaultConfig(RX_TX_MODE);
+  auto config = kit.defaultConfig(RXTX_MODE);
   config.sample_rate = sample_rate; 
   config.sd_active = false;
   config.input_device = AUDIO_HAL_ADC_INPUT_LINE2;
