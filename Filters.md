@@ -43,11 +43,9 @@ void setup(void) {
 
   // start I2S input and output
   Serial.println("starting KIT...");
-  auto config = kit.defaultConfig(RXTX_MODE);
+  auto config = i2s.defaultConfig(RXTX_MODE);
   config.sample_rate = sample_rate; 
-  config.sd_active = false;
-  config.input_device = AUDIO_HAL_ADC_INPUT_LINE2;
-  kit.begin(config);
+  i2s.begin(config);
 
   Serial.println("KIT started...");
 }
@@ -56,7 +54,6 @@ void setup(void) {
 void loop() {
   copier.copy();
 }
-
 ```
 The __first type parameter__ of the [FilteredStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_filtered_stream.html) specifies the __data format of the audio data__. On the ESP32 we usually deal with 16 bit signed integers hence we use __int16_t__. The __second typed parameter__ specifies the data type, that is used to specify the __filter parameters__ and do the __filter calculations__: float might be a good choice here. Then we pass the stream on which we want to apply the filter to as the __first parameter__ to the constructor. The __second parameter__ specifies the __number of channels__. When we use I2S we always get 2 channels!
 
