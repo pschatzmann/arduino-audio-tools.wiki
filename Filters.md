@@ -18,15 +18,14 @@ Here is an example using the [AudioKit](https://github.com/pschatzmann/arduino-a
 
 ```C++
 #include "AudioTools.h"
-#include "AudioLibs/AudioKit.h"
  
 uint16_t sample_rate=44100;
 uint16_t channels = 2;
-AudioKitStream kit;
+I2SStream i2s;
 
 // copy filtered values
-FilteredStream<int16_t, float> inFiltered(kit, channels);  // Defiles the filter as BaseConverter
-StreamCopy copier(kit, inFiltered);  // copies filtered audio to output
+FilteredStream<int16_t, float> inFiltered(i2s, channels);  // Defiles the filter as BaseConverter
+StreamCopy copier(i2s, inFiltered);  // copies filtered audio to output
 
 // define FIR filter
 float coef[] = { 0.0209967345, 0.0960112308, 0.1460005493, 0.0960112308, 0.0209967345};
