@@ -11,7 +11,7 @@ Unfortunately Arduino does not provide an I2S functionality which is standardize
 | SAMD21         |  *    |  *    |     |     |        |           |       |   +    |
 | Raspberry Pico |  (2)  |  +    |     |     |        |   +       |   +   |   +    |
 | Nano BLE(MBED) |  *    |  +    | (1) |     |        |           |   +   |   +    |
-| UNO R4         |       |       |  +  |  +  |        |   +       |   +   |   +    |
+| UNO R4         |       |       |  +  |  +  |        |   + (3)   |   +   |   +    |
  
 
 Legend:
@@ -20,3 +20,4 @@ Legend:
 - supported but not tested *
 - (1) Using the AudioMP34DT05 class
 - (2) Not with MBED
+- (3) Too slow for audio
