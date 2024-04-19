@@ -96,6 +96,10 @@ StreamCopy copier(i2s, pipeline);
 void setup(){
   Serial.begin(115200);
   AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+
+  // start i2s
+  i2s.begin();
+
   // mp3 radio
   url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mp3");
 
@@ -115,7 +119,8 @@ void setup(){
 void loop(){
   copier.copy();
 }
-```
 
+```
+We need to start i2s because this is not part of the pipeline.
 
 
