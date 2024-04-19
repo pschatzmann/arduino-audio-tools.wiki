@@ -61,6 +61,7 @@ void loop(){
 }
 
 ```
+We can just copy the mp3 data into the pipeline!
 
 ## Input Pipelines
 
@@ -121,6 +122,6 @@ void loop(){
 }
 
 ```
-We need to start i2s because this is not part of the pipeline.
+We just copy the pipline to the i2s output. However we need to start i2s separately because this is not part of the pipeline.
 
 
