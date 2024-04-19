@@ -9,7 +9,7 @@ Since the very beginning of the library, I planned to have some Pipeline object 
 
 ## Output Pipelines
 
-All pipeline processing components are added with the help of the add() method, finally we define the final output with setOutput(). Calling begin() calls the begin method on all pipeline components. Any subclass of ModifyingStream can be used a pipleline component.
+All pipeline processing components are added with the help of the ```add()``` method, finally we define the final output with ```setOutput()```. Calling ```begin()``` calls the begin method on all pipeline components. Any subclass of ModifyingStream can be used a pipleline component.
 
 ```C++
 Pipeline pipeline;
