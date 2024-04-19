@@ -20,7 +20,7 @@ pipeline.add(volume);
 pipleine.setOutput(i2s);
 pipeline.begin();
 ```
-__Output Pipeline Example__
+__Example__
 
 Here is a full working example of an internet streaming application, that provides a volume control and outputs the data with 32 bits:
 
@@ -74,6 +74,47 @@ VolumeStream volume;
 pipleine.setInput(i2s);
 pipeline.add(volume);
 pipeline.begin();
+```
+__Example__
+
+Here is a full working example of an internet streaming application, that provides a volume control and outputs the data with 32 bits:
+
+```C++
+#include "AudioTools.h"
+#include "AudioCodecs/CodecMP3Helix.h"
+#include "AudioLibs/AudioBoardStream.h"
+
+URLStream url("Phil Schatzmann","sabrina01");  
+Pipeline pipeline;
+MP3DecoderHelix helix;
+EncodedAudioStream dec(&helix); 
+VolumeStream volume;
+NumberFormatConverterStream bits;
+AudioBoardStream i2s(AudioKitEs8388V1);
+StreamCopy copier(i2s, pipeline);
+
+void setup(){
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+  // mp3 radio
+  url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mp3");
+
+  // predefine define some values
+  volume.setVolume(0.5);
+  bits.setToBits(32);
+
+  // pipeline
+  pipeline.setInput(url);
+  pipeline.add(dec);
+  pipeline.add(volume);
+  pipeline.add(bits);
+  // start all components with their default values
+  pipeline.begin();
+}
+
+void loop(){
+  copier.copy();
+}
 ```
 
 
