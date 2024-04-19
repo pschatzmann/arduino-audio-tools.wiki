@@ -123,6 +123,6 @@ void loop(){
 }
 
 ```
-We just copy the pipeline to the i2s output. However we need to start i2s separately because this is not part of the pipeline.
-We also need to make sure that i2s is informed about format changes: we can do this like in the example above using addNotifyAudioChange() or we can activate the format change handling in the copier with copier.setSynchAudioInfo(true).
+We just copy the pipeline to the i2s output. However we need to start i2s separately because this is not part of the pipeline and thus
+we also need to make sure that i2s is informed about format changes: we can do this like in the example above using addNotifyAudioChange() or we can activate the format change handling in the copier with copier.setSynchAudioInfo(true).
 
