@@ -39,7 +39,7 @@ StreamCopy copier(pipeline, url);
 
 void setup(){
   Serial.begin(115200);
-  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+  AudioLogger::instance().begin(Serial, AudioLogger::Warning);  
   // mp3 radio
   url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mp3");
 
@@ -96,7 +96,7 @@ StreamCopy copier(i2s, pipeline);
 
 void setup(){
   Serial.begin(115200);
-  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+  AudioLogger::instance().begin(Serial, AudioLogger::Warning);  
 
   // start i2s
   i2s.begin();
@@ -124,5 +124,5 @@ void loop(){
 
 ```
 We just copy the pipeline to the i2s output. However we need to start i2s separately because this is not part of the pipeline and thus
-we also need to make sure that i2s is informed about format changes: we can do this like in the example above using addNotifyAudioChange() or we can activate the format change handling in the copier with copier.setSynchAudioInfo(true).
+we also need to make sure that i2s is informed about format changes: we can do this like in the example above using ```addNotifyAudioChange()``` or we can activate the format change handling in the copier with ```copier.setSynchAudioInfo(true)```.
 
