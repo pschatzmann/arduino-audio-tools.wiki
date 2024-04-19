@@ -9,7 +9,9 @@ Since the very beginning of the library, I planned to have some [Pipeline](https
 
 ## Output Pipelines
 
-An output pipeline acts as an __audio sink__, so you can write data to it. All pipeline processing components are added with the help of the ```add()``` method, finally we define the final output with ```setOutput()```. Calling ```begin()``` calls the begin method on all pipeline components. Any subclass of [ModifyingStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_modifying_stream.html) can be used as pipleline component.
+An output pipeline acts as an __audio sink__, so you can write data to it. All pipeline processing components are added with the help of the ```add()``` method, finally we define the final output with ```setOutput()```. Calling ```begin()``` calls the begin method on all pipeline components which will start them with the default values. Instead of calling begin you can however still start the components individually, the regular way. 
+
+Any subclass of [ModifyingStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_modifying_stream.html) can be used as pipleline component.
 
 ```C++
 Pipeline pipeline;
