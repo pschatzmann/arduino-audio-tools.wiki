@@ -5,7 +5,7 @@ I2SStream i2s
 VolumeStream vol(i2s);
 ```
 
-Since the very beginning of the library, I planned to have some [Pipeline](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_pipeline.html) class that would help to define such chains in a more intuitive way. I finally committed this functionality to the Github:
+Since the very beginning of the library, I planned to have some [Pipeline](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_pipeline.html) class that would help to define such chains in a more intuitive way:
 
 ## Output Pipelines
 
