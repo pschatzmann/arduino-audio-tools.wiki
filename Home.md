@@ -3,6 +3,7 @@
 - [Interactive Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Interactive-Audio)
 - [Audio Sources and Audio Sinks](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Sources-and-Sinks)
 - [Design Goals](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Goals)
+- [Optional Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Optional-Libraries)
 ### Hardware
   - [Audio Output and Input with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Input-and-Output)
   - [External I2S DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
@@ -16,7 +17,6 @@
 - [Communication](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
 - [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
-- [Optional Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Optional-Libraries)
 ### Transforming Audio Data
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
   - [Codecs: Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
