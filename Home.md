@@ -2,6 +2,7 @@
 - [The most important basics!](https://github.com/pschatzmann/arduino-audio-tools/wiki/Introduction) 
 - [Interactive Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Interactive-Audio)
 - [Audio Sources and Audio Sinks](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Sources-and-Sinks)
+- [Pipline](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pipelines)
 - [Design Goals](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Goals)
 - [Optional Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Optional-Libraries)
 ### Hardware
