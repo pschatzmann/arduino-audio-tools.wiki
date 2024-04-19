@@ -5,7 +5,7 @@ I2SStream i2s
 VolumeStream vol(i2s);
 ```
 
-Since the beginning of the library, I wanted to have some Pipeline object that would help to define such chains in a more intuitive way. I finally committed this functionality to the Github:
+Since the very beginning of the library, I wanted to have some Pipeline object that would help to define such chains in a more intuitive way. I finally committed this functionality to the Github:
 
 ## Output Pipelines
 
