@@ -113,6 +113,7 @@ void setup(){
   pipeline.add(dec);
   pipeline.add(volume);
   pipeline.add(bits);
+  pipeline.addNotifyAudioChange(i2s);
   // start all components with their default values
   pipeline.begin();
 }
@@ -123,5 +124,5 @@ void loop(){
 
 ```
 We just copy the pipline to the i2s output. However we need to start i2s separately because this is not part of the pipeline.
-
+We also need to make sure that i2s is informed about format changes: we can do this like in the example above using addNotifyAudioChange() or we can activate the format change handling in the copier with copier.setSynchAudioInfo(true).
 
