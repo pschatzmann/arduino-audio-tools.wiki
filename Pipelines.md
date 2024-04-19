@@ -28,7 +28,7 @@ Here is a full working example of an internet streaming application, that provid
 #include "AudioTools.h"
 #include "AudioCodecs/CodecMP3Helix.h"
 
-URLStream url("Phil Schatzmann","sabrina01");  
+URLStream url("ssid","password");  
 Pipeline pipeline;
 MP3DecoderHelix helix;
 EncodedAudioStream dec(&helix); 
@@ -85,7 +85,7 @@ Here is a full working example of an internet streaming application, that provid
 #include "AudioCodecs/CodecMP3Helix.h"
 #include "AudioLibs/AudioBoardStream.h"
 
-URLStream url("Phil Schatzmann","sabrina01");  
+URLStream url("ssid","password");  
 Pipeline pipeline;
 MP3DecoderHelix helix;
 EncodedAudioStream dec(&helix); 
