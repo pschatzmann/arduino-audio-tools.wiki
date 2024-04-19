@@ -47,7 +47,7 @@ void setup(){
   volume.setVolume(0.5);
   bits.setToBits(32);
 
-  // start pipeline
+  // setup pipeline
   pipeline.add(dec);
   pipeline.add(volume);
   pipeline.add(bits);
@@ -108,7 +108,7 @@ void setup(){
   volume.setVolume(0.5);
   bits.setToBits(32);
 
-  // pipeline
+  // setup pipeline
   pipeline.setInput(url);
   pipeline.add(dec);
   pipeline.add(volume);
