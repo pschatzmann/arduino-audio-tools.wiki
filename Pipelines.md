@@ -9,7 +9,7 @@ Since the very beginning of the library, I planned to have some [Pipeline](https
 
 ## Output Pipelines
 
-An output pipeline acts as an __audio sink__, so you can write data to it. All pipeline processing components are added with the help of the ```add()``` method, finally we define the final output with ```setOutput()```. Calling ```begin()``` calls the begin method on all pipeline components. Any subclass of ModifyingStream can be used a pipleline component.
+An output pipeline acts as an __audio sink__, so you can write data to it. All pipeline processing components are added with the help of the ```add()``` method, finally we define the final output with ```setOutput()```. Calling ```begin()``` calls the begin method on all pipeline components. Any subclass of [ModifyingStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_modifying_stream.html) can be used as pipleline component.
 
 ```C++
 Pipeline pipeline;
@@ -65,7 +65,7 @@ We can just copy the mp3 data into the pipeline!
 
 ## Input Pipelines
 
-In input pipeline is an __audio source__, so you can read data from it. All pipeline processing components are added with the help of the ```add()``` method and we start the chain by defining the input with ```setInput()```. Calling ```begin()``` calls the begin method on all pipeline components. Any subclass of ModifyingStream can be used a pipeline component.
+In input pipeline is an __audio source__, so you can read data from it. All pipeline processing components are added with the help of the ```add()``` method and we start the chain by defining the input with ```setInput()```. Calling ```begin()``` calls the begin method on all pipeline components. Any subclass of [ModifyingStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_modifying_stream.html) can be used a pipeline component.
 
 ```C++
 Pipeline pipeline;
