@@ -43,8 +43,10 @@ We support different output libraries:
 - [Portaudio](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_port_audio_stream.html)
 - [Miniaudio](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mini_audio_stream.html)
 
+You can also decide not to use any Audio Library and just output the sound data to [Standard Output](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stdio_stream.html)
+
 ## PipeWire
-I am using PipeWire under Linux: After installing pipewire I recommend to make sure that we have some additinal header files:
+I am using PipeWire under Linux: After installing pipewire I recommend to make sure that we have some additional header files:
 ```
 sudo apt-get install libasound2-dev
 sudo apt install libjack-jackd2-dev
