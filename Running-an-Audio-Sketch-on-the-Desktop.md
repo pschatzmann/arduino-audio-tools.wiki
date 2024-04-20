@@ -36,10 +36,16 @@ The example above is automatically using the [Arduino-Emulator](https://github.c
 
 If you prefer to have a lean implementation w/o the Arduino functionality you can deactivate the Emulator. Here is a [minimum example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/min-generator) w/o emulator.
 
+## Output Libraries
+
+We support different output libraries:
+
+- [Portaudio](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_port_audio_stream.html)
+- [Miniaudio](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mini_audio_stream.html)
 
 ## PipeWire
 
-After installing pipewire we need to make sure that we have the necessary header files:
+After installing pipewire I recommend to make sure that we have some additinal header files:
 ```
 sudo apt-get install libasound2-dev
 sudo apt install libjack-jackd2-dev
