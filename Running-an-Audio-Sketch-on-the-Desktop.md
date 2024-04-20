@@ -44,8 +44,7 @@ We support different output libraries:
 - [Miniaudio](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mini_audio_stream.html)
 
 ## PipeWire
-
-After installing pipewire I recommend to make sure that we have some additinal header files:
+I am using PipeWire under Linux: After installing pipewire I recommend to make sure that we have some additinal header files:
 ```
 sudo apt-get install libasound2-dev
 sudo apt install libjack-jackd2-dev
