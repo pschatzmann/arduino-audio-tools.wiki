@@ -37,4 +37,13 @@ The example above is automatically using the [Arduino-Emulator](https://github.c
 If you prefer to have a lean implementation w/o the Arduino functionality you can deactivate the Emulator. Here is a [minimum example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/min-generator) w/o emulator.
 
 
+## PipeWire
+
+After installing pipewire we need to make sure that we have the necessary header files:
+```
+sudo apt-get install libasound2-dev
+sudo apt install libjack-jackd2-dev
+```
+
+
 
