@@ -21,7 +21,7 @@ I am currently providing examples for:
 - Network 
   - [TCP/IP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
   - [UDP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/udp)
-  - [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
+  - [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-server)
   - [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client) 
   - [FTP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ftp)
   - [MQTT](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/mqtt)
