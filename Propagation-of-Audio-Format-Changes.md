@@ -2,10 +2,12 @@ It is important that the audio source and audio destination use the same audio f
 
 ### Automatic Notification
 
-However, there are situations where the format is not known or can dynamically change. E.g when using an AudioDecoder, the decoder determines the audio format when processing the file. The following __automatic logic__ is in place:
+However, there are situations where the format is not known or can dynamically change. E.g when using an AudioDecoder, the decoder determines the audio format when processing the file. In the case of chained audio objects, the successor is automatically calling setAudioInfo on it's successor objects, if this is subclass of AudioStream (e.g. I2SStream) or AudioOutput.
+
+In the case of the decoding scenario following __automatic logic__ is in place:
 
 - The decoder __notifies the EncodedAudioStream__ object.
-- The EncodedAudioStream object __notifies the registered destination object__, if this is subclass of AudioStream (e.g. I2SStream) or AudioOutput. The registration is done automatically e.g. when you provide the destination in the constructor.
+- The EncodedAudioStream object __notifies the registered destination object__. 
 
 This covers most of the cases including all components on a pipeline.
 
