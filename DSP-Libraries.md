@@ -11,7 +11,7 @@ The [Synthesis ToolKit in C++ (STK)](https://ccrma.stanford.edu/software/stk/) i
 - [...](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-dsp/examples-stk)
 
 ## Maximilian DSP
-Maximilian is a cross-platform and multi-target __audio synthesis and signal processing library__. 
+[Maximilian](https://github.com/pschatzmann/Maximilian) is a cross-platform and multi-target __audio synthesis and signal processing library__. 
 
 The [examples be found here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-dsp/examples-maximilian)
 
