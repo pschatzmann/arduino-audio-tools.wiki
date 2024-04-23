@@ -7,7 +7,7 @@ However, there are situations where the format is not known or can dynamically c
 - The decoder __notifies the EncodedAudioStream__ object.
 - The EncodedAudioStream object __notifies the registered destination object__, if this is subclass of AudioStream (e.g. I2SStream) or AudioOutput. The registration is done automatically e.g. when you provide the destination in the constructor.
 
-This covers most of the cases. 
+This covers most of the cases including all components on a pipeline.
 
 ### Programmatic Notification
 
