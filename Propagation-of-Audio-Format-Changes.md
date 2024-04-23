@@ -1,4 +1,4 @@
-It is important that the audio source and audio destination use the same audio format (sample rate, channels and bits per sample). Usually you do this yourself when setting up your sketch.
+It is important that the audio source and audio destination use the same audio format (sample rate, channels and bits per sample). Usually you can do this yourself when setting up your sketch.
 
 ### Automatic Notification
 
