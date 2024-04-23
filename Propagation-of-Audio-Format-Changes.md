@@ -11,7 +11,10 @@ This covers most of the cases.
 
 ### Programmatic Notification
 
-However, accordingly you need to make sure yourself that the audio destination is notified when there is no direct connection. This is e.g. the case when you do the decoding on the input side:
+However, accordingly you need to make sure yourself that the audio destination is notified when there is no direct connection. This is e.g. the case when you do the decoding on the input side. There are 2 ways to implement this:
+
+- using addNotifyAudioChange() to notify the output
+- using setSynchAudioInfo(true) on the copier
 
 ```C++
 #include "AudioTools.h"
@@ -33,6 +36,7 @@ void setup(){
 
   // make sure that i2s is updated
   pcm_source.addNotifyAudioChange(out);
+  // copier.setSynchAudioInfo(true);  // alternative way
 
   // setup pcm_source
   pcm_source.begin();
