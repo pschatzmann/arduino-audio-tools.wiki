@@ -8,6 +8,7 @@ You can use the more generic [FormatConverterStream](https://pschatzmann.github.
 This class is supporting both: the conversion on the input and on the output side. 
 
 ## Converting on the Output Side
+This is the recommended way and the propagation of changes of the AudioInfo should work automatically in all the cases. 
 
 ```C++
 #include "AudioTools.h"
@@ -37,7 +38,7 @@ void loop(){
 ```
 
 ## Converting on the Input Side
-
+Here you need to be a bit more careful: If the input of the FormatConverterStream is an AudioStream you need to deactivate the automatic notification by casting the parameter to a Stream. This is necessary because the system can not know if you intend to use the Stream as input (w/o notification) or as output (with notification)!
 
 ```C++
 #include "AudioTools.h"
@@ -47,7 +48,7 @@ GeneratedSoundStream<int32_t> in_stream(sine_wave);     // Stream generated from
 CsvStream<int16_t> out(Serial);                         // Output to Serial
 AudioInfo from(44100, 2, 32);                                           
 AudioInfo to(44100, 2, 16);                                           
-FormatConverterStream conv(in_stream);
+FormatConverterStream conv((Stream&)in_stream);
 StreamCopy copier(out, conv);                           // copies converted sound to out
 
 void setup(){
