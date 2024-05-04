@@ -48,7 +48,7 @@ GeneratedSoundStream<int32_t> in_stream(sine_wave);     // Stream generated from
 CsvStream<int16_t> out(Serial);                         // Output to Serial
 AudioInfo from(44100, 2, 32);                                           
 AudioInfo to(44100, 2, 16);                                           
-FormatConverterStream conv((Stream&)in_stream);
+FormatConverterStream conv((Stream&)in_stream);         // Define input and deactivate output notification
 StreamCopy copier(out, conv);                           // copies converted sound to out
 
 void setup(){
