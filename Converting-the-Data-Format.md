@@ -38,7 +38,7 @@ void loop(){
 ```
 
 ## Converting on the Input Side
-Here you need to be a bit more careful: If the input of the FormatConverterStream is an AudioStream you need to deactivate the automatic notification by casting the parameter to a Stream. This is necessary because the system can not know if you intend to use the Stream as input (w/o notification) or as output (with notification)!
+Here you need to be a bit more careful: If the input of the FormatConverterStream is an AudioStream you need to deactivate the automatic notification by casting the parameter to a Stream. This is necessary because the system can not know if you intend to use it as input (w/o notification) or as output (with notification)!
 
 ```C++
 #include "AudioTools.h"
