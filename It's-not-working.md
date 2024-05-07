@@ -2,7 +2,7 @@ The examples have been tested, but there can still be many reasons why you might
 
 Make sure that you use an __actual version of the Arduino core for your processor__. In Arduino you can check the version in the Tools -> Board Manager. For the ESP32 the current version is 2.0.11 and if you are still using 1.0.6 you are several years behind! 
 
-Also make sure that you use the latest version of all libraries!
+Also make sure that you use the latest __version of all libraries__!
 
 Quite often, total beginners __start with the most complicated sketch__ and they wonder what to do if something is not working!
 
