@@ -38,7 +38,7 @@ In this case we need to use the -mem option when we compile the sketch to cpp co
 faust -mem fluteMIDI.dsp -o fluteMIDI.h
 ```
 
-Don't forget to activate the PSRAM in the __Arduino Tools menu__ and in the sketch, you need to start the sketch with a
+Don't forget to activate the PSRAM in the __Arduino Tools menu__ and you need to start the sketch with a
 ```
 #define USE_MEMORY_MANAGER
 ```
