@@ -46,4 +46,4 @@ Before the #include statements!
 
 ## Examples
 
-[see here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust)
+[see here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-dsp/examples-faust)
