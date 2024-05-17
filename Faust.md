@@ -38,6 +38,12 @@ In this case we need to use the -mem option when we compile the sketch to cpp co
 faust -mem fluteMIDI.dsp -o fluteMIDI.h
 ```
 
+Don't forget to activate the PSRAM in the Arduino Tools menu and in the sketch, you need to start the sketch with a
+```
+#define USE_MEMORY_MANAGER
+```
+Before the #include statements!
+
 ## Examples
 
 [see here](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-faust)
