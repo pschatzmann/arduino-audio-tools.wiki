@@ -126,7 +126,7 @@ I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins use
 
 Func   | Module     | e.g ESP32 
 -------|------------|-----------------------------------
-5V     | 5V  	    | 
+VCC    | 3.3V  	    | 3.3V
 GND    | GND	    | GND
 SDA    | GPIO 2/SDA | GPIO 19  
 SCL    | GPIO 3/SCL | GPIO 21 
