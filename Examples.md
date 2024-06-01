@@ -28,6 +28,7 @@ These are just a few examples, but you can combine any Input Stream with any Out
 #### The AI Thinker Audio Kit and other Audio Boards
 
 With most of the examples above you needed to make sure that you connect the right pins to the corresponding modules. If you use a Audio Kit which comes with all microphones, DACs and ADCs included, things get quite easy. Here are a couple of examples:
+- [streams-sd-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-sd-audiokit)
 - [player-sd-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-sd-audiokit) - A mp3 file player
 - [streams-pins-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-pins-audiokit) - FLITE Text to Speach Engine and Button Support
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
@@ -37,7 +38,6 @@ Naturally you can use these examples w/o AudioKit or LyraT board. Just change th
 #### Communications
 
 Here you can find [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication) for streaming from the Internet, A2DP, serving Audio via Http etc
-
 
 
 #### VS1053 Audio Decoder
