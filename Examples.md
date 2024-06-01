@@ -39,18 +39,6 @@ Naturally you can use these examples w/o AudioKit or LyraT board. Just change th
 
 Here you can find [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication) for streaming from the Internet, A2DP, serving Audio via Http etc
 
-- [streams-generator-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-generator-webserver_wav) A Webserver which renders some generated sound
-- [streams-sam-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-sam-webserver_wav) A Webserver which renders the result from the SAM TTS engine
-- [streams-tts-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-tts-webserver_wav) A Webserver which renders the result from the Arduino TTS engine
-- [streams-flite-webserver_wav](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-flite-webserver_wav) A Webserver which renders the result from the Flite TTS engine
-- [streams-effect-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-effect-webserver_wav) A Webserver which Demonstrates the Audio Effects:Boost, Distortion,Fuzz,Tremolo
-- [streams-i2s-webserver_wav.](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver/streams-i2s-webserver_wav) Streaming an I2S microphone to the browser
-- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-webserver)
-
-If you want to be able to support multiple users you can use the [TinyHttp Server]() which can act like any regular Audio Sink:
-- [streams-generator-webserverex_wav](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/streams-generator-webserverex_wav.ino)
-- [player-sd-webserverex_mp3](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/player-sd-webserverex_mp3.ino)
-
 
 
 #### VS1053 Audio Decoder
