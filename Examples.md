@@ -62,7 +62,7 @@ Naturally you can use these examples w/o AudioKit or LyraT board. Just change th
 #### VS1053 Audio Decoder
 If your microcontroller does not support I2S you can use a VS1053 Module. Here are some examples:
 - [streams-generator-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-generator-vs1053)
-- [streams-memory_midi-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-memory_midi-vs1053)
+- [streams-midi_memory-vs1053](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-vs1053/streams-midi_memory-vs1053/streams-midi_memory-vs1053.ino)
 - [streams-url_mp3-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-url_mp3-vs1053)
 - [and more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053)
 
