@@ -28,7 +28,6 @@ These are just a few examples, but you can combine any Input Stream with any Out
 #### The AI Thinker Audio Kit and other Audio Boards
 
 With most of the examples above you needed to make sure that you connect the right pins to the corresponding modules. If you use a Audio Kit which comes with all microphones, DACs and ADCs included, things get quite easy. Here are a couple of examples:
-- [player-url_icy-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-url_icy-audiokit) - An Internet MP3 Radio
 - [player-sd-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-sd-audiokit) - A mp3 file player
 - [streams-pins-audiokit](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-pins-audiokit) - FLITE Text to Speach Engine and Button Support
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
