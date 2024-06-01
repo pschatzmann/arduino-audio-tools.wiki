@@ -83,7 +83,7 @@ We provide some generic output which will also work on Linux, Windows and OS/X T
 Just some examples using the basic API. Though this continues to work, we recommend that you use the Stream API because it is easier to use. However, the Bluetooth Audio A2DP examples are more efficient than the Stream based examples.
 
 - [base-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-adc-serial) - Sample analog sound and write it to Serial
-- [base-adc-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-adc-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
+- [base-adc-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp/basic-adc-a2dp) - Sample analog sound and write it to a A2DP Bluetooth source 
 - [base-file_raw-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-file_raw-serial) - Read Raw File from SD card to and write it to Serial
 - [base-file_raw-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-file_raw-a2dp) - Read Raw File from SD card write it A2DP Bluetooth
 - [base-file_mp3-a2dp](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-file_mp3-a2dp) - Stream MP3 File from SD card to A2DP Bluetooth using the ESP8266Audio library
