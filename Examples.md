@@ -60,12 +60,3 @@ We provide some generic output which will also work on Linux, Windows and OS/X T
 - [mp3](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop/mp3)
 - [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-desktop)
 
-#### Basic API
-
-Just some examples using the basic API. Though this continues to work, we recommend that you use the Stream API because it is easier to use. However, the Bluetooth Audio A2DP examples are more efficient than the Stream based examples.
-
-- [base-adc-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-adc-serial) - Sample analog sound and write it to Serial
-- [base-file_raw-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-file_raw-serial) - Read Raw File from SD card to and write it to Serial
-- [base-i2s-serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api/base-i2s-serial) - Sample digital sound and write it to Serial
-- [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-basic-api)
-
