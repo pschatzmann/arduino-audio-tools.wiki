@@ -24,11 +24,6 @@ And some more useful examples:
 
 These are just a few examples, but you can combine any Input Stream with any Output Stream as you like...
 
-#### Listening to the Result with a Webbrowser
-
-I am also providing a simple (single user) webserver which can render the audio data as wav result. 
-Here are some examples:
-
 
 #### The AI Thinker Audio Kit and other Audio Boards
 
@@ -39,17 +34,6 @@ With most of the examples above you needed to make sure that you connect the rig
 - [and many more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit)
 
 Naturally you can use these examples w/o AudioKit or LyraT board. Just change the output or input to use a I2SStream instead of the AudioKitStream!
-
-#### VS1053 Audio Decoder
-If your microcontroller does not support I2S you can use a VS1053 Module. Here are some examples:
-- [streams-generator-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-generator-vs1053)
-- [streams-midi_memory-vs1053](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-vs1053/streams-midi_memory-vs1053/streams-midi_memory-vs1053.ino)
-- [streams-url_mp3-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-url_mp3-vs1053)
-- [and more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053)
-
-#### Text to Speech TTS
-
-There are quite a [few alternative examples to do Text to Speech](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts)
 
 #### Communications
 
@@ -67,6 +51,18 @@ If you want to be able to support multiple users you can use the [TinyHttp Serve
 - [streams-generator-webserverex_wav](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/streams-generator-webserverex_wav.ino)
 - [player-sd-webserverex_mp3](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-webserver/streams-generator-webserverex_wav/player-sd-webserverex_mp3.ino)
 
+
+
+#### VS1053 Audio Decoder
+If your microcontroller does not support I2S you can use a VS1053 Module. Here are some examples:
+- [streams-generator-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-generator-vs1053)
+- [streams-midi_memory-vs1053](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-vs1053/streams-midi_memory-vs1053/streams-midi_memory-vs1053.ino)
+- [streams-url_mp3-vs1053](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053/streams-url_mp3-vs1053)
+- [and more ...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053)
+
+#### Text to Speech TTS
+
+There are quite a [few alternative examples to do Text to Speech](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts)
 
 
 #### Building an executable for the Desktop
