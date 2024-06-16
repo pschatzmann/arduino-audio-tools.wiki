@@ -21,7 +21,7 @@ monitor_filters = esp32_exception_decoder
 ```
 
 Please note that: 
-- You can specify the GIT versions when you specify the library: e.g. https://github.com/pschatzmann/arduino-audio-tools.git#v8.9.8 if you don't want to use the main branch with the latest corrections.
+- You can specify the GIT versions when you specify the library: e.g. https://github.com/pschatzmann/arduino-audio-tools.git#v0.9.8 if you don't want to use the main branch with the latest corrections.
 - If you use another platform you need to adapt the settings depending your needs. e.g for the [RP2040](https://arduino-pico.readthedocs.io/en/latest/platformio.html) use
 ```
 [env:pico]
