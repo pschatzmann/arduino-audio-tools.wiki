@@ -22,6 +22,7 @@ __Recommendation:__ I recommend to to define the pins and other settings in your
   config.pin_bck = 14;
   config.pin_ws = 15;
   config.pin_data = 22;
+  // config.pin_mck = 0; // optional master clock
   i2sStream.begin(config);
 
 ```
