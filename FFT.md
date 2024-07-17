@@ -108,7 +108,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT">1.25</TD>
 		<TD ALIGN="RIGHT">5.9</TD>
 		<TD ALIGN="RIGHT">68.2</TD>
-		<TD ALIGN="RIGHT">1</TD>
+		<TD ALIGN="RIGHT">1.0</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
