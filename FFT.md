@@ -84,6 +84,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT"><b>ESP32-S3</b></TD>
 		<TD ALIGN="RIGHT"><b>STM32F411</b></TD>
 		<TD ALIGN="RIGHT"><b>RP2040</b></TD>
+		<TD ALIGN="RIGHT"><b>STM32H743VIT6</b></TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioRealFFT</TD>
@@ -91,6 +92,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT">2.6</TD>
 		<TD ALIGN="RIGHT">12.1</TD>
 		<TD ALIGN="RIGHT">71.0</TD>
+		<TD ALIGN="RIGHT">1.1</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioKissFFT</TD>
@@ -98,6 +100,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">26.9</TD>
 		<TD ALIGN="RIGHT">20.5</TD>
+		<TD ALIGN="RIGHT">2.8</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="23" ALIGN="LEFT">AudioESP32FFT</TD>
@@ -105,6 +108,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT">1.25</TD>
 		<TD ALIGN="RIGHT">5.9</TD>
 		<TD ALIGN="RIGHT">68.2</TD>
+		<TD ALIGN="RIGHT">1</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioCmsisFFT</TD>
@@ -112,11 +116,13 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">8.2</TD>
 		<TD ALIGN="RIGHT">86.1</TD>
+		<TD ALIGN="RIGHT">1.0</TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioEspressifFFT</TD>
 		<TD ALIGN="RIGHT">3.5</TD>
 		<TD ALIGN="RIGHT">3.2</TD>
+		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
 		<TD ALIGN="RIGHT">n/a</TD>
 	</TR>
