@@ -84,7 +84,7 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 		<TD ALIGN="RIGHT"><b>ESP32-S3</b></TD>
 		<TD ALIGN="RIGHT"><b>STM32F411</b></TD>
 		<TD ALIGN="RIGHT"><b>RP2040</b></TD>
-		<TD ALIGN="RIGHT"><b>STM32H743VIT6</b></TD>
+		<TD ALIGN="RIGHT"><b>STM32H743</b></TD>
 	</TR>
 	<TR>
 		<TD HEIGHT="22" ALIGN="LEFT">AudioRealFFT</TD>
