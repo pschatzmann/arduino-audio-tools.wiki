@@ -1,6 +1,6 @@
 # Boards with an I2S Audio Chip
 
-You can use many boards or modules which are using __I2S__ based __audio codecs__ that need to be configured. In this case you usually have both a DAC and an ADC available which needs to be __configured via I2C__. 
+You can use many boards or modules which are using __I2S__ based __audio codecs__ that need to be configured. In this case you usually have both a DAC and an ADC available which needs to be __configured via I2C__ before it can be used. 
 
 The [I2SCodecStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_codec_stream.html) and [AudioBoardStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_board_stream.html) classes can used both as audio source and audio sink. The latter provides some additional button handling functionality. 
 
