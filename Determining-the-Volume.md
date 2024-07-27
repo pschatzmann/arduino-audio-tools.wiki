@@ -42,5 +42,6 @@ void loop() {
 }
 
 ```
+Instead of the volume as amplitude you can also get the ratio (range 0-1.0), percent (range 0-100) or the value in db (range negative to 0)
 
-Alternatively you can use this class in your input or output chain.
+You can also use this class anywhere in your __input or output chain__.
