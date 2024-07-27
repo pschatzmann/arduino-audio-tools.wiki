@@ -30,7 +30,7 @@
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
 ### Analyzing Audio
   - [Determining the Volume](https://github.com/pschatzmann/arduino-audio-tools/wiki/Determining-the-Volume)
-  - [FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
+  - [Determining the Frequencies: FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
   - [Audio Metadata](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Metadata)
 ### Advanced Topics
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
