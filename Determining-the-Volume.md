@@ -1,4 +1,4 @@
-You can determine the max amplitude (=volume) with the help of the [VolumeOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_output.html) class. Just send the audio to this class and then you can access the volume information:
+You can determine the max amplitude (=volume) with the help of the [VolumeMeter](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_meter.html) class. Just send the audio to this class and then you can access the volume information:
 
 ```C++
 
@@ -7,7 +7,7 @@ You can determine the max amplitude (=volume) with the help of the [VolumeOutput
 
 AudioInfo info(44100, 2, 16);
 AudioKitStream kit; // or use I2SStream
-VolumeOutput out;
+VolumeMeter out;
 StreamCopy copier(out, kit); // copy kit to kit
 
 // Arduino Setup
