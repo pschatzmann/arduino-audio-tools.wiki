@@ -42,3 +42,5 @@ void loop() {
 }
 
 ```
+
+Alternatively you can use this class in your input or output chain.
