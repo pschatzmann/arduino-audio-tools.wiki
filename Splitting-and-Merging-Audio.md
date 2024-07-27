@@ -1,5 +1,5 @@
 ## Splitting Audio - Sending Audio to Multiple Destinations
-Instead of copying the audio to a single destination you can use the [MultiOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_output.html) class and add multiple final output classes to it: e.g. a [I2SStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_stream.html) and the [VolumeOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_output.html) class which measures the volume. 
+Instead of copying the audio to a single destination you can use the [MultiOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_output.html) class and add multiple final output classes to it: e.g. a [I2SStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_stream.html) and the [VolumeMeter](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_volume_meter.html) class which measures the volume. 
 
 You can define the outputs in the constructor or you can define them by calling the add method.
 
