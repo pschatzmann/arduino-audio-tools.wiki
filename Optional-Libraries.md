@@ -5,8 +5,8 @@ Dependent on the example you might need to install some of the following librari
 - [Many Codec Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) which are described in the Wiki
 - Communication
   - [ESP32-A2DP Library](https://github.com/pschatzmann/ESP32-A2DP) to support A2DP Bluetooth Audio (for the ESP32 only!)
-  - [TinyFTPClient](https://github.com/pschatzmann/TinyFTPClient)
-  - [Snapcast](https://github.com/pschatzmann/arduino-snapclient)
+  - [TinyFTPClient](https://github.com/pschatzmann/TinyFTPClient) to play Audio from an FTP Server
+  - [arduino-snapclient](https://github.com/pschatzmann/arduino-snapclient) to play Audio from a Snapcast Server
 - Audio Boards
   - [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver) Support for __many audio boards and audio chips__ (AudioKit, Lyrat, ES8388, WM8960 etc)
   - [arduino-vs1053](https://github.com/pschatzmann/arduino-vs1053) Support for __VS1053 audio modules__
