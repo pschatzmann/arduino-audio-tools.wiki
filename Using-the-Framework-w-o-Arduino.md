@@ -62,7 +62,7 @@ void app_main() {
 }
 ```
 __Related CMakeLists.txt:__
-Define the location of the library with include_directories and use -DESP32_CMAKE and make sure that all necessary pins and constants are defined e.g. with add_compile_definitions:
+
 ```
 # This file was automatically generated for projects
 # without default 'CMakeLists.txt' file.
@@ -74,7 +74,9 @@ idf_component_register(SRCS ${app_sources})
 add_compile_definitions(-DESP32_CMAKE )
 
 ```
-Make sure that you check out this project to the components directory or make the location of the header files known
+- Make sure that you check out this project to the components directory or define the location of the library with include_directories 
+- use -DESP32_CMAKE 
+- make sure that all necessary pins and constants are defined e.g. with add_compile_definitions
 
 You can configure IDF by opening a PlatformIO terminal and execute ```pio run -t menuconfig```
 
