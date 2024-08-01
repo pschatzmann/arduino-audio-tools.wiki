@@ -74,6 +74,7 @@ idf_component_register(SRCS ${app_sources})
 add_compile_definitions(-DESP32_CMAKE )
 
 ```
+Make sure that you check out this project to the components directory or make the location of the header files known
 
 You can configure IDF by opening a PlatformIO terminal and execute ```pio run -t menuconfig```
 
