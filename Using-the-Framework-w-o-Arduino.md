@@ -63,7 +63,20 @@ extern "C" void app_main() {
     while(true) loop();
 }
 ```
-__Related CMakeLists.txt:__
+__platformio.ini__
+
+```
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = espidf
+build_unflags = -Werror=all
+```
+In the Platfomio.ini file we just make sure that we do not treat warnings as errors!
+
+
+
+__CMakeLists.txt__
 
 ```
 # This file was automatically generated for projects
@@ -81,16 +94,4 @@ add_compile_definitions(-DESP32_CMAKE )
 - make sure that all necessary pins and constants are defined e.g. with add_compile_definitions
 
 You can configure IDF by opening a PlatformIO terminal and execute ```pio run -t menuconfig```
-
-__platformio.ini__
-
-```
-[env:esp32dev]
-platform = espressif32
-board = esp32dev
-framework = espidf
-build_unflags = -Werror=all
-```
-In the Platfomio.ini file we just make sure that we do not treat warnings as errors!
-
 
