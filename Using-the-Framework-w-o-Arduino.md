@@ -71,8 +71,7 @@ FILE(GLOB_RECURSE app_sources ${CMAKE_SOURCE_DIR}/src/*.*)
 idf_component_register(SRCS ${app_sources})
 
 # add arduino-audio-tools
-include_directories("/Users/pschatzmann/Dev/Arduino/libraries/arduino-audio-tools/src")
-add_compile_definitions(-DESP32_CMAKE -DUSE_I2S -DPIN_I2S_WS=1 -DPIN_I2S_BCK=2 -DPIN_I2S_DATA_IN=3 -DPIN_I2S_DATA_OUT=4 -DI2S_USE_APLL=false -DI2S_AUTO_CLEAR=true)
+add_compile_definitions(-DESP32_CMAKE )
 
 ```
 
