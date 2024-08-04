@@ -59,8 +59,8 @@ DAC   |	ESP32         |  RP2040
 ----- |---------------|----------
 VIN   |	5V (or 3.3V)  | VBUS 
 GND   |	GND           | GND
-LRC   |	WS (GPIO14)   | GPIO26
-BCLK  |	BCK (GPIO15)  | GPIO27
+LRC   |	WS (GPIO14)   | GPIO27
+BCLK  |	BCK (GPIO15)  | GPIO26
 DIN   |	OUT (GPIO22)  | GPIO28
 
 
@@ -79,8 +79,8 @@ DAC   |	ESP32         |  RP2040
 ----- |---------------|----------
 VIN   |	5V (or 3.3V)  | VBUS 
 GND   |	GND           | GND
-LRC   |	WS (GPIO14)   | GPIO26
-BCLK  |	BCK (GPIO15)  | GPIO27
+LRC   |	WS (GPIO14)   | GPIO27
+BCLK  |	BCK (GPIO15)  | GPIO26
 DIN   |	OUT (GPIO22)  | GPIO28
 
 
@@ -100,9 +100,9 @@ DAC  |	ESP32        | RP2040
 -----|---------------|----------
 VIN  |	5V           | VBUS
 GND  |	GND          | GND
-WSEL |	WS (GPIO14)  | GPIO26
+WSEL |	WS (GPIO14)  | GPIO27
 DIN  |	OUT (GPIO22) | GPIO28
-BCLK |	BCK (GPIO15) | GPIO27
+BCLK |	BCK (GPIO15) | GPIO26
 
 
 ### 24-bit PCM5102 PCM5102A Stereo DAC Digital-to-analog Converter PLL Voice Module pHAT
@@ -138,8 +138,8 @@ DAC  |	ESP32         |  RP2040
 -----|----------------|------------
 SCK  |	GND           |  GND
 BCK  |	BCK (GPIO14)  |  GPIO26
-DIN  |	OUT (GPIO22)  |  GPIO27
-LCK  |	WS (GPIO15)   |  GPIO28
+DIN  |	OUT (GPIO22)  |  GPIO28
+LCK  |	WS (GPIO15)   |  GPIO27
 GND  |	GND           |  GND
 VIN  |	5V            |  VBUS
 
@@ -163,8 +163,8 @@ DAC  |	ESP32         |  RP2040
 GND  |	GND           |  GND
 5V   |	5V            |  VBUS
 BCK  |	BCK (GPIO14)  |  GPIO26
-LRCK |	WS (GPIO15)   |  GPIO28
-DATA |	OUT (GPIO22)  |  GPIO27
+LRCK |	WS (GPIO15)   |  GPIO27
+DATA |	OUT (GPIO22)  |  GPIO28
 MCLK |	- |  -
 
 The masterclock is optional and does not need to be connected.
