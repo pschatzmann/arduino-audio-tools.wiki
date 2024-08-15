@@ -1,0 +1,3 @@
+I am providing a simple [3 Band Equilizer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_equilizer3_bands.html) which can modify the audio output.
+
+Here is the link to the [corresponding example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-communication/a2dp/basic-a2dp-eq-audiokit/basic-a2dp-eq-audiokit.ino). You just need to wrap the final output and send the output to the equilizer.
