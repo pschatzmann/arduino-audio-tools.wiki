@@ -5,6 +5,7 @@
 - [Using Piplines](https://github.com/pschatzmann/arduino-audio-tools/wiki/Pipelines)
 - [Design Principles](https://github.com/pschatzmann/arduino-audio-tools/wiki/Design-Principles)
 - [Optional Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/Optional-Libraries)
+- [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
 ### Hardware
   - [Audio Output and Input with Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Input-and-Output)
   - [External I2S DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-DAC)
@@ -17,7 +18,6 @@
 - [The Audio Player Class](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class)
 - [Communication](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication)
 - [Performance](https://github.com/pschatzmann/arduino-audio-tools/wiki/Performance)
-- [It's not working!](https://github.com/pschatzmann/arduino-audio-tools/wiki/It's-not-working)
 ### Transforming Audio Data
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
   - [Equilizer](https://github.com/pschatzmann/arduino-audio-tools/wiki/Equilizer)
