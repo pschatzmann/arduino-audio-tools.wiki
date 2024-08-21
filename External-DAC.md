@@ -28,7 +28,7 @@ __Recommendation:__ I recommend to to define the pins and other settings in your
 ```
 Use TX_MODE if you want to transmit (write) audio data from the processor to the external DAC. With RXTX_MODE you can receive and transmit at the same time if you have a audio codec chip that supports this function (see chapter Audio Boards). If you don't specify anything RXTX_MODE is used.
 
-### PCM5102-Dac-Decoder
+### PCM5102-DAC-Decoder
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2020/03/Pcm5102-Dac-Decoder-I2S-Player-Assembled-Board-32Bit-384K-Beyond-Es9023-Pcm1794-For-Raspberry-Pi.jpg" width="400" />
 
