@@ -23,6 +23,8 @@ __Recommendation:__ I recommend to to define the pins and other settings in your
   config.pin_ws = 15;
   config.pin_data = 22;
   // config.pin_mck = 0; // optional master clock
+  // config.i2s_format = I2S_STD_FORMAT;
+
   i2sStream.begin(config);
 
 ```
@@ -151,7 +153,7 @@ It's a pity that this module does not provide any I2C pins which would allow to 
 This module provides an I2S DAC with a mono amplifier and you just need to connect a speaker. 
 ```
   auto config = i2sStream.defaultConfig(TX_MODE);
-  config.i2s_format = I2S_STD_FORMAT;
+  // config.i2s_format = I2S_STD_FORMAT;
   i2sStream.begin(config);
 
 ```
