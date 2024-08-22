@@ -114,7 +114,7 @@ Solder Bridges:
 - H3L: XSMT - Soft mute control: Soft mute (Low) / soft un-mute (High)
 - H4L: FMT - Audio format selection : I2S (Low) / Left justified (High)
 
-Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try with FLT:Low, DEMP: Low, XSMT: High, FMT: Low
+Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try connect the solder bridges FLT:Low, DEMP: Low, XSMT: High, FMT: Low (or add some additional connections to these pins)
 
 ### ES9018k2m
 
