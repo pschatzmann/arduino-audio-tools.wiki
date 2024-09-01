@@ -26,7 +26,7 @@ As “Audio Sinks” we will have e.g:
 - external DAC – [I2SStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_i2_s_stream.html)
 - Analog output e.g. to an Amplifier – [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html)
 - Output using PWM – [PWMAudioOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_p_w_m_audio_output.html)
-- Output using digital pins an a resistor ladder - [R2ROutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_r2_r_output.html) 
+- Output using digital pins to a resistor ladder - [R2ROutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_r2_r_output.html) 
 - Output to SPDIF/TOSLINK - [SPDIFOutput](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_s_p_d_i_f_output.html)
 - Encoded Audio - [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html)
 - Bluetooth Speakers – [A2DPStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a2_d_p_stream.html)
