@@ -6,7 +6,7 @@ The best sound quality can be achieved with an external digital to analog conver
 
 The default pins are defined for each microcontroller architecture in the [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioConfig.h). 
 
-The framework uses e.g. the following default pins for I2S for the ESP32:
+The framework uses e.g. the following default pins for I2S for an ESP32:
 
 - PIN_I2S_BCK = 14
 - PIN_I2S_WS = 15
