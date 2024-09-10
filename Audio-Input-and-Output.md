@@ -1,6 +1,6 @@
 There are different mechanisms to output sound with __Microcontrollers__:
 
-__Audio Sinks__
+## Audio Sinks
 
 The stream of PCM audio data can be copied to an audio sink in order to render the sound to a output device:
 
@@ -30,7 +30,7 @@ In order to drive some speakers you will need an Audio Amplifier Module (e.g. a 
 
 If you do do have an amplifier at hand you could try to use a simple [motor controller](https://www.pschatzmann.ch/home/2021/10/09/driving-speakers-with-a-hw-627-motor-controller/) or build your own amplifier using some MOSFETs.
 
-__Audio Sources__
+## Audio Sources
 
 Here are the most important classes, that can be used for reading audio data
 
