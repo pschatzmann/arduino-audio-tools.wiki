@@ -103,17 +103,17 @@ void setup() {
   // start Queue
   queue.begin();
 
-  // start I2S
+  // start I2S Output
   Serial.println("starting I2S...");
   auto config = out.defaultConfig(TX_MODE);
   config.copyFrom(info); 
   out.begin(config);
 
-  // Setup sine wave
+  // Setup sine wave Data Source
   sineWave.begin(info, N_B4);
   Serial.println("started...");
 
-  // Start tasks
+  // Start audio tasks
   writeTask.begin([]() {
     copierSource.copy();
   });
