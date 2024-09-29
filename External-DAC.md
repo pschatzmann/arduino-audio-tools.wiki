@@ -24,6 +24,7 @@ __Recommendation:__ I recommend to define the pins and other settings in your sk
   config.pin_data = 22;
   // config.pin_mck = 0; // optional master clock
   // config.i2s_format = I2S_STD_FORMAT; // default format
+  // config.is_master = true; // default esp32 is master
 
   i2sStream.begin(config);
 
