@@ -70,7 +70,7 @@ and I was measuring 2.35 Mbytes per second.
 
 ## Audio Tasks: An Example
 
-Usually it is good enought to just move the copy operation to a separate task, so that we can use the Arduino loop w/o impacting any audio.
+Usually it is good enought to just move the __copy operation to a separate task__, so that we can use the Arduino loop w/o impacting any audio.
 Here is a maximum example where we use a separate __task to generate the audio__ and a __task to output the audio__. Both tasks communicate via a queue that is created from a synchronized buffer implementation. 
 
 Both tasks can use a StreamCopy to manage the data copying and they just need to call the copy operation. 
