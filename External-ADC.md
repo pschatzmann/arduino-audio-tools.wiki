@@ -21,6 +21,9 @@ Please double check the actual settings in AudioConfig.h for your Processor. You
   config.pin_bck = 14;
   config.pin_ws = 15;
   config.pin_data = 22;
+  // config.pin_mck = 0; // optional master clock pin
+  // config.i2s_format = I2S_STD_FORMAT; // default format
+  // config.is_master = true; // default esp32 is master
   i2sStream.begin(config);
 
 ```
