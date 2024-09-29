@@ -56,7 +56,7 @@ SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 ```
 and I was measuring 2.35 Mbytes per second.
 
-## Putting it toghether: An Example
+## Audio Tasks: An Example
 Here is a simple example where we use a separate task to generate a sound to be sent to a queue and one task to output the data from the queue. We still have the Arduino loop task available for other processing!
 
 ```C++
