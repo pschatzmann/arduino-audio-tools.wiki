@@ -58,7 +58,7 @@ and I was measuring 2.35 Mbytes per second.
 
 ## Audio Tasks: An Example
 
-Here is a simple example where we use a separate __task to generate the audio__ and a __task to output the audio__. Both tasks communicate via a queue. 
+Here is a simple example where we use a separate __task to generate the audio__ and a __task to output the audio__. Both tasks communicate via a queue that is created from a synchronized buffer implementation. 
 
 We still have the Arduino loop task available for other processing!
 
