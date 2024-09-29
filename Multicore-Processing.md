@@ -31,6 +31,17 @@ BufferRTOS<int16_t> buffer(2048, 512);
 ```
 In my test sketch I was measuring a thruput of 36.57-37.93 Mbytes per second.
 
+## SynchronizedNBuffer
+
+I have extended the NBuffer to use a FreeRTOS queue to manage the allocated buffers.
+
+```C++
+#include "AudioTools.h"
+#include "Concurrency/Concurrency.h"
+
+SynchronizedNBuffer<int16_t> buffer(2048, 512);
+```
+
 ## SynchronizedBuffer
 
 Here is an example how to use the SynchronizedBuffer class. Just wrap one of the existing buffer classes. Here is an example of a thread-save  __Double Buffer__:
