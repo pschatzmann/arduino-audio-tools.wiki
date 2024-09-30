@@ -72,6 +72,8 @@ and I was measuring 2.35 Mbytes per second.
 
 Usually it is good enought to just move the __copy operation to a separate task__, so that we can use the Arduino loop w/o impacting any audio.
 
+In the following example we just decode the mp3 from an URL and send the output to I2S in a separate task.
+
 ```C++
 #include "AudioTools.h"
 #include "AudioCodecs/CodecMP3Helix.h"
