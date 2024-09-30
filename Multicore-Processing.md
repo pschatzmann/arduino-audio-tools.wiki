@@ -111,7 +111,7 @@ void loop(){
 
 ## Audio Tasks: An Extended Example
 
-Here is a maximum example where we use a separate __task to generate the audio__ and a __task to output the audio__. Both tasks communicate via a queue that is created from a synchronized buffer implementation. 
+Here is a maximum example where we use a separate __task to generate the audio__ and a __task to output the audio__. Both tasks __communicate via a queue__ that is created from a synchronized buffer implementation. 
 
 Both tasks can use a StreamCopy to manage the data copying and they just need to call the copy operation. 
 
