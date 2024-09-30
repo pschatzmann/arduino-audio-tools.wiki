@@ -68,9 +68,46 @@ SynchronizedBuffer<int16_t> buffer(nbuffer, mutex);
 ```
 and I was measuring 2.35 Mbytes per second.
 
-## Audio Tasks: An Example
+## Audio Tasks: A Basic Example
 
 Usually it is good enought to just move the __copy operation to a separate task__, so that we can use the Arduino loop w/o impacting any audio.
+
+```C++
+#include "AudioTools.h"
+#include "AudioCodecs/CodecMP3Helix.h"
+#include "AudioLibs/AudioBoardStream.h"
+
+URLStream url("ssid","password");  // or replace with ICYStream to get metadata
+AudioBoardStream i2s(AudioKitEs8388V1); // final output of decoded stream
+EncodedAudioStream dec(&i2s, new MP3DecoderHelix()); // Decoding stream
+StreamCopy copier(dec, url); // copy url to decoder
+Task task("mp3-copy", 10000, 1, 0);
+
+void setup(){
+  Serial.begin(115200);
+  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+
+  // setup i2s
+  auto config = i2s.defaultConfig(TX_MODE);
+  i2s.begin(config);
+
+  // setup I2S based on sampling rate provided by decoder
+  dec.begin();
+
+  // mp3 radio
+  url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mp3");
+
+  // start copy task
+  task.begin([](){copier.copy();});
+}
+
+void loop(){
+  delay(1000);
+  Serial.println("ping...");
+}
+```
+
+## Audio Tasks: An Extended Example
 
 Here is a maximum example where we use a separate __task to generate the audio__ and a __task to output the audio__. Both tasks communicate via a queue that is created from a synchronized buffer implementation. 
 
