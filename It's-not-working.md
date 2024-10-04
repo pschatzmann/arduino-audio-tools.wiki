@@ -9,10 +9,10 @@ Quite often, total beginners __start with the most complicated sketch__ and they
 I only can discourage you to do this: You need to __get to know the board__ and the __individual components first__.  The best way is to start with the easiest sketch possible and __test the input and the output separately__: Only then you can be sure that things will work, if you put them together! 
 
 So if __something is not working__, __take one step back__ and figure out how you can find the root cause of your problem. The most frequent errors are:
-- Microcontrollers have only a limited amount of RAM. Make sure that you are not running out of available RAM!
-- Audio processing is all about providing the audio data fast enough, so make sure that you don't have any processing steps that prevent this. 
-- Wiring of the components does not correspond with the pins defined in the software.
-- You are using resources (pins, SPI, Wire) that is already used by the audio processing.
+- Microcontrollers have only a __limited amount of RAM__: Make sure that you are not running out of available RAM!
+- Audio processing is all about providing the __audio data fast enough__, so make sure that you don't have any processing steps that prevent this. 
+- __Wiring__ of the components does not correspond with the pins defined in the software.
+- You are using __resources__ (pins, SPI, Wire) that is already used by the audio processing.
 - If your sketch does not fit into the available __program memory of an ESP32__ you just forgot to set a proper __partition scheme__ in the Arduino Tools menu!
 - the SD is not working because of the above or an improper formatting or you did not install the right library or you just use a file that does not exist.
 - Wifi does not connect e.g. because of a wrong ssid, password or insufficient available RAM
