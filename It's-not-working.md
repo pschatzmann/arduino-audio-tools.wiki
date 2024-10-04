@@ -11,7 +11,8 @@ I only can discourage you to do this: You need to __get to know the board__ and 
 So if __something is not working__, __take one step back__ and figure out how you can find the root cause of your problem. The most frequent errors are:
 - Microcontrollers have only a limited amount of RAM. Make sure that you are not running out of available RAM!
 - Audio processing is all about providing the audio data fast enough, so make sure that you don't have any processing steps that prevent this. 
-- wiring of the components does not correspond with the pins defined in the software
+- Wiring of the components does not correspond with the pins defined in the software.
+- You are using resources (pins, SPI, Wire) that is already used by the audio processing.
 - If your sketch does not fit into the available __program memory of an ESP32__ you just forgot to set a proper __partition scheme__ in the Arduino Tools menu!
 - the SD is not working because of the above or an improper formatting or you did not install the right library or you just use a file that does not exist.
 - Wifi does not connect e.g. because of a wrong ssid, password or insufficient available RAM
