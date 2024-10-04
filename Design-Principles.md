@@ -3,7 +3,7 @@ This project is guided by the following goals:
 - Use a __Header only__ implementation (so that there is no need for any compiled static or dynamic library). 
 - Use base concept of Arduino __Streams__ to read and write Audio Data, so that we can easily use the existing Arduino classes as input or output
 - Provide a comprehensive and complete set of audio related functionality
-- Separate between __Basic Functionality__ and __Extended Functionality__
+- Separate between __Core Audio Functionality__ and __Extended Functionality__
   - Provide __all basic classes__ by importing __"AudioTools.h"__: 
   - Extended functionality which relies on __external libraries__ needs to be imported separately:
     - [AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioCodecs)
