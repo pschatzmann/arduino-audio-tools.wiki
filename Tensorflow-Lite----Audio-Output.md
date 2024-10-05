@@ -10,7 +10,7 @@ We can use this model to output the result as a tone with the help o the followi
 
 ```C++
 #include "AudioTools.h"
-#include "AudioLibs/TfLiteAudioStream.h"
+#include "AudioTools/AudioLibs/TfLiteAudioStream.h"
 #include "model.h"
 
 TfLiteSineReader tf_reader(20000,0.3);  // Audio generation logic 
