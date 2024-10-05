@@ -10,7 +10,7 @@ I only can discourage you to do this: You need to __get to know the board__ and 
 
 So if __something is not working__, __take one step back__ and figure out how you can find the root cause of your problem. The most frequent errors are:
 - Microcontrollers have only a __limited amount of RAM__: Make sure that you are not running out of available RAM!
-- Audio processing is all about providing the __audio data fast enough__, so make sure that you don't have any processing steps that prevent this. 
+- Audio processing is all about providing the __audio data fast enough__, so make sure that you don't have any processing steps that prevent this. Otherwise try to isolate the audio in it's [separate task](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing). 
 - __Wiring__ of the components does not correspond with the pins defined in the software.
 - You are using __resources__ (pins, SPI, Wire) that is already used by the audio processing. E.g. the AudioKit uses SPI to communicate to the SD driver and Wire to setup the audio codec chip.
 - If your sketch does not fit into the available __program memory of an ESP32__ you just forgot to set a proper __partition scheme__ in the Arduino Tools menu!
