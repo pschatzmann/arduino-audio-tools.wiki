@@ -15,12 +15,11 @@ Here is a simple example for an environment where the input and output is automa
 
 ```C++
 #pragma once;
-
-#include "AudioTools/CoreAudio/AudioStreams.h"
+#include "AudioTools.h" // import all core functionality
+//#include "AudioTools/CoreAudio/AudioStreams.h" // only import AudioStream
 
 namespace audio_tools {
 
-#include "AudioTools.h"
 
 /**
  * @brief Custom Stream 
