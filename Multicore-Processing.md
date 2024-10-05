@@ -108,7 +108,9 @@ void loop(){
   delay(1000);
   Serial.println("ping...");
 }
+
 ```
+Please note that in this sceanrio the loop processing can still starve the audio task if you execute some long lasting operations that do not yield: in this case add some short delay() calls (to your looop porcess), to yield control to the audio task!  
 
 ## Audio Tasks: An Extended Example
 
