@@ -10,7 +10,7 @@ In your sketch you can use the [PortAudioStream](https://pschatzmann.github.io/a
 
 Alternatively you can also use the StdioStream class to input or output data (in Linux or OS/X) together with pipes: e.g. ```./generator | aplay -f cd``` is playing the output of the generator with the help of the aplay command. 
 
-You can also use the header only [MiniAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mini_audio_stream.html).
+You can also use the header only [MiniAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mini_audio_stream.html) or the [StdIOStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stdio_stream.html) which uses the standard output and standard input.
 
 ## Build Instructions
 
