@@ -86,7 +86,7 @@ Most decoders inherit from [AudioDecoder](https://pschatzmann.github.io/arduino-
 
 ```C++
 #include "AudioTools.h"
-#include "AudioCodecs/CodecMP3Helix.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 #include "BabyElephantWalk60_mp3.h"
 
 MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
@@ -118,7 +118,7 @@ This is implementing the following flow: _mp3 MemoryStream -> EncodedAudioStream
 
 ```C++
 #include "AudioTools.h"
-#include "AudioCodecs/CodecMP3Helix.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 #include "BabyElephantWalk60_mp3.h"
 
 MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
@@ -149,7 +149,7 @@ In this case a [StreamingDecoder](https://pschatzmann.github.io/arduino-audio-to
 
 ```C++
 #include "AudioTools.h"
-#include "AudioCodecs/CodecVorbis.h"
+#include "AudioTools/AudioCodecs/CodecVorbis.h"
 
 const char* ssid = "ssid";
 const char* pwd = "password";
