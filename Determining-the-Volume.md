@@ -3,7 +3,7 @@ You can determine the max amplitude (=volume) with the help of the [VolumeMeter]
 ```C++
 
 #include "AudioTools.h"
-#include "AudioLibs/AudioKit.h"
+#include "AudioTools/AudioLibs/AudioKit.h"
 
 AudioInfo info(44100, 2, 16);
 AudioKitStream kit; // or use I2SStream
