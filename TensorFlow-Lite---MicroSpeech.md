@@ -8,8 +8,8 @@ Here is the complete Arduino Sketch:
 
 ```C++
 #include "AudioTools.h"
-#include "AudioLibs/AudioKit.h"
-#include "AudioLibs/TfLiteAudioStream.h"
+#include "AudioTools/AudioLibs/AudioKit.h"
+#include "AudioTools/AudioLibs/TfLiteAudioStream.h"
 #include "model.h"  // tensorflow model
 
 AudioKitStream in;  // Audio source
