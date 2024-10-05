@@ -16,7 +16,7 @@ Here is a simple example for an environment where the input and output is automa
 ```C++
 #pragma once;
 
-#include "AudioTools/AudioStreams.h"
+#include "AudioTools/CoreAudio/AudioStreams.h"
 
 namespace audio_tools {
 
