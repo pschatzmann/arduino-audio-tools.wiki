@@ -6,8 +6,8 @@ This project is guided by the following goals:
 - Separate between __Core Audio Functionality__ and __Extended Functionality__
   - Provide __all core classes__ by importing __"AudioTools.h"__: 
   - Extended functionality which relies on __external libraries__ needs to be imported separately:
-    - [AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioCodecs)
-    - [AudioLibs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioLibs)
+    - AudioTools/[AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioCodecs)
+    - AudioTools/[AudioLibs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioLibs)
 
 - Separate between __basic API__ (e.g I2SStream) and __platform specific driver classes__:  Platform specific differences are handled in __AudioConfig.h__ where you can configure, activate or deactivate specific functionality.
 - Try to be as platform independent as possible: 
