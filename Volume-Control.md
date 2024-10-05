@@ -10,7 +10,7 @@ In order to be able to handle the volume for encoded data properly, I have creat
 
 ```C++
 #include "AudioTools.h"
-#include "AudioCodecs/CodecMP3Helix.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 
 URLStream url("ssid","password");
 I2SStream i2s; // final output of decoded stream
@@ -82,8 +82,6 @@ If the input is simple PCM data you can also use the [ConverterScaler](https://p
 
 ```C++
 #include "AudioTools.h"
-
-using namespace audio_tools;  
 
 uint16_t sample_rate=44100;
 uint8_t channels = 2;                                      // The stream will have 2 channels 
