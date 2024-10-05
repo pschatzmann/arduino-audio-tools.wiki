@@ -13,7 +13,7 @@ You can use any of the buffers above in a [QueueStream](https://pschatzmann.gith
 If you use an processor that supports FreeRTOS, you can start multiple tasks
 ```C++
 #include "AudioTools.h"
-#include "Concurrency/Concurrency.h"
+#include "AudioTools/Concurrency/All.h"
 
 Task task("write", 3000, 10, 0);
 void method(){}
@@ -26,7 +26,7 @@ If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. J
 
 ```C++
 #include "AudioTools.h"
-#include "Concurrency/Concurrency.h"
+#include "AudioTools/Concurrency/All.h"
 
 BufferRTOS<int16_t> buffer(2048, 512);
 ```
@@ -38,7 +38,7 @@ I have extended the NBuffer to use a FreeRTOS queue to manage the allocated buff
 
 ```C++
 #include "AudioTools.h"
-#include "Concurrency/Concurrency.h"
+#include "AudioTools/Concurrency/All.h"
 
 SynchronizedNBuffer<int16_t> buffer(2048, 512);
 ```
@@ -49,7 +49,7 @@ Here is an example how to use the SynchronizedBuffer class. Just wrap one of the
 
 ```C++
 #include "AudioTools.h"
-#include "Concurrency/Concurrency.h"
+#include "AudioTools/Concurrency/All.h"
 
 audio_tools::Mutex mutex;
 NBuffer<int16_t> nbuffer(512,2);
@@ -60,7 +60,7 @@ In my test sketch this was giving a thuput of only 1.68 Mbytes per second.
 Here is a thread-save __RingBuffer__
 ```C++
 #include "AudioTools.h"
-#include "Concurrency/Concurrency.h"
+#include "AudioTools/Concurrency/All.h"
 
 audio_tools::Mutex mutex;
 RingBuffer<int16_t> nbuffer(512*4);
@@ -76,8 +76,9 @@ In the following example we just decode the mp3 from an URL and send the output 
 
 ```C++
 #include "AudioTools.h"
-#include "AudioCodecs/CodecMP3Helix.h"
-#include "AudioLibs/AudioBoardStream.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
+#include "AudioTools/Concurrency/All.h"
 
 URLStream url("ssid","password");  // or replace with ICYStream to get metadata
 AudioBoardStream i2s(AudioKitEs8388V1); // final output of decoded stream
@@ -119,8 +120,8 @@ We still have the Arduino loop task available for other processing!
 
 ```C++
 #include "AudioTools.h"
-#include "AudioLibs/AudioBoardStream.h"
-#include "AudioLibs/Concurrency.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
+#include "AudioTools/Concurrency/All.h"
 
 AudioInfo info(48000, 2, 16);
 // source and sink
