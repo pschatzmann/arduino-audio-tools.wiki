@@ -49,4 +49,3 @@ The following parameters are also relevant:
 #define URL_CLIENT_TIMEOUT 60000;
 #define URL_HANDSHAKE_TIMEOUT 120000
 ```
-
