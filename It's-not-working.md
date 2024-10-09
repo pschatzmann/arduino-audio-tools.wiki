@@ -13,7 +13,7 @@ So if __something is not working__, __take one step back__ and figure out how yo
 - If your sketch does not fit into the available __program memory of an ESP32__ you just forgot to set a proper __partition scheme__ in the Arduino Tools menu!
 - Audio processing is all about providing the __audio data fast enough__, so make sure that you don't have any processing steps that prevent this. Otherwise try to isolate the audio in it's [separate task](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing). 
     - You forgot to change the __log level to Warning or Error__
-    - You introduced some delays which causes the audio to underflow. This is also the case if you forgot to set the log level to Warning! And you are pulling your own leg if you add print statements in the loop...
+    - You introduced some delays which causes the audio to underflow. You are pulling your own leg if you add print statements in the loop...
 
 - __Wiring__ of the components does not correspond with the pins defined in the software.
 - You are using __resources__ (pins, SPI, Wire) that is already used by the audio processing. E.g. the AudioKit uses SPI to communicate to the SD driver and Wire to setup the audio codec chip.
