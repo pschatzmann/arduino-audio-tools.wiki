@@ -71,12 +71,12 @@ Library  | Class           | Include                     | Function     | Format
 
 Library  | Class           | Include                     | Function     | Format | Application |
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OggContainerDecoder | AudioCodecs/ContainerOgg.h | Decoding | Ogg | Audio  
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OggContainerEncoder | AudioCodecs/ContainerOgg.h | Encoding | Ogg | Audio 
--| BinaryContainerEncoder | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
--| BinaryContainerDecoder | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
--| AVIDecoder | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
-[tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| MTSDecoder | AudioCodecs/CodecMTS.h | Decoding | video/mp2t MPEG-TS MTS | Audio Video
+[libopus](https://github.com/pschatzmann/arduino-libopus) | [OggContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_ogg_container_decoder.html) | AudioCodecs/ContainerOgg.h | Decoding | Ogg | Audio  
+[libopus](https://github.com/pschatzmann/arduino-libopus) | [OggContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_ogg_container_encoder.html) | AudioCodecs/ContainerOgg.h | Encoding | Ogg | Audio 
+-| [BinaryContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_encoder.html) | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
+-| [BinaryContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_decoder.html) | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
+-| [AVIDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_v_i_decoder.html) | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
+[tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| [MTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder.html) | AudioCodecs/CodecMTS.h | Decoding | video/mp2t MPEG-TS MTS | Audio Video
 ## Installation
 
 If you want to use a codec, do not forget that you need to __install the related library__!
