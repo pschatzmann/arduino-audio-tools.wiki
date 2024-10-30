@@ -52,9 +52,9 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 - [A Simple SD Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/player-sd-audiokit)
 - [A Simple SPIFFS Audio Player](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-player/player-spiffs-i2s/player-spiffs-i2s.ino)
 - [A Simple LittleFS Audio Player](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-player/player-littlefs-i2s/player-littlefs-i2s.ino)
-- [A Simple Network Streaming Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-url-i2s)
+- [A Simple Network Streaming Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client/player-url-i2s)
 - [A Simple Callback Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-callback-i2s)
-- [A Simple SdFat Audio Player with Output to Bluetooth Speaker](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-sd-a2dp)
+- [A Simple SdFat Audio Player with Output to Bluetooth Speaker](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp/player-sdfat-a2dp)
 
 
 
