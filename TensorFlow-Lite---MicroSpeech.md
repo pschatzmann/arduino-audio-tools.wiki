@@ -85,7 +85,7 @@ The __TfLiteAudioOutput__ class uses __Fast Fourier transform__ (FFT) to calcula
 
 ## Building the Tensorflow Model
 
-Here is the relevant [Jupyter workbook](https://github.com/pschatzmann/Resources/blob/main/tensorflow/train_micro_speech_model.ipynb). I am also providing the [necessary files to run it in Docker](https://github.com/pschatzmann/Resources/tree/main/tensorflow). Just execute ```docker-compose up``` and connect to ```http://localhost:8888```. 
+Instructions on how to build the model can be found in the [original source](https://github.com/tensorflow/tflite-micro/tree/main/tensorflow/lite/micro/examples/micro_speech)!
 
 ## Github
 The full example can be found on [Github](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit/streams-audiokit-tf)
