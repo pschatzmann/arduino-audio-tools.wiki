@@ -81,7 +81,7 @@ The __TfLiteAudioOutput__ class uses __Fast Fourier transform__ (FFT) to calcula
 ## Dependencies
 - [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools)
 - [tflite-micro-arduino-examples](https://github.com/pschatzmann/tflite-micro-arduino-examples)
-- [arduino-audiokit](https://github.com/pschatzmann/arduino-audiokit) - Optional if you use an AudioKit board
+- [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver) - Optional if you use an AudioKit board
 
 ## Building the Tensorflow Model
 
