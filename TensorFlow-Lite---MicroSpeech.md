@@ -8,11 +8,11 @@ Here is the complete Arduino Sketch:
 
 ```C++
 #include "AudioTools.h"
-#include "AudioTools/AudioLibs/AudioKit.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
 #include "AudioTools/AudioLibs/TfLiteAudioStream.h"
 #include "model.h"  // tensorflow model
 
-AudioKitStream in;  // Audio source
+AudioBoardStream in(AudioKitEs8388V1);  // Audio source
 TfLiteAudioStream tfl;  // Audio sink
 const char* kCategoryLabels[4] = {
     "silence",
