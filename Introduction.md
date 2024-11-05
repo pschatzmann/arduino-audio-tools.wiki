@@ -25,7 +25,7 @@ __Recommendation:__ Set the bits_per_sample to 16 for maximum processing speed!
 
 Logging is important to figure out what the program is actually doing. I suggest that you start with the log level __Info__.
 ```C++
-AudioLogger::instance().begin(Serial, AudioLogger::Info);
+AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);
 ```
 __Recommendation:__ If you need to see more details you can switch to the log level __Debug__ and after things work you need to switch to __Warning__ or __Error__ to avoid any negative impact on the audio quality.
 
@@ -55,7 +55,7 @@ CsvOutput<int16_t> out(Serial);
 void setup(void) {  
   // Open Serial 
   Serial.begin(115200);
-  AudioLogger::instance().begin(Serial, AudioLogger::Info);
+  AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);
 
   // Define CSV Output
   auto config = out.defaultConfig();
@@ -162,7 +162,7 @@ StreamCopy copier(volume, in);
 void setup(void) {  
   // Open Serial 
   Serial.begin(115200);
-  AudioLogger::instance().begin(Serial, AudioLogger::Info);
+  AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);
 
   // Define CSV Output
   auto config = csv.defaultConfig();
@@ -201,7 +201,7 @@ StreamCopy copier(dec, url); // copy url to decoder
 
 void setup(){
   Serial.begin(115200);
-  AudioLogger::instance().begin(Serial, AudioLogger::Info);  
+  AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);
 
   // setup i2s
   auto config = i2s.defaultConfig(TX_MODE);
