@@ -27,7 +27,7 @@ Logging is important to figure out what the program is actually doing. I suggest
 ```C++
 AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);
 ```
-__Recommendation:__ If you need to see more details you can switch to the log level __Debug__ and after things work you need to switch to __Warning__ or __Error__ to avoid any negative impact on the audio quality.
+__Recommendation:__ If you need to see more details you can switch to the log level __Debug__ and after things work you need to switch to __Warning__ or __Error__ to avoid any negative impact on the audio quality (when using high bitrates).
 
 ## Arduino Audio Streams
 
