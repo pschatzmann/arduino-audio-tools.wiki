@@ -97,9 +97,10 @@ The ESP32 supports PDM via the I2S API. So we can use this Microphone as well. F
 | 3V       |  3V
 | GND      |  GND
 | SEL      |  GND  (GND or 3.3V)
-| CLK      |  WS (GPIO15)
+| -        |  WS (GPIO15)
 | DAT      |  IN (GPIO32)
-| -        |  BCK (GPIO14)
+| CLK      |  BCK (GPIO14)
+
 
 ```
 I2SStream i2sStream;
@@ -111,14 +112,14 @@ cfg.signal_type = PDM;
 cfg.channel_format = I2S_CHANNEL_FMT_ALL_RIGHT;  // or left ?
 cfg.use_apll = false; 
 cfg.auto_clear = false;
-//cfg.pin_bck = I2S_PIN_NO_CHANGE; // not used
+//cfg.pin_ws = I2S_PIN_NO_CHANGE; // not used
 //cfg.is_master = true; // optional because default setting
 i2sStream.begin(cfg);
 ```
 [see example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-stream/streams-i2s_pdm-serial)
 
 ### Additional Comments
-Please note that the WS is connected to the CLK of the microphone!
+Please note that in the 2.x realease of the Arduino ESP the WS pin was used as CLK!
 You can select if you receive only data on the left or right by setting SEL to high or low.
 
 
