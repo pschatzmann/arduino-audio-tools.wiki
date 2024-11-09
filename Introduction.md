@@ -85,7 +85,7 @@ void loop() {
    out.write(buffer, read);
 }
 ```
-There is one slight complication however: For some Stream implementations a write is not blocking and therefore it is not guaranteed that all byes could be processed. Therefore you need to implement some logic which is re-writing the unprocessed bytes. To simplify things we can use the [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream_copy.html) class, which will take care of this:
+There is one slight complication however: For some Stream implementations a write might not be blocking and therefore it is not guaranteed that all byes could be processed. Therefore you need to implement some logic which is re-writing the unprocessed bytes. To simplify things we can use the [StreamCopy](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream_copy.html) class, which will take care of this:
 
 ```C++
 StreamCopy copier(out, sound);                             
