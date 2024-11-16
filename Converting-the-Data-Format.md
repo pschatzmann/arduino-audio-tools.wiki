@@ -77,4 +77,7 @@ This class is very flexible and convenient to use. However if you need to save s
 
 - [ChannelFormatConverterStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_channel_format_converter_stream.html)
 - [NumberFormatConverterStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_number_format_converter_stream.html)
+- [NumberFormatConverterStreamT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_number_format_converter_stream_t.html)
 - [ResampleStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_resample_stream.html)
+
+The NumberFormatConverterStreamT is a templated class that also supports unsigned integers and floats! 
