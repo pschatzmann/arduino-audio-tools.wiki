@@ -132,3 +132,20 @@ void loop(){
   copier.copy();
 }
 ```
+
+## Metadata and Decoders
+Usually the mp3 decoder will be able to ignore non audio data automatically. If the metadata is just too large however this might fail. 
+For this case you can use the MetaDataFilter class to remove the disturbing metadata.
+Just build a chain like this:
+
+```C++
+#include "AudioTools.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
+
+I2SStream i2s;                           // Output stream
+MP3DecoderHelix mp3;                     // Decoder
+EncodedAudioStream decoder(i2s, mp3);    // Decoding stream
+MetaDataFilter filter(decoder);          // remove metadata
+```
+and copy the audio data to the filter.
+
