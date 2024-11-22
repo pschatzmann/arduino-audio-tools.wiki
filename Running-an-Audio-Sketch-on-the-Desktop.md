@@ -49,7 +49,6 @@ You can also decide not to use any Audio Library and just output the sound data 
 I am using PipeWire under Linux: After installing pipewire I recommend to make sure that we have some additional header files:
 ```
 sudo apt install libasound2-dev libjack-jackd2-dev
-
 ```
 
 
