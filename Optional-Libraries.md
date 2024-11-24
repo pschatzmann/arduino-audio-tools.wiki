@@ -20,7 +20,7 @@ Dependent on the example you might need to install some of the following librari
 
 - I2S Libraries
   - [rp2040-i2s](https://github.com/pschatzmann/rp2040-i2s) I2S library for MBED RP2040
-  - [stm32f411-i2s](https://github.com/pschatzmann/stm32f411-i2s) I2S library for the stm32f411
+  - [stm32-i2s](https://github.com/pschatzmann/stm32-i2s) I2S library for the stm32f411
 - Audio DSP Libraries
   - [arduino-stk](https://github.com/pschatzmann/Arduino-STK) Synthesis ToolKit in C++ (STK) 
   - [Maximilian](https://github.com/pschatzmann/Maximilian) cross-platform and multi-target audio synthesis and signal processing library
