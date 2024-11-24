@@ -29,6 +29,7 @@ Dependent on the example you might need to install some of the following librari
   - [KissFFT](https://github.com/pschatzmann/kissfft) Fast Fourier Transform FFT Library
   - [esp32-fft](https://github.com/pschatzmann/esp32-fft) Another FFT library (not only for the ESP32)
 - Text To Speech
+  - [TalkiePCM](https://github.com/pschatzmann/TalkiePCM)
   - [SAM](https://github.com/pschatzmann/arduino-SAM) A Text to Speech Engine
   - [TTS](https://github.com/pschatzmann/TTS) A Text to Speech Engine
   - [flite](https://github.com/pschatzmann/arduino-flite) A Text to Speech Engine
