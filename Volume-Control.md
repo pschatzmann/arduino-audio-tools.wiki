@@ -30,7 +30,10 @@ void setup(){
   dec.begin();
 
   // set initial volume
-  volume.begin(config); // we need to provide the bits_per_sample and channels
+  auto vcfg = volume.defaultConfig();
+  vcfg.copyFrom(config);
+  //vcfg.allow_boost = true; // activate amplification
+  volume.begin(vcfg); // we need to provide the bits_per_sample and channels
   volume.setVolume(0.3);
 
   // mp3 radio
