@@ -81,6 +81,8 @@ i2sStream.begin(cfg);
 ```
 The sample_rate is just a proposal and you can adjust it to your needs. Please note that clean __data is provided only on one channel as int32_t__ and that cfg.bits_per_sample = 16 might most likely just produce noise on one channel that you might have to filter out e.g. with a ConverterFillLeftAndRight!
 
+Selecting 2 channels will generate 1 channel with audio and one channel with silence, so it might be a good idea to just define cfg.channels = 1, and use a ChannelFormatConverter to generate the a singal on both channels.
+
 ## MP34DT01 - PDM Digital MEMS Microphone
 
 The ESP32 supports PDM via the I2S API. So we can use this Microphone as well. For all other processors you need to install a PDM library.
