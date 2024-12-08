@@ -125,7 +125,7 @@ This is implementing the following flow: _mp3 MemoryStream -> EncodedAudioStream
 MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
 EncodedAudioStream dec(&mp3, new MP3DecoderHelix()); // Decoding stream
 I2SStream i2s; // final output of decoded stream
-StreamCopy copier(i2s, mp3); // copy in to out
+StreamCopy copier(i2s, dec); // copy dec to out
 
 void setup(){
   Serial.begin(115200);
