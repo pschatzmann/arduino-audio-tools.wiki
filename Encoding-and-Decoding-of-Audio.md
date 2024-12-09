@@ -133,6 +133,7 @@ void setup(){
   i2s.begin();
   dec.addNotifyAudioChange(i2s);
   dec.begin();
+//dec.transformationReader().setResultQueueFactor(5);
 }
 
 void loop(){
@@ -140,7 +141,7 @@ void loop(){
 }
 
 ```
-
+The MP3 decoder provides the result as big arrays (e.g. 4608 bytes). The default decoding queue might not be big enough to store this result, so you might need to define the queue size as factor of the copy size (which is 1024 by default). In the example above we set up a queue of 5k.
 
 ## Streaming Decoding
 
