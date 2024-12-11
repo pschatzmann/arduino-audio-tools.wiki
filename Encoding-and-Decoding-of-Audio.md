@@ -90,11 +90,11 @@ Most decoders inherit from [AudioDecoder](https://pschatzmann.github.io/arduino-
 #include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 #include "BabyElephantWalk60_mp3.h"
 
-MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
+MemoryStream data(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
 I2SStream i2s; // final output of decoded stream
 MP3DecoderHelix mp3; // Codec
 EncodedAudioStream dec(&i2s, &mp3); // Decoding stream
-StreamCopy copier(dec, mp3); // copy in to out
+StreamCopy copier(dec, data); // copy in to out
 
 void setup(){
   Serial.begin(115200);
@@ -123,8 +123,9 @@ This is implementing the following flow: _mp3 MemoryStream -> EncodedAudioStream
 #include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 #include "BabyElephantWalk60_mp3.h"
 
-MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
-EncodedAudioStream dec(&mp3, new MP3DecoderHelix()); // Decoding stream
+MemoryStream data(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
+MP3DecoderHelix mp3;
+EncodedAudioStream dec(&data, &mp3); // Decoding stream
 I2SStream i2s; // final output of decoded stream
 StreamCopy copier(i2s, dec); // copy dec to out
 
