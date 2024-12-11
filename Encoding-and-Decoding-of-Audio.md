@@ -92,7 +92,8 @@ Most decoders inherit from [AudioDecoder](https://pschatzmann.github.io/arduino-
 
 MemoryStream mp3(BabyElephantWalk60_mp3, BabyElephantWalk60_mp3_len); // MP3 data source
 I2SStream i2s; // final output of decoded stream
-EncodedAudioStream dec(&i2s, new MP3DecoderHelix()); // Decoding stream
+MP3DecoderHelix mp3; // Codec
+EncodedAudioStream dec(&i2s, &mp3); // Decoding stream
 StreamCopy copier(dec, mp3); // copy in to out
 
 void setup(){
