@@ -37,6 +37,8 @@ void setup() {
 }  
 
 ```
+Just replace LyratV43 with the specific driver for your board if you don't use a Lyrat V4.3 board!
+
 I do not recommend the AudioKit if you plan to use the aux input, since the microphones can't be switched off, due to a hardware bug. But it is perfect if you just want to output audio or input from the microphones. The Lyrat does not have this issue!
 
 ## ES8388 Audio Codec Module
