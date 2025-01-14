@@ -14,59 +14,59 @@ I started to collect the relevant libraries and in order to make things simple t
 
 Library  | Class           | Include                     | Function     | Format | Application |
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
--| DecoderL8 | AudioCodecs/CodecL8.h | Decoding | PCM | Audio
--| EncoderL8 | AudioCodecs/CodecL8.h   |  Encoding| PCM | Audio
--| DecoderL16 | AudioCodecs/CodecL16.h | Decoding | PCM | Audio
--| EncoderL16 | AudioCodecs/CodecL16.h   |  Encoding| PCM | Audio
--| DecoderFloat | AudioCodecs/CodecFloat.h | Decoding | PCM | Audio
--| EncoderFloat | AudioCodecs/CodecFloat.h   |  Encoding| PCM | Audio
--| WAVDecoder | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
--| WAVEncoder | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
--| WavIMAEncoder | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
--| DecoderBase64 | AudioCodecs/CodecBase64.h | Decoding | Base64 | 
--| EncoderBase64 | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | 
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | MP3DecoderHelix | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
-[libmad](https://github.com/pschatzmann/arduino-libmad)   | MP3DecoderMAD   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
-[minimp3](https://github.com/pschatzmann/arduino-minimp3)   | MP3DecoderMini  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 | Audio
-[liblame](https://github.com/pschatzmann/arduino-liblame)   | MP3EncoderLAME   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 | Audio
-[libhelix](https://github.com/pschatzmann/arduino-libhelix) | AACDecoderHelix | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
-[libfaad](https://github.com/pschatzmann/arduino-libfaad)  | AACDecoderFAAD   | AudioCodecs/CodecAACFAAD.h   |  Decoding | AAC | Audio
-[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACDecoderFDK   | AudioCodecs/CodecAACFDK.h   |  Decoding | AAC | Audio
-[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | AACEncoderFDK   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
-[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACDecoder | AudioCodecs/CodecFLAC.h | Decoding | FLAC | Audio 
-[libflac](https://github.com/pschatzmann/arduino-libflac) | FLACEncoder | AudioCodecs/CodecFLAC.h | Encoding | FLAC | Audio  
-[libfoxenflac](https://github.com/pschatzmann/arduino-libfoxenflac) | FLACDecoderFoxen | AudioCodecs/CodecFLACFoxen.h | Decoding | FLAC | Audio  
-[libvorbis-tremor](https://github.com/pschatzmann/arduino-libvorbis-tremor) | VorbisDecoder | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
-[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCDecoder | AudioCodecs/CodecSBC.h | Decoding | SBC | Audio 
-[libsbc](https://github.com/pschatzmann/arduino-libsbc) | SBCEncoder | AudioCodecs/CodecSBC.h | Encoding | SBC | Audio 
-[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Decoder | AudioCodecs/CodecLC3.h | Decoding | LC3 | Audio 
-[liblc3](https://github.com/pschatzmann/arduino-liblc3) | LC3Encoder | AudioCodecs/CodecLC3.h | Encoding | LC3 | Audio 
-[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXDecoder | AudioCodecs/CodecAPTX.h | Decoding | APTX | Audio 
-[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | APTXEncoder | AudioCodecs/CodecAPTX.h | Encoding | APTX | Audio 
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusDecoder | AudioCodecs/CodecOpus.h | Decoding | Opus | Audio  
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusEncoder | AudioCodecs/CodecOpus.h | Encoding | Opus | Audio 
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusOggDecoder | AudioCodecs/CodecOpusOgg.h | Decoding | Opus | Audio  
-[libopus](https://github.com/pschatzmann/arduino-libopus) | OpusOggEncoder | AudioCodecs/CodecOpusOgg.h | Encoding | Opus | Audio 
-[adpcm](https://github.com/pschatzmann/adpcm) | ADPCMDecoder | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
-[adpcm](https://github.com/pschatzmann/adpcm) | ADPCMEncoder | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
-[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMDecoderXQ | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
-[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | ADPCMEncoderXQ | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
-[libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMDecoder | AudioCodecs/CodecGSM.h | Decoding | GSM | Speech 
-[libgsm](https://github.com/pschatzmann/arduino-libgsm) | GSMEncoder | AudioCodecs/CodecGSM.h | Encoding | GSM | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ALAWDecoder | AudioCodecs/CodecG7xx.h | Decoding | ALAW | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ALAWEncoder | AudioCodecs/CodecG7xx.h | Encoding | ALAW| Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ULAWDecoder | AudioCodecs/CodecG7xx.h | Decoding | ULAW| Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G711_ULAWEncoder | AudioCodecs/CodecG7xx.h | Encoding | ULAW | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G721Decoder | AudioCodecs/CodecG7xx.h | Decoding | G.721 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G721Encoder | AudioCodecs/CodecG7xx.h | Encoding | G.721 | Speech 
-[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Decoder | AudioCodecs/CodecG722.h | Decoding | G.722 | Speech 
-[libg722](https://github.com/pschatzmann/arduino-libg722) | G722Encoder | AudioCodecs/CodecG722.h | Encoding | G.722 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G723_24Decoder | AudioCodecs/CodecG7xx.h | Decoding | G.723 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G723_24Encoder | AudioCodecs/CodecG7xx.h | Encoding | G.723 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G723_40Decoder | AudioCodecs/CodecG7xx.h | Decoding | G.723 | Speech 
-[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | G723_40Encoder | AudioCodecs/CodecG7xx.h | Encoding | G.723 | Speech 
-[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Decoder | AudioCodecs/CodecCodec2.h | Decoding | Codec2 | Speech 
-[codec2](https://github.com/pschatzmann/arduino-codec2) | Codec2Encoder | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
+-| [DecoderL8](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_l8.html) | AudioCodecs/CodecL8.h | Decoding | PCM | Audio
+-| [EncoderL8](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoder_l8.html) | AudioCodecs/CodecL8.h   |  Encoding| PCM | Audio
+-| [DecoderL16](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_l16.html) | AudioCodecs/CodecL16.h | Decoding | PCM | Audio
+-| [EncoderL16](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoder_l16.html) | AudioCodecs/CodecL16.h   |  Encoding| PCM | Audio
+-| [DecoderFloat](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_float.html) | AudioCodecs/CodecFloat.h | Decoding | PCM | Audio
+-| [EncoderFloat](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoder_float.html) | AudioCodecs/CodecFloat.h   |  Encoding| PCM | Audio
+-| [WAVDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_w_a_v_decoder.html) | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
+-| [WAVEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_w_a_v_encoder.html) | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
+-| [WavIMADecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_wav_i_m_a_decoder.html) | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
+-| [DecoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_base64.html) | AudioCodecs/CodecBase64.h | Decoding | Base64 | 
+-| [EncoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoder_base64.html) | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | 
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | [MP3DecoderHelix](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_helix.html) | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
+[libmad](https://github.com/pschatzmann/arduino-libmad)   | [MP3DecoderMAD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_m_a_d.html)   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
+[minimp3](https://github.com/pschatzmann/arduino-minimp3)   | [MP3DecoderMini](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_mini.html)  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 | Audio
+[liblame](https://github.com/pschatzmann/arduino-liblame)   | [MP3EncoderLAME](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_encoder_l_a_m_e.html)   | AudioCodecs/CodecMP3LAME.h   | Encoding | MP3 | Audio
+[libhelix](https://github.com/pschatzmann/arduino-libhelix) | [AACDecoderHelix](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_decoder_helix.html) | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
+[libfaad](https://github.com/pschatzmann/arduino-libfaad)  | [AACDecoderFAAD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_decoder_f_a_a_d.html)   | AudioCodecs/CodecAACFAAD.h   |  Decoding | AAC | Audio
+[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | [AACDecoderFDK](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_decoder_f_d_k.html)   | AudioCodecs/CodecAACFDK.h   |  Decoding | AAC | Audio
+[fdk-aac](https://github.com/pschatzmann/arduino-fdk-aac)  | [AACEncoderFDK](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_encoder_f_d_k.html)   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
+[libflac](https://github.com/pschatzmann/arduino-libflac) | [FLACDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_f_l_a_c_decoder.html) | AudioCodecs/CodecFLAC.h | Decoding | FLAC | Audio 
+[libflac](https://github.com/pschatzmann/arduino-libflac) | [FLACEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_f_l_a_c_encoder.html) | AudioCodecs/CodecFLAC.h | Encoding | FLAC | Audio  
+[libfoxenflac](https://github.com/pschatzmann/arduino-libfoxenflac) | [FLACDecoderFoxen](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_f_l_a_c_decoder_foxen.html) | AudioCodecs/CodecFLACFoxen.h | Decoding | FLAC | Audio  
+[libvorbis-tremor](https://github.com/pschatzmann/arduino-libvorbis-tremor) | [VorbisDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_vorbis_decoder.html) | AudioCodecs/CodecVorbis.h | Decoding | OGG Vorbis | Audio
+[libsbc](https://github.com/pschatzmann/arduino-libsbc) | [SBCDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_s_b_c_decoder.html) | AudioCodecs/CodecSBC.h | Decoding | SBC | Audio 
+[libsbc](https://github.com/pschatzmann/arduino-libsbc) | [SBCEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_s_b_c_encoder.html) | AudioCodecs/CodecSBC.h | Encoding | SBC | Audio 
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | [LC3Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_l_c3_decoder.html) | AudioCodecs/CodecLC3.h | Decoding | LC3 | Audio 
+[liblc3](https://github.com/pschatzmann/arduino-liblc3) | [LC3Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_l_c3_encoder.html) | AudioCodecs/CodecLC3.h | Encoding | LC3 | Audio 
+[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | [APTXDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_p_t_x_decoder.html) | AudioCodecs/CodecAPTX.h | Decoding | APTX | Audio 
+[libopenaptx](https://github.com/pschatzmann/arduino-libopenaptx) | [APTXEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_p_t_x_encoder.html) | AudioCodecs/CodecAPTX.h | Encoding | APTX | Audio 
+[libopus](https://github.com/pschatzmann/arduino-libopus) | [OpusAudioDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_opus_audio_decoder.html) | AudioCodecs/CodecOpus.h | Decoding | Opus | Audio  
+[libopus](https://github.com/pschatzmann/arduino-libopus) | [OpusAudioEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_opus_audio_encoder.html) | AudioCodecs/CodecOpus.h | Encoding | Opus | Audio 
+[libopus](https://github.com/pschatzmann/arduino-libopus) | [OpusOggDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_opus_ogg_decoder.html) | AudioCodecs/CodecOpusOgg.h | Decoding | Opus | Audio  
+[libopus](https://github.com/pschatzmann/arduino-libopus) | [OpusOggEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_opus_ogg_encoder.html) | AudioCodecs/CodecOpusOgg.h | Encoding | Opus | Audio 
+[adpcm](https://github.com/pschatzmann/adpcm) | [ADPCMDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_d_p_c_m_decoder.html) | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
+[adpcm](https://github.com/pschatzmann/adpcm) | [ADPCMEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_d_p_c_m_encoder.html) | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
+[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | [ADPCMDecoderXQ](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_d_p_c_m_decoder_x_q.html) | AudioCodecs/CodecADPCM.h | Decoding | ADPCM | Audio 
+[adpcm-xq](https://github.com/pschatzmann/arduino-adpcm-xq) | [ADPCMEncoderXQ](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_d_p_c_m_encoder_x_q.html) | AudioCodecs/CodecADPCM.h | Encoding | ADPCM | Audio 
+[libgsm](https://github.com/pschatzmann/arduino-libgsm) | [GSMDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g_s_m_decoder.html) | AudioCodecs/CodecGSM.h | Decoding | GSM | Speech 
+[libgsm](https://github.com/pschatzmann/arduino-libgsm) | [GSMEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g_s_m_encoder.html) | AudioCodecs/CodecGSM.h | Encoding | GSM | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G711_ALAWDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g711___a_l_a_w_decoder.html) | AudioCodecs/CodecG7xx.h | Decoding | ALAW | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G711_ALAWEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g711___a_l_a_w_encoder.html) | AudioCodecs/CodecG7xx.h | Encoding | ALAW| Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G711_ULAWDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g711___u_l_a_w_decoder.html) | AudioCodecs/CodecG7xx.h | Decoding | ULAW| Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G711_ULAWEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g711___u_l_a_w_encoder.html) | AudioCodecs/CodecG7xx.h | Encoding | ULAW | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G721Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g721_decoder.html) | AudioCodecs/CodecG7xx.h | Decoding | G.721 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G721Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g711_encoder.html) | AudioCodecs/CodecG7xx.h | Encoding | G.721 | Speech 
+[libg722](https://github.com/pschatzmann/arduino-libg722) | [G722Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g722_decoder.html) | AudioCodecs/CodecG722.h | Decoding | G.722 | Speech 
+[libg722](https://github.com/pschatzmann/arduino-libg722) | [G722Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g722_encoder.html) | AudioCodecs/CodecG722.h | Encoding | G.722 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G723_24Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g723__24_decoder.html) | AudioCodecs/CodecG7xx.h | Decoding | G.723 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G723_24Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g723__24_encoder.html) | AudioCodecs/CodecG7xx.h | Encoding | G.723 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G723_40Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g723__40_decoder.html) | AudioCodecs/CodecG7xx.h | Decoding | G.723 | Speech 
+[libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G723_40Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g723__40_encoder.html) | AudioCodecs/CodecG7xx.h | Encoding | G.723 | Speech 
+[codec2](https://github.com/pschatzmann/arduino-codec2) | [Codec2Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_codec2_decoder.html) | AudioCodecs/CodecCodec2.h | Decoding | Codec2 | Speech 
+[codec2](https://github.com/pschatzmann/arduino-codec2) | [Codec2Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_codec2_encoder.html) | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
 
 ## Container
 
