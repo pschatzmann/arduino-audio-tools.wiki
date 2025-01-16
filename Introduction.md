@@ -29,6 +29,10 @@ AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);
 ```
 __Recommendation:__ If you need to see more details you can switch to the log level __Debug__ and after things work you need to switch to __Warning__ or __Error__ to avoid any negative impact on the audio quality (when using high bitrates).
 
+## A Word of Warning
+
+To keep my examples short and concise they do not check the results of the methods and just assume that they were successfully executed. In production code however you should implement these checks!
+
 ## Arduino Audio Streams
 
 Both the input and output of audio are handled via Arduino streams, so you can process them exactly the same way like files, Serial etc. However we should avoid the single byte operations and use the methods which use a block of memory. The most important operations are:
