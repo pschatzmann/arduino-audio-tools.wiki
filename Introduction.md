@@ -41,8 +41,10 @@ Both the input and output of audio are handled via Arduino streams, so you can p
 - int __available__()
 - size_t __readBytes__(const uint8_t *buffer, size_t size)
 
+Please note that the buffer is defined as a pointer to an array of bytes!
+
 It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
-Please note that the data is defined as a pointer to an array of bytes. 
+
 
 ### Generating a Test Tone
 
