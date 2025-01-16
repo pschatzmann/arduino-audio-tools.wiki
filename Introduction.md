@@ -20,6 +20,9 @@ Please note that on regular desktop computers you often also find floats which a
 
 __Recommendation:__ Set the bits_per_sample to 16 for maximum processing speed!
 
+## A Word of Warning
+
+To keep my examples short and concise they do not check the results of the methods and just assume that they were successfully executed. In production code however I highly recommend that you implement these checks!
 
 ## Logging
 
@@ -29,9 +32,6 @@ AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);
 ```
 __Recommendation:__ If you need to see more details you can switch to the log level __Debug__ and after things work you need to switch to __Warning__ or __Error__ to avoid any negative impact on the audio quality (when using high bitrates).
 
-## A Word of Warning
-
-To keep my examples short and concise they do not check the results of the methods and just assume that they were successfully executed. In production code however you should implement these checks!
 
 ## Arduino Audio Streams
 
