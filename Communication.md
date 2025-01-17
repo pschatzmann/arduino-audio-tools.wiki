@@ -4,6 +4,14 @@ For a sample rate of 44100 with 2 channels and 16 bit data you need to be able t
 
 Therefore should also consider to use [one of the many supported CODECs](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) to decrease the transmitted amount of data!
 
+I can recommend the following codecs for this purpuse:
+
+- [adpcm](https://github.com/pschatzmann/adpcm)
+- [sbc](https://github.com/pschatzmann/arduino-libsbc)
+- [lc3](https://github.com/pschatzmann/arduino-liblc3)
+- [aptx](https://github.com/pschatzmann/arduino-libopenaptx)
+
+
 ## Network
 Networking is considered to be part of the core functionality of this library. In the AudioConfig.h you can define the networking functionality that should be activated
 
