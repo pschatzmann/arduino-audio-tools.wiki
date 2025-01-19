@@ -26,7 +26,7 @@ You can use the [OutputMixer](https://pschatzmann.github.io/arduino-audio-tools/
 - bits per sample
 - sample rate
 
-Please note that mixing on the output side is quite challenging and requires plenty of additional memory.
+Please note that mixing on the output side is quite challenging and requires plenty of additional memory. You also need to make sure that the write size of each output component is identical. This can be achieved e.g. with individual StreamCopy objects for each component. If a component consists of a whole chain you can use a BufferedStream as last element of the chain to enforce a consistent write size.
 
 Here is a simple [OutputMixer example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-generator_outputmixer-audiokit/streams-generator_outputmixer-audiokit.ino)
 
