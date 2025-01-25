@@ -4,9 +4,12 @@ Unfortunately Arduino does not provide an I2S functionality which is standardize
 | Processor      | I2S-in|I2S-out| ADC |DAC  | A2DP   | URLStream | PWM   | Other  |
 |----------------|-------|-------|-----|-----|--------|-----------|-------|--------|
 | ESP32          |  +    |  +    |  +  |  +  |   +    |   +       |   *   |   +    |
-| ESP32-S2       |  *    |  *    |     |     |        |   +       |   *   |   +    |
-| ESP32-C2       |  *    |  *    |     |     |        |   +       |   *   |   +    |
-| ESP32-C3       |  +    |  +    |     |     |        |   +       |   *   |   +    |
+| ESP32-S2       |  *    |  *    |  *  |  *  |        |   +       |   *   |   +    |
+| ESP32-C2       |  *    |  *    |  *  |     |        |   +       |   *   |   +    |
+| ESP32-C3       |  +    |  +    |  *  |     |        |   +       |   *   |   +    |
+| ESP32-C6       |  +    |  +    |  *  |  *  |        |   +       |   *   |   +    |
+| ESP32-H2       |  +    |  +    |  *  |     |        |   +       |   *   |   +    |
+| ESP32-P4       |  +    |  +    |  *  |     |        |   +       |   *   |   +    |
 | ESP8266        |  *    |  *    |  *  |  *  |        |   *       |       |   +    |
 | SAMD21         |  *    |  *    |     |     |        |           |       |   +    |
 | Raspberry Pico |  (2)  |  +    |     |     |        |   +       |   +   |   +    |
