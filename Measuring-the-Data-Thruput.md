@@ -55,8 +55,8 @@ I2SStream i2s; // final output of decoded stream
 MP3DecoderHelix mp3; // decoder
 EncodedAudioStream decoder(&i2s, &mp3); // Decoding stream
 MeasuringStream measure(decoder);
-StreamCopy copier; 
 File audioFile;
+StreamCopy copier(measure, audioFile); 
 
 void setup(){
   Serial.begin(115200);
@@ -71,9 +71,6 @@ void setup(){
 
   // setup I2S based on sampling rate provided by decoder
   decoder.begin();
-
-  // begin copy
-  copier.begin(measure, audioFile);
 
   // start measuring
   measure.begin();
