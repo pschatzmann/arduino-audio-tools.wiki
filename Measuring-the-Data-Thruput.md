@@ -19,3 +19,19 @@ void setup() {
 
 ```
 
+### In a Processing Chain (on the Output Side)
+
+The thruput speed (in frames per second) is logged to serial after every 10 reads or writes to out. The final data output goes to File.
+
+```C++
+
+AudioInfo info(44100, 2, 16)
+File file
+MeasuringStream out(file, 10, Serial);
+
+void setup() {
+  out.begin(info);
+}
+
+```
+
