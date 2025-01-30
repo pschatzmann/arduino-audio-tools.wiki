@@ -38,3 +38,75 @@ void setup() {
 
 ```
 
+### Estimating Times
+You can calculate the exact runtime for a WAV file quite easily from it's size. For MP3 this is much more difficult, but an easy approach is to estimate the total and open times:
+
+```C++
+
+#include <SPI.h>
+#include <SD.h>
+#include "AudioTools.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
+
+const int chipSelect=PIN_AUDIO_KIT_SD_CARD_CS;
+AudioBoardStream i2s(AudioKitEs8388V1); // final output of decoded stream
+EncodedAudioStream decoder(&i2s, new MP3DecoderHelix()); // Decoding stream
+MeasuringStream measure(decoder);
+StreamCopy copier; 
+File audioFile;
+
+void setup(){
+  Serial.begin(115200);
+  AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);  
+
+  // setup audiokit before SD!
+  auto config = i2s.defaultConfig(TX_MODE);
+  config.sd_active = true;
+  i2s.begin(config);
+
+  // setup file
+  SD.begin(chipSelect);
+  audioFile = SD.open("/ZZ Top/Unknown Album/Lowrider.mp3");
+
+  // setup I2S based on sampling rate provided by decoder
+  decoder.begin();
+
+  // begin copy
+  //copier.setCheckAvailableForWrite(false);
+  copier.begin(measure, audioFile);
+
+  // start measuring
+  measure.begin();
+
+}
+
+void printInfo() {
+  Serial.print("Bytes since begin: ");
+  Serial.println(measure.bytesSinceBegin());
+
+  Serial.print("Time since begin sec: ");
+  Serial.println(measure.timeSinceBegin()/1000);
+
+  Serial.print("File size: ");
+  Serial.println(audioFile.size());
+
+  Serial.print("Estimated total sec: ");
+  Serial.println(measure.estimatedTotalTimeFor(audioFile.size())/1000);
+
+  int sec =  measure.estimatedOpenTimeFor(audioFile.size()) / 1000;
+  Serial.print("open sec: ");
+  Serial.println(sec);
+
+}
+
+void loop(){
+  if (!copier.copy()) {
+    stop();
+  }
+
+  printInfo();
+}
+
+```
+
