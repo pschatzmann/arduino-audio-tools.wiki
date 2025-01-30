@@ -5,7 +5,7 @@ This information is critical to check if the selected hardware can provide the d
 
 By default the result is reported in __bytes per second__ if the frame size is not known and in __frames per second__  if it is defined.
 
-If you know the total (e.g. file) size, this class can also be used to estimate the total or open processing time based on the actual progress. 
+If you know the total (e.g. file) size, this class can also be used to __estimate the total or open processing time__ based on the actual progress. 
 
 ### As Final Output
 
