@@ -151,3 +151,7 @@ and copy the audio data to the filter.
 
 Alternatively you can use a [MetaDataFilterDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_meta_data_filter_decoder.html)!
 
+```C++
+MP3DecoderHelix mp3;                     // Decoder
+MetaDataFilterDecoder filtered_mp3(mp3); // remove metadata
+```
