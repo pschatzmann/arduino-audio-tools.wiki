@@ -48,11 +48,10 @@ For MP3 this is much more difficult, but an easy approach (that works for all ca
 #include <SPI.h>
 #include <SD.h>
 #include "AudioTools.h"
-#include "AudioTools/AudioLibs/AudioBoardStream.h"
 #include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 
 const int chipSelect=PIN_AUDIO_KIT_SD_CARD_CS;
-AudioBoardStream i2s(AudioKitEs8388V1); // final output of decoded stream
+I2SStream i2s; // final output of decoded stream
 EncodedAudioStream decoder(&i2s, new MP3DecoderHelix()); // Decoding stream
 MeasuringStream measure(decoder);
 StreamCopy copier; 
