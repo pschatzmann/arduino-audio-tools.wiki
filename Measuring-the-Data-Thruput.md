@@ -105,4 +105,5 @@ void loop(){
 }
 
 ```
+This example assumes that you use the MeasuingStream in the processing chain. However you can still use it outside of the processing chain, if you feed it with the actually processed data by using the setProcessedBytes() method. If you use a file you can just provide it the actual file position! 
 
