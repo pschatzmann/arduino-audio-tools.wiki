@@ -1,6 +1,6 @@
 You can measure the data thurput with the help of the [MeauringStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_measuring_stream.html) class. This class can be used as final output or in a chain both on the input or output side!
 
-By default the result is reported in bytes per second if the frame size is not known and it frames per second if it is defined.
+By default the result is reported in __bytes per second__ if the frame size is not known and in __frames per second__  if it is defined.
 
 If you know the total (e.g. file) size, this class can also be used to estimate the total or open processing time based on the actual progress. 
 
