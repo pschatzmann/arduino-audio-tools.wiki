@@ -6,12 +6,12 @@ If you know the total (e.g. file) size, this class can also be used to estimate 
 
 ### As Final Output
 
-The thruput speed (in frames per second) is logged to serial after every 10 reads or writes:
+The thruput speed (in frames per second) is logged to serial after every 10 reads or writes to io:
 
 ```C++
 
 AudioInfo info(44100, 2, 16)
-MeasuringStream out(10, Serial);
+MeasuringStream io(10, Serial);
 
 void setup() {
   out.begin(info);
@@ -21,13 +21,13 @@ void setup() {
 
 ### In a Processing Chain (on the Output Side)
 
-The thruput speed (in frames per second) is logged to serial after every 10 reads or writes to out. The final data output goes to File.
+The thruput speed (in frames per second) is logged to serial after every 10 reads or writes to io. The final data output goes to the File if you write data or the intput comes from the file if you read data from io.
 
 ```C++
 
 AudioInfo info(44100, 2, 16)
 File file
-MeasuringStream out(file, 10, Serial);
+MeasuringStream io(file, 10, Serial);
 
 void setup() {
   out.begin(info);
