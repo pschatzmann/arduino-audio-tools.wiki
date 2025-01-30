@@ -52,7 +52,8 @@ For MP3 this is much more difficult, but an easy approach (that works for all ca
 
 const int chipSelect=PIN_AUDIO_KIT_SD_CARD_CS;
 I2SStream i2s; // final output of decoded stream
-EncodedAudioStream decoder(&i2s, new MP3DecoderHelix()); // Decoding stream
+MP3DecoderHelix mp3; // decoder
+EncodedAudioStream decoder(&i2s, &mp3); // Decoding stream
 MeasuringStream measure(decoder);
 StreamCopy copier; 
 File audioFile;
