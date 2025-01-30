@@ -63,9 +63,7 @@ void setup(){
   AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);  
 
   // setup audiokit before SD!
-  auto config = i2s.defaultConfig(TX_MODE);
-  config.sd_active = true;
-  i2s.begin(config);
+  i2s.begin(defaultConfig(TX_MODE));
 
   // setup file
   SD.begin(chipSelect);
@@ -75,7 +73,6 @@ void setup(){
   decoder.begin();
 
   // begin copy
-  //copier.setCheckAvailableForWrite(false);
   copier.begin(measure, audioFile);
 
   // start measuring
