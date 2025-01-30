@@ -23,7 +23,7 @@ void setup() {
 ```
 Just write or copy the data to io!
 
-### In a Processing Chain (on the Output Side)
+### In a Processing Chain 
 
 The thruput speed (in frames per second) is logged to serial after every 10 reads or writes to io. The final data output goes to the File if you write data or the intput comes from the file if you read data from io.
 
@@ -34,7 +34,7 @@ File file
 MeasuringStream io(file, 10, Serial);
 
 void setup() {
-  out.begin(info);
+  io.begin(info);
 }
 
 ```
