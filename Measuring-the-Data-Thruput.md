@@ -39,7 +39,7 @@ void setup() {
 ```
 
 ### Estimating Times
-You can calculate the exact runtime for a WAV file quite easily from it's size. For MP3 this is much more difficult, but an easy approach is to estimate the total and open times:
+You can calculate the exact runtime for a WAV file quite easily from it's size. For MP3 this is much more difficult, but an easy approach is to estimate the total and open times while we are doing the processing:
 
 ```C++
 
