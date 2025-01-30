@@ -153,5 +153,6 @@ Alternatively you can use a [MetaDataFilterDecoder](https://pschatzmann.github.i
 
 ```C++
 MP3DecoderHelix mp3;                     // Decoder
-MetaDataFilterDecoder filtered_mp3(mp3); // remove metadata
+MetaDataFilterDecoder filtered_mp3(mp3); // Decoder which removes metadata
 ```
+This is particularly useful with the AudioPlayer class.
