@@ -4,6 +4,8 @@ It is quite easy to build some simple interactive audio: In the next example I w
 
 You could write your own button control, but to make things easy and concise, I have added the [AudioActions](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_actions.html) class that can detect pin status changes and act on them. 
 
+From a functionality point of view, the critical thing here is that the input is __debounced__, so if you don't use my AudioActions you need to implement this yourself or use another external debouncing library.
+
 ## The Objects
 We define the global objects.
 
