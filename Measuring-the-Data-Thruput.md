@@ -50,7 +50,7 @@ For MP3 this is much more difficult, but an easy approach (that works for all ca
 #include "AudioTools.h"
 #include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 
-const int chipSelect=PIN_AUDIO_KIT_SD_CARD_CS;
+const int chipSelect = 15;
 I2SStream i2s; // final output of decoded stream
 MP3DecoderHelix mp3; // decoder
 EncodedAudioStream decoder(&i2s, &mp3); // Decoding stream
