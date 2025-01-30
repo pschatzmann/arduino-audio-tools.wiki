@@ -135,7 +135,7 @@ void loop(){
 
 ## Metadata and Decoders
 Usually the mp3 decoder will be able to ignore non audio data automatically. If the metadata is just too large however this might fail. 
-For this case you can use the MetaDataFilter class to remove the disturbing metadata.
+For this case you can use the [MetaDataFilter](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_meta_data_filter.html) class to remove the disturbing metadata.
 Just build a chain like this:
 
 ```C++
@@ -148,4 +148,6 @@ EncodedAudioStream decoder(i2s, mp3);    // Decoding stream
 MetaDataFilter filter(decoder);          // remove metadata
 ```
 and copy the audio data to the filter.
+
+Alternatively you can use a [MetaDataFilterDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_meta_data_filter_decoder.html)!
 
