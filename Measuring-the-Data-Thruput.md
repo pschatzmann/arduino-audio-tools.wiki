@@ -62,7 +62,7 @@ void setup(){
   Serial.begin(115200);
   AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);  
 
-  // setup audiokit before SD!
+  // setup i2s!
   i2s.begin(defaultConfig(TX_MODE));
 
   // setup file
