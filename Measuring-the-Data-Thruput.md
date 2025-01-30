@@ -17,10 +17,11 @@ AudioInfo info(44100, 2, 16)
 MeasuringStream io(10, Serial);
 
 void setup() {
-  out.begin(info);
+  io.begin(info);
 }
 
 ```
+Just write or copy the data to io!
 
 ### In a Processing Chain (on the Output Side)
 
