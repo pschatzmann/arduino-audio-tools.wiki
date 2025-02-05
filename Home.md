@@ -50,3 +50,10 @@
   - [Supported Scenarios](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Scenarios)
   - [Supported Microcontrollers](https://github.com/pschatzmann/arduino-audio-tools/wiki/Supported-Architectures)
   - [Project Status](https://github.com/pschatzmann/arduino-audio-tools/wiki/Project-Status)
+
+### Star History
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=pschatzmann/arduino-audio-tools&type=Date)](https://star-history.com/#pschatzmann/arduino-audio-tools&Date)
+
