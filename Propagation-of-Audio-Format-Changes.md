@@ -38,7 +38,6 @@ void setup(){
 
   // make sure that i2s is updated
   pcm_source.addNotifyAudioChange(out);
-  // copier.setSynchAudioInfo(true);  // alternative way
 
   // setup pcm_source
   pcm_source.begin();
@@ -49,3 +48,12 @@ void loop(){
 }
 
 ```
+
+### Copy
+
+As mentioned above, the automatic notification chain is broken between the copy source and copy destination. Instead of building the chain via addNotifyAudioChange you can ask the copier to synchronize the format from the source to the destination by calling 
+
+```C++
+  copier.setSynchAudioInfo(true);  // alternative way
+```
+
