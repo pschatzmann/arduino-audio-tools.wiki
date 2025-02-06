@@ -51,7 +51,7 @@ void loop(){
 
 ### Copy
 
-As mentioned above, the automatic notification chain is broken between the copy source and copy destination. Instead of building the chain via addNotifyAudioChange you can ask the copier to synchronize the format from the source to the destination by calling 
+As mentioned above, the automatic notification chain is broken between the copy source and copy destination. Instead of building the chain via ```addNotifyAudioChange()``` as described above you can ask the copier to synchronize the format from the source to the destination by calling 
 
 ```C++
   copier.setSynchAudioInfo(true);  // alternative way
