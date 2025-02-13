@@ -54,6 +54,12 @@ cfg.window_function = new BufferedWindow(new Hamming());
 // not buffered
 cfg.window_function = new Hamming();
 ```
+## Channels
+FFT can only be executed on one channel. If you provide autio with multiple channels you need to indicate which channel should be used to analyse the data.
+
+```C++
+cfg.channel_used = 0;
+```
 
 ## Other FFT Implementation
 
