@@ -1,3 +1,4 @@
+With this library you have usually many ways to provide the same functionality.
 This chapter gives a short overview of the alternatives how you can multiple files (or streams) in a defined sequence:
 
 ### Define file names in an Array
