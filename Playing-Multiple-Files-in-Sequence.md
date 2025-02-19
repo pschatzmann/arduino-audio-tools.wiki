@@ -1,7 +1,7 @@
 With this library you have usually many ways to provide the same functionality.
 This chapter gives a short overview of the alternatives how you can multiple files (or streams) in a defined sequence:
 
-### Define file names in an Array
+### Define File Names in an Array
 
 You can just store the file names in an array and play them one after the other:
 
@@ -65,7 +65,7 @@ We just manage the fileIdx variable to select the file to be played next.
 
 ### Play Concatenated Files
 
-If you use an audio format that can be concatenated (e.g. aac or mp3) you can use a CatStream to concatenate them. If you use a WAV file, you need to make sure that all have the same format and you need to set the initial file position past the header (e.g. with file.seek(44)); except for the first file.
+If you use an audio format that can be concatenated (e.g. aac or mp3) you can use a [CatStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_cat_stream.html) to concatenate them. If you use a WAV file, you need to make sure that all have the same format and you need to set the initial file position past the header (e.g. with file.seek(44)); except for the first file.
 
 ```C++
 #include <SPI.h>
