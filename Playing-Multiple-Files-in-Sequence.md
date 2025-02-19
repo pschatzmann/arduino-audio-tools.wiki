@@ -121,6 +121,8 @@ If you select an index based AudioSource, you can define (or edit) the index fil
 - [AudioSourceIdxSDFAT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_idx_s_d_f_a_t.html): SDFAT library with index file
 - [AudioSourceIdxSDMMC](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_idx_s_d_m_m_c.html): SDMMC library with index file 
 
+Further information can be found in the [AudioPlayer Wiki](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class).
+
 ### AudioPlayer with your custom Callback AudioSource
 
 You can just implement an [AudioSourceCallback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) that returns the files (or streams) in your desired sequence:
