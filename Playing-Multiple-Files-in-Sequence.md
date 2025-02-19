@@ -61,6 +61,7 @@ void loop() {
 }
 
 ```
+We just manage the fileIdx variable to select the file to be played next.
 
 ### Play Concatenated Files
 
