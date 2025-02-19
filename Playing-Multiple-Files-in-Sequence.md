@@ -125,7 +125,7 @@ If you select an index based AudioSource, you can define (or edit) the index fil
 
 ### AudioPlayer with your custom Callback AudioSource
 
-You can just implement an AudioSourceCallback that returns the files (or streams) in your desired sequence:
+You can just implement an [AudioSourceCallback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) that returns the files (or streams) in your desired sequence:
 
 ```C++
 #include "Arduino.h"
