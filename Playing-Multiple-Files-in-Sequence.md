@@ -65,7 +65,7 @@ We just manage the fileIdx variable to select the file to be played next.
 
 ### Play Concatenated Files
 
-If you use an audio format that can be concatenated (e.g. aac or mp3) you can use a CatStream to concatenate them.
+If you use an audio format that can be concatenated (e.g. aac or mp3) you can use a CatStream to concatenate them. If you use a WAV file, you need to make sure that all have the same format and you need to set the initial file position past the header (e.g. with file.seek(44)); except for the first file.
 
 ```C++
 #include <SPI.h>
