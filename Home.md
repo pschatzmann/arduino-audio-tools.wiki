@@ -36,11 +36,11 @@
   - [Measuring the Data Thruput and Estimating Times](https://github.com/pschatzmann/arduino-audio-tools/wiki/Measuring-the-Data-Thruput)
 ### Advanced Topics
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
+  - [Playing Multiple Files in Sequence](https://github.com/pschatzmann/arduino-audio-tools/wiki/Playing-Multiple-Files-in-Sequence)
   - [Vector, Allocators & PSRAM](https://github.com/pschatzmann/arduino-audio-tools/wiki/Vector,-Allocators-&-PSRAM)
   - [Writing your Custom Input&Output Class
 ](https://github.com/pschatzmann/arduino-audio-tools/wiki/Writing-your-Custom-Input&Output-Class)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
-  - [Playing Multiple Files in Sequence]/(
   - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
   - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
 ### Supported Architectures
