@@ -40,6 +40,7 @@
   - [Writing your Custom Input&Output Class
 ](https://github.com/pschatzmann/arduino-audio-tools/wiki/Writing-your-Custom-Input&Output-Class)
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
+  - [Playing Multiple Files in Sequence]/(
   - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
   - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
 ### Supported Architectures
