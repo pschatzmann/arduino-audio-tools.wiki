@@ -10,7 +10,6 @@ You can just store the file names in an array and play them one after the other:
 #include <SD.h>
 #include "AudioTools.h"
 #include "AudioTools/AudioCodecs/CodecAACHelix.h"
-#include "AudioTools/AudioLibs/AudioBoardStream.h"
 
 // files from https://filesamples.com/formats/aac
 const char* filesNames[] = {
@@ -23,7 +22,7 @@ const char* filesNames[] = {
 int fileIdx = 0; 
 
 const int chipSelect = PIN_AUDIO_KIT_SD_CARD_CS;
-AudioBoardStream i2s(AudioKitEs8388V1);                                         // final output of decoded stream
+I2SStream i2s;                                            // final output of decoded stream
 EncodedAudioStream decoder(&i2s, new AACDecoderHelix());  // Decoding stream
 File audioFile;
 StreamCopy copier(decoder, audioFile);
@@ -72,10 +71,9 @@ If you use an audio format that can be concatenated (e.g. aac or mp3) you can us
 #include <SD.h>
 #include "AudioTools.h"
 #include "AudioTools/AudioCodecs/CodecAACHelix.h"
-#include "AudioTools/AudioLibs/AudioBoardStream.h"
 
 const int chipSelect = PIN_AUDIO_KIT_SD_CARD_CS;
-AudioBoardStream i2s(AudioKitEs8388V1);                                         // final output of decoded stream
+I2SStream i2s;                                            // final output of decoded stream
 EncodedAudioStream decoder(&i2s, new AACDecoderHelix());  // Decoding stream
 File file[4];
 CatStream cat;
