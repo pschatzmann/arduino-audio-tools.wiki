@@ -137,6 +137,53 @@ I created some [test cases](https://github.com/pschatzmann/arduino-audio-tools/t
 
 Please note, that the performance of the different libraries dependes on the sample size. AudioRealFFT seems to perform better, with bigger values!
 
+## Inverse FFT
+
+The inverse FFT is generating audio samples in the time domain from the spektrum information. This functionality is executed automatically when we read the data from the fft source: The spektrum information can be set in the callback.
+
+Here is an example that generates a tone across the full spektrum:
+
+```C++
+
+#include "AudioTools.h"
+#include "AudioTools/AudioLibs/AudioRealFFT.h" // using RealFFT
+
+AudioInfo info(44100, 2, 16);
+AudioRealFFT afft; // or AudioKissFFT
+//CsvOutput<int16_t> out(Serial);
+I2SStream out;
+StreamCopy copier(out, afft);
+int bin_idx = 0;
+
+// privide fft data
+void fftFillData(AudioFFTBase &fft) {
+  fft.clearBins();
+  FFTBin bin{1.0f,1.0f};
+  fft.setBin(bin_idx, bin);
+
+  // restart from first bin
+  if (++bin_idx>=fft.size()) bin_idx = 0;
+}
+
+void setup() {
+  AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Warning);
+
+  // Setup FFT
+  auto tcfg = afft.defaultConfig(RX_MODE);
+  tcfg.copyFrom(info);
+  tcfg.length = 1024;
+  tcfg.callback = fftFillData;
+  afft.begin(tcfg);
+
+  // setup output
+  auto ocfg = out.defaultConfig(TX_MODE);
+  ocfg.copyFrom(info);
+  out.begin(ocfg);
+}
+
+void loop() { copier.copy(); }
+```
+
 ## Further Information
 
 - see https://github.com/pschatzmann/arduino-audio-tools/discussions/428
