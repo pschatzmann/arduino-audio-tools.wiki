@@ -141,6 +141,8 @@ Please note, that the performance of the different libraries dependes on the sam
 
 The inverse FFT is generating audio samples in the time domain from the spektrum information. This functionality is executed automatically when we read the data from the fft source: The spektrum information can be set in the callback.
 
+This implementation also supports a stride and a window function: the samples are combined using the overlap add method.
+
 Here is an example that generates a tone across the full spektrum:
 
 ```C++
