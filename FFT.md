@@ -185,6 +185,7 @@ void setup() {
 
 void loop() { copier.copy(); }
 ```
+We just copy the data from the fft source to the i2s sink: the fftFillData() callback is just setting the bin that represents the frequency. At each call the bin (and frequency) is increased.   
 
 ## Further Information
 
