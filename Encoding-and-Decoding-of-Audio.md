@@ -114,6 +114,57 @@ void loop(){
 The above stream is implementing the following flow: _mp3 MemoryStream -copy-> EncodedAudioStream -> I2SStream_
 This method is used by __most codecs__.
 
+## The MultiDecoder
+
+I have added the [MultiDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_decoder.html#details) class to support the decoding of multiple data formats. The actual decoder is only opened when it has been selected. The relevant decoder is determined dynamically at the first write from the __determined mime type__. You can add your own custom mime type determination logic.
+
+
+```C++
+#include "AudioTools.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
+#include "AudioTools/AudioCodecs/CodecAACHelix.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
+
+URLStream url("ssid","password");
+AudioBoardStream i2s(AudioKitEs8388V1);
+MultiDecoder multi;
+MP3DecoderHelix mp3;
+AACDecoderHelix aac;
+WAVDecoder wav;
+EncodedAudioStream dec(&i2s, &multi); // Decoding stream
+StreamCopy copier(dec, url); // copy url to decoder
+
+
+void setup(){
+  Serial.begin(115200);
+  AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);  
+
+  multi.addDecoder(mp3, "audio/mpeg");
+  multi.addDecoder(aac, "audio/aac");
+  multi.addDecoder(wav, "audio/vnd.wave");
+
+  // setup i2s
+  auto config = i2s.defaultConfig(TX_MODE);
+  // you could define e.g your pins and change other settings
+  //config.pin_ws = 10;
+  //config.pin_bck = 11;
+  //config.pin_data = 12;
+  //config.mode = I2S_STD_FORMAT;
+  i2s.begin(config);
+
+  // setup I2S based on sampling rate provided by decoder
+  dec.begin();
+
+// mp3 radio
+  url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128","audio/mpeg");
+
+}
+
+void loop(){
+  copier.copy();
+}
+```
+
 ## Decoding on the Input Side
 
 You can also decode on the input side, which is less efficient, but sometimes more convenient.
