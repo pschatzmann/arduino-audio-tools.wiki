@@ -118,7 +118,7 @@ This method is used by __most codecs__.
 
 I have added the [MultiDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_decoder.html) class to support the decoding of multiple data formats. The actual decoder is only opened when it has been selected. The relevant decoder is determined dynamically at the first write from the __determined mime type__. You can add your own custom mime type determination logic.
 
-When you change the format you need to call end() on the EncodedAudioStream, to let the decoder know that it needs to determine a new format.
+When you change the data source to provide a new format you need to call end() on the EncodedAudioStream, to let the decoder know that it needs to determine a new format.
 
 
 ```C++
