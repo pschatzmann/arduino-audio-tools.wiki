@@ -139,6 +139,7 @@ void setup(){
   Serial.begin(115200);
   AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);  
 
+  // rigister supported codecs with their mime type
   multi.addDecoder(mp3, "audio/mpeg");
   multi.addDecoder(aac, "audio/aac");
   multi.addDecoder(wav, "audio/vnd.wave");
