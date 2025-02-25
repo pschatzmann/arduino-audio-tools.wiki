@@ -126,7 +126,7 @@ I have added the [MultiDecoder](https://pschatzmann.github.io/arduino-audio-tool
 #include "AudioTools/AudioLibs/AudioBoardStream.h"
 
 URLStream url("ssid","password");
-AudioBoardStream i2s(AudioKitEs8388V1);
+I2SStream i2s;
 MultiDecoder multi;
 MP3DecoderHelix mp3;
 AACDecoderHelix aac;
