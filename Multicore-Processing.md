@@ -27,7 +27,7 @@ If you use an ESP32, it is much more efficient to use a FreeRTOS StreamBuffer. J
 
 ```C++
 #include "AudioTools.h"
-#include "AudioTools/Concurrency/All.h"
+#include "AudioTools/Concurrency/RTOS.h"
 
 BufferRTOS<int16_t> buffer(2048, 512);
 ```
