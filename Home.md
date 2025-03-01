@@ -21,7 +21,7 @@
 ### Transforming Audio Data
   - [Volume Control and Panning](https://github.com/pschatzmann/arduino-audio-tools/wiki/Volume-Control)
   - [Equilizer](https://github.com/pschatzmann/arduino-audio-tools/wiki/Equilizer)
-  - [Codecs: Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
+  - [__Codecs__: Encoding and Decoding of Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio)
   - [Resampling](https://github.com/pschatzmann/arduino-audio-tools/wiki/Resampling)
   - [Converting the Format](https://github.com/pschatzmann/arduino-audio-tools/wiki/Converting-the-Data-Format)
   - [Propagation of Audio Format Changes](https://github.com/pschatzmann/arduino-audio-tools/wiki/Propagation-of-Audio-Format-Changes)
