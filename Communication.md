@@ -40,4 +40,20 @@ I am currently providing examples for:
 - [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
 - [ESP-NOW](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
 
+### HTTP Client
+
+The following classes can be used as HTTP Client and implement the [AbstractURLStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_abstract_u_r_l_stream.html) API.
+
+- URLStream: Supports HTTP GET, POST, PUT and DELETE
+- ICYStream: Supports the ICY protocol
+- URLStreamBuffered: Using buffer that is filled by a task
+- ICYStreamBuffered: Using buffer that is filled by a task
+
+The above classes are dependent on the Arduino Networking API. I thought that it would be cool to have this functionality also working for the ESP32 outside of Arduino. The following implementations just depend on the IDF:
+
+- URLStreamESP32
+- ICYStreamESP32
+- URLStreamBufferedESP32
+- ICYStreamBufferedESP32
+
 Further information can be found in my [blogs](https://www.pschatzmann.ch/home/tag/communications/)...
