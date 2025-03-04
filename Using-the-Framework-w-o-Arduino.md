@@ -89,6 +89,7 @@ idf_component_register(SRCS ${app_sources})
 add_compile_definitions(-DESP32_CMAKE )
 
 ```
+- Change the file can be found in the __src directory__! 
 - Make sure that you check out this project to the components directory or define the location of the library with include_directories 
 - use -DESP32_CMAKE (which adds a costom implementation of the used Arduino functionality)
 - make sure that all necessary pins and constants are defined e.g. with add_compile_definitions
