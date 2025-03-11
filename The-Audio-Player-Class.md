@@ -32,6 +32,7 @@ If you select an index file based implementation, the system creates an index fi
 
 For the other platforms (e.g. RP2040) I concentrated to have the SDFAT based implementation working. Please feel free to extend the support of the other implementations to other processors as well and help the project by submitting a pull request.
 
+
 ## Precondition for Using File Based Audio Sources
 
 Before using this functionality, make sure that your SD or file implementation is working properly! You can find plenty of resources on the internet to learn how to create, open and read files...
