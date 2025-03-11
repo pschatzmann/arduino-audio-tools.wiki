@@ -32,6 +32,10 @@ If you select an index file based implementation, the system creates an index fi
 
 For the other platforms (e.g. RP2040) I concentrated to have the SDFAT based implementation working. Please feel free to extend the support of the other implementations to other processors as well and help the project by submitting a pull request.
 
+## Espressif IDF Virtual File System
+In the IDF we can use the POSIX C file operations to access the files. The Virtual File System is making different file systems available under different directory names. I am providing the necessary wrapper classes to manage this functionality:
+
+- [AudioSourceVFS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_v_f_s.html)
 
 ## Precondition for Using File Based Audio Sources
 
