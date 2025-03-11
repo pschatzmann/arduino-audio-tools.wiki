@@ -170,7 +170,7 @@ void loop(){
 Please note:
 - The distingtion between mp3 and aac is difficult and can't be 100% reliable. Files are more reliable because mp3 usually starts with some metadata.
 - You can provide the URLStream in the constructor of the MultiDecoder, so that the system can look up the mime type from the http response.
-
+- The [MimeDetector](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mime_detector.html) contains different alternatives predefined implementations that you can use when you register a decoder.
 
 
 ## Decoding on the Input Side
