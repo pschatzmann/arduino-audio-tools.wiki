@@ -56,6 +56,7 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 - [A Simple Callback Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-callback-i2s)
 - [A Simple SdFat Audio Player with Output to Bluetooth Speaker](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp/player-sdfat-a2dp)
 
-
+# Further Reading
+- See also [Playing Multiple Files in Sequence](https://github.com/pschatzmann/arduino-audio-tools/wiki/Playing-Multiple-Files-in-Sequence)
 
 
