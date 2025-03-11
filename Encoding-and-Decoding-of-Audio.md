@@ -167,6 +167,11 @@ void loop(){
   copier.copy();
 }
 ```
+Please note:
+- The distingtion between mp3 and aac is difficult and can't be 100% reliable. Files are more reliable because mp3 usually starts with some metadata.
+- You can provide the URLStream in the constructor of the MultiDecoder, so that the system can look up the mime type from the http response.
+
+
 
 ## Decoding on the Input Side
 
