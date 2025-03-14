@@ -15,7 +15,7 @@ This is the recommended way and the propagation of changes of the AudioInfo shou
 
 SineWaveGenerator<int32_t> sine_wave;                   // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int32_t> in_stream(sine_wave);     // Stream generated from sine wave
-CsvStream<int16_t> out(Serial);                         // Output to Serial
+CsvOutput<int16_t> out(Serial);                         // Output to Serial
 AudioInfo from(44100, 2, 32);                                           
 AudioInfo to(44100, 2, 16);                                           
 FormatConverterStream conv(out);
@@ -45,7 +45,7 @@ Conversion on the input side is less efficient and needs more memory, but someti
 
 SineWaveGenerator<int32_t> sine_wave;                   // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int32_t> in_stream(sine_wave);     // Stream generated from sine wave
-CsvStream<int16_t> out(Serial);                         // Output to Serial
+CsvOutput<int16_t> out(Serial);                         // Output to Serial
 AudioInfo from(44100, 2, 32);                                           
 AudioInfo to(44100, 2, 16);                                           
 FormatConverterStream conv(in_stream);                  // Define input 
