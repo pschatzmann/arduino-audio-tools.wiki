@@ -16,7 +16,7 @@ AudioInfo info(44100,2,16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> sound(sineWave);             // Stream generated from sine wave
 ResampleStream resample(sound);
-CsvStream<int16_t> out(Serial); 
+CsvOutput<int16_t> out(Serial); 
 StreamCopy copier(out, resample);                        // copies sound to out
 
 // Arduino Setup
@@ -56,7 +56,7 @@ We can achieve the same result on the output side: We wrap the target output str
 AudioInfo info(44100,2,16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);             // Stream generated from sine wave
-CsvStream<int16_t> out(Serial); 
+CsvOutput<int16_t> out(Serial); 
 ResampleStream resample(out);
 StreamCopy copier(resample, in);                        // copies sound to out
 
