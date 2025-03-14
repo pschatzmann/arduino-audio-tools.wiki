@@ -78,7 +78,7 @@ void setup(void) {
 ```
 - Instead of calling sineWave.begin(info, N_B4); you could also call sineWave.setFrequency(N_B4); Please note that N_B4 is the frequency of note B4 which is 493.88f; so instead of N_B4 you could directly give the value 493.88.
 - SineGenerator is just one of [many other implementations](https://pschatzmann.github.io/arduino-audio-tools/group__generator.html). Try to replace it with some noise generator: Did you know about the [different colors of noise](https://nbviewer.org/urls/pschatzmann.github.io/Resources/jupyter/JupyterNoise.ipynb) ?
-- Try to replace the CsvStream with another [Audio Sink](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_print.html) class.
+- Try to replace the CsvOutput with another [Audio Sink](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_print.html) class.
 
 
 ### Copy
@@ -109,7 +109,7 @@ And last but not least the copier.copy() __returns the number of bytes__ that we
 ## Additional Processing in the Loop 
 
 The current proposed loop is quite lean and only contains a copy call.
-It is critical that the audio data is provided fast enough! Adding bigger delays can cause that the Audio Sink is running out of data. This is not critical in the CsvStream example above, but if you output e.g. to I2S any buffer underflow will be audible!
+It is critical that the audio data is provided fast enough! Adding bigger delays can cause that the Audio Sink is running out of data. This is not critical in the CsvOutput example above, but if you output e.g. to I2S any buffer underflow will be audible!
 
 Therefore consider the following for you logic in the loop:
 
@@ -160,7 +160,7 @@ You can easily change the signal by chaining [transformation stream classes](htt
 AudioInfo info(44100,2,16);
 SineWaveGenerator<int16_t> sineWave(32000);                // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in(sineWave);                // Stream generated from sine wave
-CsvStream<int16_t> csv(Serial); 
+CsvOutput<int16_t> csv(Serial); 
 VolumeStream volume(csv);
 StreamCopy copier(volume, in);                             
 
@@ -189,7 +189,7 @@ void loop() {
   copier.copy();
 }
 ```
-In the example above we copy the audio data to the volume control, which forwards the output to the CsvStream after adjusting the volume (=amplitude) of the signal.
+In the example above we copy the audio data to the volume control, which forwards the output to the CsvOutput after adjusting the volume (=amplitude) of the signal.
 
 ## Building an Internet Radio
 
