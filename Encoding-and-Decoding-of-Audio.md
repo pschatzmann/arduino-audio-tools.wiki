@@ -204,7 +204,7 @@ void loop(){
 }
 
 ```
-- Please note that the read functionality is implemented by calling the write functionality of the decoder and storing the result in a queue, so that it can be provided when readBytes() is called.
+- Please note that the read functionality is implemented by reading the data from the indicated source and calling the write functionality on the decoder to store the result in a queue. Calling readBytes() is then providing the data from this queue.
 - The MP3 decoder provides the result as big arrays (e.g. 4608 bytes). The default decoding queue might not be big enough to store this result, so you might need to specify the queue size. You can do this by setting it to a fixed size by calling dec.resizeReadResultQueue(1024 * 10);
 .
 
