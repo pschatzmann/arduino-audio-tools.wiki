@@ -204,7 +204,8 @@ void loop(){
 }
 
 ```
-The MP3 decoder provides the result as big arrays (e.g. 4608 bytes). The default decoding queue might not be big enough to store this result, so you might need to define the queue size as factor of the copy size (which is 1024 bytes by default). In the example above we set up a queue of 5k bytes.
+The MP3 decoder provides the result as big arrays (e.g. 4608 bytes). The default decoding queue might not be big enough to store this result, so you might need to define the queue size as factor of the copy size (which is 1024 bytes by default). You can e.g to this by calling dec.transformationReader().resizeResultQueue(1024 * 10);
+.
 
 Because of this complexity I do not recommend this functionality for beginners!
 
