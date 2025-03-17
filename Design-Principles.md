@@ -15,4 +15,4 @@ This project is guided by the following goals:
   - __Avoid__ any other __Arduino__ or C++ __data structures__ that might not be available in all platforms (e.g. Arduino String, c++ string)
   - Use the AudioConfig.h to define global parameters and platform specific differences
 - Support __cmake__ so that software can be built on the desktop and other platforms
-- __RAII__ the objects should usually clean up themselves w/o the need to call end() when they leave the scope. This has not been rigorously tested with all the classes, so let me now if you find a bug.
+- This library uses __RAII__: the objects should usually clean up themselves w/o the need to call end() when they leave the scope. This has not been rigorously tested with all the classes, so let me now if you find a bug.
