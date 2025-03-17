@@ -207,7 +207,7 @@ void loop(){
 The MP3 decoder provides the result as big arrays (e.g. 4608 bytes). The default decoding queue might not be big enough to store this result, so you might need to specify the queue size. You can do this by setting it to a fixed size by calling dec.resizeReadResultQueue(1024 * 10);
 .
 
-Because of this complexity I do not recommend this functionality for beginners!
+Because of this complexity I do not recommend this functionality for beginners and only use it if you have a good understanding of the result sizes provided by the involved functionality.
 
 ## Streaming Decoding
 
