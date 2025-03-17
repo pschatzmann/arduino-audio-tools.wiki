@@ -195,7 +195,7 @@ void setup(){
 
   i2s.begin();
   dec.addNotifyAudioChange(i2s);
-//dec.transformationReader().setResultQueueFactor(5);
+//dec.transformationReader().resizeResultQueue(1024 * 10);
   dec.begin();
 }
 
