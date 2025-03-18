@@ -25,7 +25,6 @@ Library  | Class           | Include                     | Function     | Format
 -| [WavIMADecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_wav_i_m_a_decoder.html) | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
 -| [DecoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_base64.html) | AudioCodecs/CodecBase64.h | Decoding | Base64 | 
 -| [ADTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_d_t_s_decoder.html) | AudioCodecs/CodecADTS.h   |  Decoding| ADTS | Audio
--| [MTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder.html) | AudioCodecs/CodecMTS.h   |  Decoding| MPEG-TS (MTS)| Audio
 -| [EncoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoder_base64.html) | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | 
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | [MP3DecoderHelix](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_helix.html) | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | [MP3DecoderMAD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_m_a_d.html)   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
@@ -79,6 +78,7 @@ Library  | Class           | Include                     | Function     | Format
 -| [BinaryContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_encoder.html) | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
 -| [BinaryContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_decoder.html) | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
 -| [AVIDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_v_i_decoder.html) | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
+-| [MTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder.html) | AudioCodecs/CodecMTS.h   |  Decoding| MPEG-TS (MTS)| Audio
 [tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| [MTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder.html) | AudioCodecs/CodecMTS.h | Decoding | video/mp2t MPEG-TS MTS | Audio Video
 ## Installation
 
