@@ -9,7 +9,7 @@ This project is guided by the following goals:
     - AudioTools/[AudioCodecs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioTools/AudioCodecs)
     - AudioTools/[AudioLibs](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioTools/AudioLibs)
     - AudioTools/[Disk](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioTools/Disk)
-- Just adding an #include "AudioTools.h" should not impact the program storage and global variables! 
+- Just adding an #include "AudioTools.h" should not impact the program storage and global variables! To speed up the compile time, you can use #include "AudioToolsConfig.h" instead which does not automatically include any functionality.
 - Separate between __basic API__ (e.g I2SStream) and __platform specific driver classes__:  Platform specific differences are handled in __AudioConfig.h__ where you can configure, activate or deactivate specific functionality.
 - Try to be as platform independent as possible: 
   - If compiled outside of Arduino use our own Stream and Print implementation
