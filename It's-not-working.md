@@ -25,6 +25,8 @@ So if __something is not working__, __take one step back__ and figure out how yo
 You can change the __log level__ to Info or even Debug, to see in detail what the application is doing.
 Sometimes it can also be a bug in the library, that might have been corrected already, so try to use the latest version. Try to proof first that the basic functionality is working w/o my library!
 
+In addition to keep the examples short and consise, I do not perform any error checking. However I strongly advice you to __check the result__ e.g. when calling begin() or copy() and handle the error cases properly.
+
 ## Audio Sink
 To test the output I suggest that you start with a [sine generator that sends the output to the audio sink](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-stream/streams-generator-i2s/streams-generator-i2s.ino). Here you can experiment by
 - changing the audio sink
