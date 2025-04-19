@@ -63,6 +63,7 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 - [VFS test](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/tests/player/test-vfs/test-vfs.ino)
 
 # Further Reading
-- See also [Playing Multiple Files in Sequence](https://github.com/pschatzmann/arduino-audio-tools/wiki/Playing-Multiple-Files-in-Sequence)
+- [Playing Multiple Files in Sequence](https://github.com/pschatzmann/arduino-audio-tools/wiki/Playing-Multiple-Files-in-Sequence)
+- [Remote Control](https://www.pschatzmann.ch/home/2025/04/19/remote-control-for-the-arduino-audiotools-audioplayer/)
 
 
