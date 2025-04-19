@@ -43,7 +43,7 @@ Both the input and output of audio are handled via Arduino streams, so you can p
 
 Please note that the buffer is defined as a pointer to an array of bytes!
 
-__Audio Sources__ have the read related operations implemented and __Audio Sinks__ provide the write related operations.
+__Audio Sources__ have the read related operations implemented and __Audio Sinks__ provide the write related operations. An Audio Stream can implement a Source, a Sink or both!
 
 It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
 
