@@ -43,8 +43,13 @@ Both the input and output of audio are handled via Arduino streams, so you can p
 
 Please note that the buffer is defined as a pointer to an array of bytes!
 
+__Audio Sources__ provide have the read related operations implemented and __Audio Sinks__ provide the write related operations.
+
 It is also important, that the __format__ of the input and output stream are matching. You can determine the default setting of a stream by calling the ```defaultConfig()``` method and you start a stream by calling ```begin()``` passing the configuration as argument.
 
+## Rate Limited vs Unlimited Audio Sources and Sinks
+
+Audio Sinks and Sources can be rate limited which means that they process the data in the specified sample rate. Unlimited Sinks and Sources process the data as fast as possible, but you can limit the processing with a [Throttle](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_throttle.html).
 
 ### Generating a Test Tone
 
@@ -149,6 +154,7 @@ for(int i=0; i<samples_read; i++){
 }
 ```
 is printing all received samples. Accessing data this way however is usually not necessary because there are better ways to process the data, as we will see in the next chapter.
+
 
 ## Changing the Signal
 
