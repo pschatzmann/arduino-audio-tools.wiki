@@ -13,10 +13,10 @@ I can recommend the following codecs for this purpuse:
 
 ## Buffer Overflows/Buffer Underflows
 Please note that some communication methods or protocols do not offer any flow control (e.g. UDP or Serial):
-- If the data source is providing the data at the correct rate (e.g. I2S, Analog) you just need to make sure that this rate is below the capacity of the line.
-- If the data source is not limited to the audio rate (e.g. Files, URL, Serial...) you need to make sure that your receiving side can process the data faster then the sending side to prevent any buffer overflow and lost data. This is a problem when you want to play back the data. You have 2 options to handle this:
-  - Add a Throttle on the sender side to limit the sending speed to the output speed on the receiving side
-  - Use a Protocol that provides flow control (TCP/IP, Serial with CTS/RTS Flow Control) or implement your own Flow Control.  
+- If the data source is providing the data at the __correct rate__ (e.g. I2S, Analog) you just need to make sure that this rate is below the capacity of the line.
+- If the data source is __not limited__ to the audio rate (e.g. Files, URL, Serial...) you need to make sure that your receiving side can process the data faster then the sending side to prevent any buffer overflow and lost data. This is a problem when you want to play back the data. You have two options to handle this:
+  - Add a __Throttle on the sender side__ to limit the sending speed to the output speed on the receiving side
+  - Use a Protocol that provides flow control (TCP/IP, Serial with CTS/RTS) or implement your own __Flow Control__.  
 
 
 ## Network
