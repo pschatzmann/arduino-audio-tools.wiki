@@ -16,7 +16,7 @@ Please note that some communication methods or protocols do not offer any flow c
 - If the data source is providing the data at the __correct rate__ (e.g. I2S, Analog) you only need to make sure that this rate is below the capacity of the line (as described above).
 - If the data source is __not limited__ to the audio rate (e.g. Files, URL, Serial...) you need to make sure that your receiving side can process the data faster then the sending side to prevent any __buffer overflow__ and lost data. This is e.g. a problem when you want to play back the data. You have two options to handle this:
   - Add a __Throttle on the sender side__ to limit the sending speed to the output speed on the receiving side. This is only possible if you deal with PCM data. This is no option if the data has a undefined or variable compression ratio (e.g. MP3).
-  - Use a Protocol that provides flow control (TCP/IP, Serial with CTS/RTS) or implement your own __Flow Control__ to block the sending of data if the receive buffer is full: This prevents lost data from buffer overflows.  
+  - Use a Protocol that provides __flow control__ (TCP/IP, Serial with CTS/RTS) or implement your own flow control logic to block the sending of data if the receive buffer is full: This prevents lost data from buffer overflows.  
 
 
 ## Network
