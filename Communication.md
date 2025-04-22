@@ -11,6 +11,13 @@ I can recommend the following codecs for this purpuse:
 - [lc3](https://github.com/pschatzmann/arduino-liblc3)
 - [aptx](https://github.com/pschatzmann/arduino-libopenaptx)
 
+## Buffer Overflows/Buffer Underflows
+Please note that some communication methods or protocols do not offer any flow control (e.g. UDP or Serial):
+- If the data source is providing the data at the correct rate (e.g. I2S, Analog) you just need to make sure that this rate is below the capacity of the line.
+- If the data source is not limited (e.g. Files, URL...) you need to make sure that your receiving side can process the data faster then the sending side to prevent any buffer overflow and lost data. This is a problem when you want to play back the data. You have 2 options to handle this:
+  - Add a Throttle on the sender side to limit the sending speed to the output speed on the receiving side
+  - Use a Protocol that provides flow control (TCP/IP, Serial with CTS/RTS Flow Control) or implement your own Flow Control.  
+
 
 ## Network
 Networking is considered to be part of the core functionality of this library. In the AudioConfig.h you can define the networking functionality that should be activated
