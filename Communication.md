@@ -1,4 +1,4 @@
-You can transmit audio information over a __wire__ or (e.g. if you have an ESP32) __wirelessly__. It is important that you make sure that the transmitted amount of audio data is below the __transmission capacity__ of the medium (e.g. by limiting the channels, the sample rate or the bits per sample). Otherwise you run into buffer underflows and the playback of audio is breaking up.
+You can transmit audio information over a __wire__ or (e.g. if you have an ESP32) __wirelessly__. It is important that you make sure that the transmitted amount of audio data is below the __transmission capacity__ of the medium (e.g. by limiting the channels, the sample rate or the bits per sample). Otherwise you run into __buffer underflows__ and the playback of audio is breaking up.
 
 For a sample rate of 44100 with 2 channels and 16 bit data you need to be able to transmit faster then 44100 * 2 channels * 2 bytes = 176400 bytes per second. Using a serial communication with a stop bit this gives 176400 * 9 = 1'587'600 bps!  
 
@@ -13,8 +13,8 @@ I can recommend the following codecs for this purpuse:
 
 ## Buffer Overflows/Buffer Underflows
 Please note that some communication methods or protocols do not offer any flow control (e.g. UDP or Serial):
-- If the data source is providing the data at the __correct rate__ (e.g. I2S, Analog) you just need to make sure that this rate is below the capacity of the line.
-- If the data source is __not limited__ to the audio rate (e.g. Files, URL, Serial...) you need to make sure that your receiving side can process the data faster then the sending side to prevent any buffer overflow and lost data. This is a problem when you want to play back the data. You have two options to handle this:
+- If the data source is providing the data at the __correct rate__ (e.g. I2S, Analog) you only need to make sure that this rate is below the capacity of the line (as described above).
+- If the data source is __not limited__ to the audio rate (e.g. Files, URL, Serial...) you need to make sure that your receiving side can process the data faster then the sending side to prevent any __buffer overflow__ and lost data. This is e.g. a problem when you want to play back the data. You have two options to handle this:
   - Add a __Throttle on the sender side__ to limit the sending speed to the output speed on the receiving side
   - Use a Protocol that provides flow control (TCP/IP, Serial with CTS/RTS) or implement your own __Flow Control__ to block the sending of data if the receive buffer is full: This prevents lost data from buffer overflows.  
 
