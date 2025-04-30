@@ -5,7 +5,7 @@ If you want to edit your audio file, I suggest to use a proper tool like [Audaci
 
 You can convert the original file to a c file with the __xxd__ tool. 
 
-e.g. with "xxd -i file_example_WAV_1MG.raw file_example_WAV_1MG.c"
+e.g. with "xxd -i file_example_WAV_1MG.raw file_example_WAV_1MG.h"
 
 After you generated the file you need to add the const qualifier to the generated array definition. E.g 
 ```C++
