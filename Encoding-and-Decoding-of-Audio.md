@@ -259,8 +259,7 @@ Here is the related Arduino sketch:
 #include "AudioTools.h"
 #include "SdFat.h"
 
-uint16_t sample_rate = 44100;
-uint8_t channels = 2;                                             // The stream will have 2 channels 
+AudioInfo info(44100, 2, 16);                                          // The stream will have 2 channels 
 WhiteNoiseGenerator<int16_t> noise(32000);                             // subclass of SoundGenerator with max amplitude of 32000
 GeneratedSoundStream<int16_t> in_stream(noise);                   // Stream generated from sine wave
 SdFat SD;
@@ -274,14 +273,14 @@ void setup(){
   AudioLogger::instance().begin(Serial, AudioLogger::Info);  
 
   auto cfg = noise.defaultConfig();
-  cfg.sample_rate = sample_rate;
-  cfg.channels = channels;
-  cfg.bits_per_sample = 16;
-  noise.begin(cfg);
+  cfg.copyFrom(info);
+  noise.begin(info);
+
   in_stream.begin();
 
   // we need to provide the audio information to the encoder
-  out_stream.begin(cfg);
+  
+  out_stream.begin(info);
   // open the output file
   SD.begin(SdSpiConfig(PIN_CS, DEDICATED_SPI, SD_SCK_MHZ(2)));
   audioFile = SD.open("/test/002.wav", O_WRITE | O_CREAT);
