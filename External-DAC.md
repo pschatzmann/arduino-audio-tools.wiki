@@ -104,7 +104,7 @@ This DAC is very easy to use: Just connect the 3 I2S pins and the power and ever
 
 DAC  |	ESP32         |  RP2040
 -----|----------------|------------
-SCK* |	GND           |  GND
+SCK* |	GND / MCK     |  GND / MCK
 BCK  |	BCK (GPIO14)  |  GPIO26
 DIN  |	OUT (GPIO22)  |  GPIO28
 LCK  |	WS (GPIO15)   |  GPIO27
