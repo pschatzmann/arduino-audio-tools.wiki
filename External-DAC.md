@@ -101,7 +101,7 @@ This DAC is very easy to use: Just connect the 3 I2S pins and the power and ever
 
 DAC  |	ESP32         |  RP2040
 -----|----------------|------------
-SCK  |	GND           |  GND
+SCK* |	GND           |  GND
 BCK  |	BCK (GPIO14)  |  GPIO26
 DIN  |	OUT (GPIO22)  |  GPIO28
 LCK  |	WS (GPIO15)   |  GPIO27
@@ -116,6 +116,8 @@ Solder Bridges:
 - H4L: FMT - Audio format selection : I2S (Low) / Left justified (High)
 
 Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try connect the solder bridges FLT:Low, DEMP: Low, XSMT: High, FMT: Low (or add some additional connections to these pins)
+
+*SCK: The technical sheet describes that this should be connected to low if you do not provide an external master clock signal. If this is not working try to leave it floating or pull it high.
 
 ### ES9018k2m
 
