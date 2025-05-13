@@ -117,7 +117,7 @@ Solder Bridges:
 
 Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try connect the solder bridges FLT:Low, DEMP: Low, XSMT: High, FMT: Low (or add some additional connections to these pins)
 
-*SCK: The technical sheet describes that this should be connected to low if you do not provide an external master clock signal. If this is not working try to leave it floating or pull it high.
+*SCK: Master Clock: The technical sheet describes that this should be connected to low if you do not provide an external master clock signal. If this is not working try to leave it floating or pull it high.
 
 ### ES9018k2m
 
