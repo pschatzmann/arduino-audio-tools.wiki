@@ -80,7 +80,7 @@ Library  | Class           | Include                     | Function     | Format
 -| [BinaryContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_decoder.html) | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
 -| [AVIDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_v_i_decoder.html) | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
 -| [MTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder.html) | AudioCodecs/CodecMTS.h   |  Decoding| MPEG-TS (MTS)| Audio
-[tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| [MTSDecoderDemux](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder_t_s_demux.html) | AudioCodecs/CodecMTS.h | Decoding | video/mp2t MPEG-TS MTS | Audio Video
+[tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| [MTSDecoderDemux](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder_t_s_demux.html) | AudioCodecs/CodecMTSDemux.h | Decoding | video/mp2t MPEG-TS MTS | Audio Video
 ## Installation
 
 If you want to use a codec, do not forget that you need to __install the related library__!
