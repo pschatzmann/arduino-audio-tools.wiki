@@ -70,6 +70,7 @@ Library  | Class           | Include                     | Function     | Format
 [codec2](https://github.com/pschatzmann/arduino-codec2) | [Codec2Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_codec2_encoder.html) | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
 
 ## Container
+An audio container, also known as a container format, is a file format that encapsulates audio data, along with metadata and other information.
 
 Library  | Class           | Include                     | Function     | Format | Application |
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
