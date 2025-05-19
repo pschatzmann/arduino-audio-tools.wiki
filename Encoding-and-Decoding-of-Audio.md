@@ -70,8 +70,8 @@ Library  | Class           | Include                     | Function     | Format
 [codec2](https://github.com/pschatzmann/arduino-codec2) | [Codec2Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_codec2_encoder.html) | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
 [amr](https://github.com/pschatzmann/codec-amr) | [AMRNBEncoder]() | AudioCodecs/CodecAMRNB.h | Encoding | amr nb | Speech 
 [amr](https://github.com/pschatzmann/codec-amr) | [AMRNBDecoder]() | AudioCodecs/CodecAMRNB.h | Decoding | amr nb | Speech 
-[amr](https://github.com/pschatzmann/codec-amr) | [AMRWBEncoder]() | AudioCodecs/CodecAMRWB.h | Encoding | amr nb | Speech 
-[amr](https://github.com/pschatzmann/codec-amr) | [AMRWBDecoder]() | AudioCodecs/CodecAMRWB.h | Decoding | amr nb | Speech 
+[amr](https://github.com/pschatzmann/codec-amr) | [AMRWBEncoder]() | AudioCodecs/CodecAMRWB.h | Encoding | amr wb | Speech 
+[amr](https://github.com/pschatzmann/codec-amr) | [AMRWBDecoder]() | AudioCodecs/CodecAMRWB.h | Decoding | amr wb | Speech 
 
 
 ## Container
