@@ -68,6 +68,11 @@ Library  | Class           | Include                     | Function     | Format
 [libg7xx](https://github.com/pschatzmann/arduino-libg7xx) | [G723_40Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_g723__40_encoder.html) | AudioCodecs/CodecG7xx.h | Encoding | G.723 | Speech 
 [codec2](https://github.com/pschatzmann/arduino-codec2) | [Codec2Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_codec2_decoder.html) | AudioCodecs/CodecCodec2.h | Decoding | Codec2 | Speech 
 [codec2](https://github.com/pschatzmann/arduino-codec2) | [Codec2Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_codec2_encoder.html) | AudioCodecs/CodecCodec2.h | Encoding | Codec2 | Speech 
+[amr](https://github.com/pschatzmann/codec-amr) | [AMRNBEncoder]() | AudioCodecs/CodecAMRNB.h | Encoding | amr nb | Speech 
+[amr](https://github.com/pschatzmann/codec-amr) | [AMRNBDecoder]() | AudioCodecs/CodecAMRNB.h | Decoding | amr nb | Speech 
+[amr](https://github.com/pschatzmann/codec-amr) | [AMRWBEncoder]() | AudioCodecs/CodecAMRWB.h | Encoding | amr nb | Speech 
+[amr](https://github.com/pschatzmann/codec-amr) | [AMRWBDecoder]() | AudioCodecs/CodecAMRWB.h | Decoding | amr nb | Speech 
+
 
 ## Container
 An audio container, also known as a container format, is a file format that encapsulates audio data, along with metadata and other information.
