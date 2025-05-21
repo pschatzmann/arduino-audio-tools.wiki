@@ -44,6 +44,7 @@ I am currently providing examples for:
   - [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
   - [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
   - [HLS](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/hls)
+  - [WebSockets](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/websockets)
 - [Serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
 - [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
 - [ESP-NOW](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
