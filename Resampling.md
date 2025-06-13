@@ -92,7 +92,7 @@ void loop() {
 
 ## Extended Resampling With an Interpolation Class
 
-The examples above were using the ResampleStream which uses an efficient linear interpolation to calculate the examples. In addition we provide the [ResamplerStreamT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_resampler_stream_t.html) template class where you can specify some alternative [Interpolation Calculations](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_base_interpolator.html)
+The examples above were using the ResampleStream class which uses an efficient linear interpolation to calculate the examples. In addition we provide the [ResamplerStreamT](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_resampler_stream_t.html) template class where you can specify some alternative [Interpolation Calculations](https://pschatzmann.github.io/arduino-audio-tools/structaudio__tools_1_1_base_interpolator.html)
 
 ```
 // We use a Parabolic Interpolator
