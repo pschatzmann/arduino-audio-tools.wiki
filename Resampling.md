@@ -100,6 +100,15 @@ ResamplerStreamT<ParabolicInterpolator> resample(out);
 
 ```
 
+Method | Quality | CPU Cost | Artifacts | Interpolates Sample Points
+-- | -- | -- | -- | --
+Linear | Low | Very Low | High | ✅
+B-Spline (Cubic) | Moderate | Medium | Low | ❌
+Lagrange (order 3) | High (order-dependent) | High | Moderate (oscillation) | ✅
+Cubic Hermite | High | Medium | Low | ✅ (with slope estimation)
+Parabolic | Moderate | Low | Moderate | ✅
+
+
 
 
 
