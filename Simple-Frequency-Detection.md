@@ -56,8 +56,6 @@ The recommended buffer size for AutoCorrelation depends on the **lowest frequenc
 ### Rule of Thumb
 Use a buffer that spans **at least 2–3 periods** of the lowest frequency you're analyzing.
 
----
-
 ### Formula
 Buffer size = (Sampling Rate / Lowest Frequency) × N
 
@@ -65,8 +63,6 @@ Where:
 - **Sampling Rate** is in Hz (e.g., 44100 Hz)
 - **Lowest Frequency** is the minimum expected frequency (e.g., 80 Hz for a bass note)
 - **N** is the number of waveform cycles (usually 2–3)
-
----
 
 ### Example
 To detect down to 80 Hz with a sampling rate of 44100 Hz:
