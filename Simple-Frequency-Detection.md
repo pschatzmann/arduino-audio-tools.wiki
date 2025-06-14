@@ -49,7 +49,9 @@ void loop() {
 In the example above we use the FrequencyDetector as output class. However you can specify an audio source in the constructor and treat the FrequencyDetector itself as audio source which will as a side effect give you the frequencies.
 On the output side you can also specify an output class: in this case the frequency detector will just forward the data written to that output, so that you can use this class in an output chain!
 
-Please note that the FrequencyDetectorAutoCorrelation requires a buffer size in samples that needs to be big enough, but this depends on the  minimum frequency that you want to measure.
+The **FrequencyDetectorAutoCorrelation** uses the **write size**  (=copy size), so if you want to increase the number of analysed samples, just increase this size!
+
+The **FrequencyDetectorAutoCorrelation however requires a buffer size** in samples that needs to be big enough, but this depends on the  minimum frequency that you want to measure.
 
 ## Recommended Buffer Size for AutoCorrelation in Audio Frequency Detection
 
