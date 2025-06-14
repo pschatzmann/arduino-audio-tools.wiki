@@ -61,10 +61,6 @@ Use a buffer that spans **at least 2–3 periods** of the lowest frequency you'r
 ### Formula
 Buffer size = (Sampling Rate / Lowest Frequency) × N
 
-yaml
-Copy
-Edit
-
 Where:
 - **Sampling Rate** is in Hz (e.g., 44100 Hz)
 - **Lowest Frequency** is the minimum expected frequency (e.g., 80 Hz for a bass note)
@@ -77,13 +73,7 @@ To detect down to 80 Hz with a sampling rate of 44100 Hz:
 
 Buffer size = (44100 / 80) × 3 ≈ 1650 samples
 
-yaml
-Copy
-Edit
-
 So a buffer size of **1024 to 2048 samples** is common for pitch detection in voice or music.
-
----
 
 | Use Case                         | Recommended Buffer Size |
 |----------------------------------|--------------------------|
