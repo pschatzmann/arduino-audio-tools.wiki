@@ -44,6 +44,56 @@ void loop() {
 }
 
 ```
+In the example above we use the FrequencyDetector as output class. However you can specify an audio source in the constructor and treat the FrequencyDetector itself as audio source which will as a side effect give you the frequencies.
+On the output side you can also specify an output class: in this case the frequency detector will just forward the data written to that output, so that you can use this class in an output chain!
+
+Please note that the FrequencyDetectorAutoCorrelation requires a buffer size in samples that needs to be big enough, but this depends on the  minimum frequency that you want to measure.
+
+## Recommended Buffer Size for AutoCorrelation in Audio Frequency Detection
+
+The recommended buffer size for AutoCorrelation depends on the **lowest frequency** you want to detect, since the algorithm must capture at least one full period of the waveform.
+
+### Rule of Thumb
+Use a buffer that spans **at least 2–3 periods** of the lowest frequency you're analyzing.
+
+---
+
+### Formula
+Buffer size = (Sampling Rate / Lowest Frequency) × N
+
+yaml
+Copy
+Edit
+
+Where:
+- **Sampling Rate** is in Hz (e.g., 44100 Hz)
+- **Lowest Frequency** is the minimum expected frequency (e.g., 80 Hz for a bass note)
+- **N** is the number of waveform cycles (usually 2–3)
+
+---
+
+### Example
+To detect down to 80 Hz with a sampling rate of 44100 Hz:
+
+Buffer size = (44100 / 80) × 3 ≈ 1650 samples
+
+yaml
+Copy
+Edit
+
+So a buffer size of **1024 to 2048 samples** is common for pitch detection in voice or music.
+
+---
+
+| Use Case                         | Recommended Buffer Size |
+|----------------------------------|--------------------------|
+| Voice / Melody Detection         | 1024–2048 samples        |
+| Broad Range / Low Frequencies    | 2048–4096 samples        |
+
+- Smaller buffers ➜ **faster response**, less low-frequency accuracy  
+- Larger buffers ➜ **better pitch accuracy**, more latency
+
+Choose the buffer size based on the trade-off between **accuracy** and **latency**.
 
 
 
