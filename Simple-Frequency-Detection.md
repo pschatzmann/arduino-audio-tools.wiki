@@ -4,7 +4,6 @@ Audio frequency detection is the process of identifying the pitch or dominant fr
 
 - **Zero-Crossing** counts how often the signal crosses the zero amplitude axis to estimate frequency. It is simple and fast but only reliable for clean, single-frequency signals and can be inaccurate with harmonics or noise.
 
-- **FFT** transforms a time-domain audio signal into its frequency components, making it ideal for identifying multiple frequencies or spectral content. It's accurate for complex signals but may require windowing and smoothing for real-time pitch tracking.
 
 This chapter describes how to use the more lightweight **[FrequencyDetectorAutoCorrelation](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_frequency_detector_auto_correlation.html) and [FrequencyDetectorZeroCrossing](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_frequency_detector_zero_crossing.html)** classes. 
 
