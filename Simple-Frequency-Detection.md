@@ -52,7 +52,7 @@ The **FrequencyDetectorZeroCrossing** uses the **write size**  (=copy size), so 
 
 The **FrequencyDetectorAutoCorrelation however requires a buffer size** in samples that needs to be big enough, but this depends on the  minimum frequency that you want to measure.
 
-## Recommended Buffer Size for AutoCorrelation in Audio Frequency Detection
+## Recommended Buffer Size for AutoCorrelation
 
 The recommended buffer size for AutoCorrelation depends on the **lowest frequency** you want to detect, since the algorithm must capture at least one full period of the waveform.
 
