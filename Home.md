@@ -31,6 +31,7 @@
   - [Using Filters](https://github.com/pschatzmann/arduino-audio-tools/wiki/Filters)
 ### Analyzing Audio
   - [Determining the Volume](https://github.com/pschatzmann/arduino-audio-tools/wiki/Determining-the-Volume)
+  - [Simple Frequncy Detection](https://github.com/pschatzmann/arduino-audio-tools/wiki/Simple-Frequency-Detection)
   - [Determining the Frequencies: FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
   - [Audio Metadata](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Metadata)
   - [Measuring the Data Thruput and Estimating Times](https://github.com/pschatzmann/arduino-audio-tools/wiki/Measuring-the-Data-Thruput)
