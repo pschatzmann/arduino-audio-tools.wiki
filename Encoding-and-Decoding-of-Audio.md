@@ -257,6 +257,58 @@ void loop() {
 ```
 You can transform any AudioDecoder into a StreamingDecoder with the help of a [StreamingDecoderAdapter](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder_adapter.html).
 
+## Multi Streaming Decoding
+
+The [MultiStreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_streaming_decoder.html) class is able to handle multiple decoders: It supports both [StreamingDecoders](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder.html)) and [AudioDecoders](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_decoder.html) efficiently. 
+The mime type is determined internally with the help of the MimeDetector class. Alternatively you can specify the mime source: This is helpfull if you want to determine the mime e.g. from an URLStream.
+
+```C++
+#include "AudioTools.h"
+#include "AudioTools/AudioCodecs/CodecMP3Helix.h"
+#include "AudioTools/AudioCodecs/CodecAACHelix.h"
+#include "AudioTools/AudioCodecs/CodecVorbis.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
+
+URLStream url("Phil Schatzmann","sabrina01"); 
+AudioBoardStream i2s(AudioKitEs8388V1); // final output of decoded stream
+MP3DecoderHelix mp3;
+AACDecoderHelix aac;
+VorbisDecoder ogg;
+MultiStreamingDecoder multi;
+
+void setup(){
+  Serial.begin(115200);
+  AudioToolsLogger.begin(Serial, AudioToolsLogLevel::Info);  
+
+  // setup i2s
+  auto config = i2s.defaultConfig(TX_MODE);
+  i2s.begin(config);
+
+  // register supported codecs with their mime type
+  multi.addDecoder(mp3, "audio/mpeg");
+  multi.addDecoder(aac, "audio/aac");
+  multi.addDecoder(ogg, "audio/ogg; codec=vorbis"); // from mime detector
+  multi.addDecoder(ogg, "application/ogg"); // from url
+
+  // setup I2S based on sampling rate provided by decoder
+  multi.setInput(url);
+  multi.setOutput(i2s);
+  multi.setMimeSource(url); // get mime from url
+  multi.begin();
+
+  // select a urls
+  //url.begin("http://stream.srg-ssr.ch/m/rsj/mp3_128");
+  //url.begin("https://audio.wavefarm.org/pondstation.mp3");
+  url.begin("https://locus.creacast.com:9443/santander_bay.ogg");
+
+}
+
+void loop(){
+  multi.copy();
+}
+
+```
+
 
 ## Encoding
 
