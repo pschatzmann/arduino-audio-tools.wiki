@@ -257,7 +257,7 @@ void loop() {
 ```
 You can transform any AudioDecoder into a StreamingDecoder with the help of a [StreamingDecoderAdapter](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder_adapter.html).
 
-## Multi Streaming Decoding
+## MultiStreamingDecoder
 
 The [MultiStreamingDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_streaming_decoder.html) class is able to handle multiple decoders: It supports both [StreamingDecoders](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_streaming_decoder.html)) and [AudioDecoders](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_decoder.html) efficiently. 
 The mime type is determined internally with the help of the MimeDetector class. Alternatively you can specify the mime source: This is helpfull if you want to determine the mime e.g. from an URLStream.
