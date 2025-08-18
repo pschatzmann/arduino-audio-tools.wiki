@@ -47,6 +47,8 @@ Before using this functionality, make sure that your SD or file implementation i
 - [AudioSourceURL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_u_r_l.html) Provide the Audio from the internet via different URLs
 - [AudioSourceDynamicURL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_dynamic_u_r_l.html) Same as above, but you can add new urls dynamically
 - [AudioSourceFTP](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_f_t_p.html) Access the audio data from a FTP Server
+- [AudioSourceVector<StreamType>](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) A flexible DataSource that can dynamically store (file) paths
+- [AudioSourceArray<StreamType>](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) An efficient data source that can use an Array of file names preferrably stored in PROGMEM
 
 
 ## Examples
