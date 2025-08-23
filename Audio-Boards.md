@@ -8,7 +8,7 @@ This project provides many [examples for the AudioKit](https://github.com/pschat
 
 Further information can be found in the [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver) project and the [corresponding wiki](https://github.com/pschatzmann/arduino-audio-driver/wiki).
 
-__Dependencies:__ Details how to install the necessary HAL library can be found in the [arduino-audio-driver] (https://github.com/pschatzmann/arduino-audio-driver) project as well.
+__Dependencies:__ Details how to install the necessary HAL library can be found in the arduino-audio-driver project as well.
 
 
 ## ESP32-A1S Based Audio Boards (AudioKit, Lyrat)
