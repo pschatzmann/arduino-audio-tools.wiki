@@ -28,7 +28,7 @@ You can use the [OutputMixer](https://pschatzmann.github.io/arduino-audio-tools/
 
 Please note that mixing on the output side is quite challenging and requires some additional memory. You also need to make sure that the __write size of each output component__ is identical: This can be achieved e.g. with individual StreamCopy objects for each component. If a component consists of a whole chain you can use a BufferedStream as last element of the chain to enforce a consistent write size.
 
-The above approach works perfectly for PCM data. As soon as a __decoder__ is involved things will get more complicated because the decoder usually provies __verly large batches of data__. In this case the following approach is recommended: send the output of the decoder to a __BufferedStream__ and it's output to a __CallbackStream__. Finally you can call the mixing writes in the write callback.
+The above approach works perfectly for PCM data. As soon as a __decoder__ is involved things will get more complicated because the decoder usually provies __verly large batches of data__. In this case the following approach is recommended: send the output of the decoder to a __BufferedStream__ which spits up the data and it's output to a __CallbackStream__. Finally you can call the mixing writes in the write callback.
 
 Here is a simple [OutputMixer example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-audiokit/streams-generator_outputmixer-audiokit/streams-generator_outputmixer-audiokit.ino)
 
