@@ -31,6 +31,8 @@ framework = arduino
 board_build.core = earlephilhower
 ```
 
+- for the ESP32, I recommend to specify the __partition scheme__ e.g. ```
+board_build.partitions = huge_app.csv```. Here is the list of [all available predefined options](https://github.com/espressif/arduino-esp32/tree/master/tools/partitions).
 - you might need to add additional dependencies e.g. ```lib_deps = https://github.com/pschatzmann/arduino-audio-tools, https://github.com/pschatzmann/arduino-libhelix, https://github.com/greiman/SdFat```
 - to get the best sound quality, I suggest to set build_flags = -DCORE_DEBUG_LEVEL=2 // stands for Warning
 - if you use #platform = espressif32 inline variables are not supported. Change the platforms as indicated above.
