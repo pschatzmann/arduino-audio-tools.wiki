@@ -26,7 +26,7 @@ Library  | Class           | Include                     | Function     | Format
 -| [DecoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_base64.html) | AudioCodecs/CodecBase64.h | Decoding | Base64 | 
 -| [ADTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_d_t_s_decoder.html) | AudioCodecs/CodecADTS.h   |  Decoding| ADTS | Audio
 -| [EncoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoder_base64.html) | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | 
--| [MetaDataFilterDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_meta_data_filter_decoder.html) |    |  Decoding Filter| MP3 | 
+-| [MetaDataFilterDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_meta_data_filter_decoder.html) |    |  Decoding | MP3 | Audio
 [libhelix](https://github.com/pschatzmann/arduino-libhelix) | [MP3DecoderHelix](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_helix.html) | AudioCodecs/CodecMP3Helix.h | Decoding | MP3 | Audio
 [libmad](https://github.com/pschatzmann/arduino-libmad)   | [MP3DecoderMAD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_m_a_d.html)   | AudioCodecs/CodecMP3MAD.h   | Decoding | MP3 | Audio
 [minimp3](https://github.com/pschatzmann/arduino-minimp3)   | [MP3DecoderMini](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_decoder_mini.html)  | AudioCodecs/CodecMP3Mini.h   | Decoding | MP3 | Audio
