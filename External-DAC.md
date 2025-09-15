@@ -118,7 +118,7 @@ Solder Bridges:
 - H3L: XSMT - Soft mute control: Soft mute (Low) / soft un-mute (High)
 - H4L: FMT - Audio format selection : I2S (Low) / Left justified (High)
 
-Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try connect the solder bridges FLT:Low, DEMP: Low, XSMT: High, FMT: Low (or add some additional connections to these pins)
+Normally it's working w/o any soldering! However if you encounter any issues I suggest that you try connect the solder bridges FLT:Low, DEMP: Low, XSMT: High, FMT: Low (or add some additional connections to these pins). I also recommend to double check the polarity of H and L [because of this](https://github.com/pschatzmann/arduino-audio-tools/discussions/1806).
 
 *SCK: Master Clock: The technical sheet describes that this should be connected to low if you do not provide an external master clock signal. If this is not working try to leave it floating or pull it high.
 
