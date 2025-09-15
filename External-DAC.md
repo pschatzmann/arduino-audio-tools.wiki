@@ -100,7 +100,7 @@ XMT  |	3V (**)       |  3V3
 
 <img src="https://m.media-amazon.com/images/I/61PIfWJbQ0L._SL1100_.jpg" width="300" />
 
-This DAC is very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!  SCK to ground seems to reduce noise.
+The version that I was testing was very easy to use: Just connect the 3 I2S pins and the power and everything works as expected, w/o changing the configuration!  SCK to ground seems to reduce noise.
 
 DAC  |	ESP32         |  RP2040
 -----|----------------|------------
