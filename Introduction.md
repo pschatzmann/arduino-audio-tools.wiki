@@ -204,6 +204,7 @@ We should be able now to build a simple internet radio. The audio data that is p
 ```C++
 #include "AudioTools.h"
 #include "AudioTools/AudioCodecs/CodecMP3Helix.h" // install https://github.com/pschatzmann/arduino-libhelix
+#include "AudioTools/Networking/AudioHttp.h" // for URLStream
 
 URLStream url("ssid","password");
 I2SStream i2s; // final output of decoded stream
