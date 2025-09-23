@@ -20,7 +20,16 @@ Please note that some communication methods or protocols do not offer any flow c
 
 
 ## Network
-Networking is was initially be part of the core functionality but it has been moved to be optional to optimize the resource usage. In the AudioConfig.h the available functionalaity is defined for [each platform](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioTools/PlatformConfig)!
+Networking is was initially be part of the core functionality but it has been moved to be optional to optimize the resource usage. 
+
+To use the http client and server functionality just use the following include:
+
+```C++
+#include "AudioTools.h"
+#include "AudioTools/Networking/AudioHttp.h"
+```
+
+In the AudioConfig.h the available functionalaity is defined for [each platform](https://github.com/pschatzmann/arduino-audio-tools/tree/main/src/AudioTools/PlatformConfig)!
 ```C++
 
 #define USE_ETHERNET  // Use the Arduino Ethernet library (e.g. for the Ethernet Shield)
@@ -28,15 +37,6 @@ Networking is was initially be part of the core functionality but it has been mo
 #define USE_AUDIO_SERVER // Activate the Server functionality
 #define USE_URL_ARDUINO  // Activate the URLStream
 ```
-
-To use the http client and server functionality just use the following include:
-
-```C++
-#include "AudioTools.h"
-#include "AudioTools/Networking/AudioHttp.h"
-```C++
-
-
 
 ## Protocols
 
