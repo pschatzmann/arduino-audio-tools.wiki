@@ -137,6 +137,7 @@ When you change the data source to provide a new format you need to call end() o
 #include "AudioTools/AudioCodecs/CodecMP3Helix.h"
 #include "AudioTools/AudioCodecs/CodecAACHelix.h"
 #include "AudioTools/AudioLibs/AudioBoardStream.h"
+#include "AudioTools/Communication/AudioHttp.h"
 
 URLStream url("ssid","password");
 I2SStream i2s;
