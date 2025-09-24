@@ -7,6 +7,17 @@ The ESP32 has a few hundred kilobytes of internal RAM, residing on the same die 
 
 To use this you need to __activate__ PSRAM in the __Arduino Tools menu__. There is one small complication: it is __not available yet when global variables are defined__! The best way around this is to make sure that the allocation is done in the __Arduino setup__.
 
+
+```C++
+Vector<int16_t> vector{0};
+
+void setup() {
+    vector.resize(100000);
+}
+```
+
+
+
 ### Allocators in AudioTools
 
 An Allocator defines how memory is allocated: You can define the __Allocator__ in the constructor of the Vector and if nothing is defined, we automatically use the __DefaultAllocator__ which is using PSRAM if possible and if this fails it resorts back to regular RAM. 
