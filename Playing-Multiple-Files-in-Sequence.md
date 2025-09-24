@@ -186,5 +186,5 @@ void loop() {
 
 ### AudioPlayer with a AudioSourceVector or AudioSourceArray
 
-[AudioSourceVector](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) A flexible DataSource that can dynamically store (file) paths
-[AudioSourceArray](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) An efficient data source that can use an Array of file names preferrably stored in PROGMEM
+- [AudioSourceVector](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) A flexible DataSource that can dynamically store (file) paths
+- [AudioSourceArray](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) An efficient data source that can use an Array of file names preferrably stored in PROGMEM
