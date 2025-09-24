@@ -183,5 +183,8 @@ void loop() {
   player.copy();
 }
 ```
-A cleaner approach would be to use your custom subclass of [AudioSource](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source.html) where you can store all related data in the class instead of using global data and callback methods in your sketch.
 
+### Using a AudioSourceVector or AudioSourceArray
+
+[AudioSourceVector](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) A flexible DataSource that can dynamically store (file) paths
+[AudioSourceArray](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) An efficient data source that can use an Array of file names preferrably stored in PROGMEM
