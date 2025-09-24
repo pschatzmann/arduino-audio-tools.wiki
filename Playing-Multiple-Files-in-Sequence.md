@@ -123,6 +123,12 @@ If you select an index based AudioSource, you can define (or edit) the index fil
 
 Further information can be found in the [AudioPlayer Wiki](https://github.com/pschatzmann/arduino-audio-tools/wiki/The-Audio-Player-Class).
 
+### AudioPlayer with a AudioSourceVector or AudioSourceArray
+
+- [AudioSourceVector](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) A flexible DataSource that can dynamically store (file) paths by calling addName(const char *);
+- [AudioSourceArray](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) An efficient data source that can use an Array of file names preferrably stored in PROGMEM
+
+
 ### AudioPlayer with your custom Callback AudioSource
 
 You can just implement an [AudioSourceCallback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) that returns the files (or streams) in your desired sequence:
@@ -184,7 +190,3 @@ void loop() {
 }
 ```
 
-### AudioPlayer with a AudioSourceVector or AudioSourceArray
-
-- [AudioSourceVector](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) A flexible DataSource that can dynamically store (file) paths by calling addName(const char *);
-- [AudioSourceArray](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) An efficient data source that can use an Array of file names preferrably stored in PROGMEM
