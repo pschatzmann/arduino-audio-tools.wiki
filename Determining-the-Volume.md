@@ -45,3 +45,5 @@ void loop() {
 Instead of the volume as amplitude you can also get the ratio (range 0-1.0), percent (range 0-100) or the value in db (range negative to 0)
 
 You can also use this class anywhere in your __input or output chain__.
+
+If you just want to detect if there is some signal, you can use the [AudioInputMonitor](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_input_monitor.html).
