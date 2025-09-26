@@ -46,4 +46,4 @@ Instead of the volume as amplitude you can also get the ratio (range 0-1.0), per
 
 You can also use this class anywhere in your __input or output chain__.
 
-If you just want to detect if there is some signal, you can use the [AudioInputMonitor](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_input_monitor.html).
+If you just want to detect if there is some signal, you can use the [AudioInputMonitor](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_input_monitor.html) with the isActive(uint16_t ms) method.
