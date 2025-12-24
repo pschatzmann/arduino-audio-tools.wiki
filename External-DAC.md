@@ -4,7 +4,7 @@ The best sound quality can be achieved with an external digital to analog conver
 
 ### I2S Pins
 
-The default pins are defined for each microcontroller architecture in the [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioConfig.h). 
+The default pins are defined for each microcontroller architecture in the [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioToolsConfig.h). 
 
 The framework uses e.g. the following default pins for an ESP32:
 
