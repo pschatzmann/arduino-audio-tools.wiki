@@ -10,6 +10,7 @@ In the case of the decoding scenario following __automatic logic__ is in place:
 - The EncodedAudioStream object __notifies the registered destination object__. 
 
 This covers most of the cases including all components on a pipeline.
+Please note that calling begin(AudioInfo) is calling a setAudioInfo() on itself and thus triggering the notification of the destination objects.
 
 ### Programmatic Notification
 
