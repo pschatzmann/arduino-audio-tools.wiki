@@ -89,10 +89,14 @@ idf_component_register(SRCS ${app_sources})
 add_compile_definitions(-DESP32_CMAKE )
 
 ```
-- Change the file can be found in the __src directory__! 
+- Change the file that can be found in the __src directory__! 
 - Make sure that you check out this project to the components directory or define the location of the library with include_directories 
-- use -DESP32_CMAKE (which adds a costom implementation of the used Arduino functionality)
+- use -DESP32_CMAKE (which adds a custom implementation of the used Arduino functionality)
 - make sure that all necessary pins and constants are defined e.g. with add_compile_definitions
+- the following custom classes might be of interrest
+  - [URLStreamESP32](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_u_r_l_stream_e_s_p32.html)
+  - The [VFS classes](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_v_f_s.html) provide access to files
+- when you add the arduino-esp32 component, you get the full Arduino functionality
 
 You can configure IDF by opening a PlatformIO terminal and execute ```pio run -t menuconfig```
 
