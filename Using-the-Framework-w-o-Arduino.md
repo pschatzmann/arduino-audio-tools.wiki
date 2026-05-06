@@ -97,7 +97,8 @@ add_compile_definitions(-DESP32_CMAKE )
   - [URLStreamESP32](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_u_r_l_stream_e_s_p32.html): see [this blog
 ](https://www.pschatzmann.ch/home/2025/03/08/audiotools-an-internet-mp3-player-in-idf/)  
   - The [VFS classes](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_v_f_s.html) provide access to files: see [this blog](https://www.pschatzmann.ch/home/2025/03/20/audiotools-esp32-idf-and-files-the-final-frontier/)
-- when you add the arduino-esp32 component, you get the full Arduino functionality
+  - [AudioSourceVFS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_v_f_s.html) for the AudioPlayer
+- when you add the arduino-esp32 component, you get the full Arduino functionality 
 
 You can configure IDF by opening a PlatformIO terminal and execute ```pio run -t menuconfig```
 
