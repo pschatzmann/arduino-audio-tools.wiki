@@ -197,6 +197,8 @@ void loop() {
 ```
 In the example above we copy the audio data to the volume control, which forwards the output to the CsvOutput after adjusting the volume (=amplitude) of the signal.
 
+The [CallbackStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_callback_stream.html) is an interresting option here, since it lets up access and update the data by defining a callback: e.g. see [this example](https://github.com/pschatzmann/arduino-audio-tools/blob/aadfe4d60a9c64ea3ea0ef1ee51694a6bb7c8f62/examples/tests/etc/callback-write/callback-write.ino#L16).
+
 ## Building an Internet Radio
 
 We should be able now to build a simple internet radio. The audio data that is provided by the internet is usually encoded e.g. to mp3 or aac. So we need to decode it somehow to generate PCM data. This can be done with the [EncodedAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html) transformation stream class that needs a decoder and the output as argument. Decoders are part of the [extended functionality](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio) and you will usually need to install additional libraries. 
