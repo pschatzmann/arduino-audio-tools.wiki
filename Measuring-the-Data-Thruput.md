@@ -1,4 +1,4 @@
-You can measure the data thruput with the help of the [MeauringStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_measuring_stream.html) class. This class can be used as final output or in a chain both on the input or output side!
+You can measure the data thruput with the help of the [MeasuringStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_measuring_stream.html) class. This class can be used as final output or in a chain both on the input or output side!
 
 This information is critical to check if the selected hardware can provide the data fast enough and to determine the maximum sample rate, channels and bits per sample.
 
