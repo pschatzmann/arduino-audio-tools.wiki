@@ -229,6 +229,12 @@ Or enable automatic volume processing so the library scales the audio samples di
 ```cpp
 config.volume_active = true;
 ```
+## Other important Callbacks
+
+Apart from the mute and volume callback mentioned above, the following additional callbacks might be handy:
+
+- setStreamingStateCallback() informs about the start and ond of streaming
+- setSampleRateCallback() informs about a change of the sample rate
 
 ## Architecture
 
@@ -321,4 +327,3 @@ aplay -D hw:Audio test_tone.wav
 
 The code is available in the [arduino-audio-tools](https://github.com/pschatzmann/arduino-audio-tools) library under `src/AudioTools/Communication/USB/`. Examples are in `examples/examples-communication/usb/`.
 
-Feedback and bug reports are welcome — this is a complex protocol stack and real-world testing across different hosts and use cases is invaluable.
