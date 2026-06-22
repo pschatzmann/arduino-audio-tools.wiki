@@ -1,5 +1,5 @@
 
-The [Arduino Audio Tools library](https://github.com/pschatzmann/arduino-audio-tools) includes native USB Audio Class 2.0 (UAC2) support. Your ESP32-S3 or RP2040 board can show up as a standard USB microphone, speaker, or both — no drivers needed on the host side. Linux, macOS, and Windows 10+ recognize it out of the box.
+This library provides native USB Audio Class 2.0 (UAC2) support: Your ESP32-S3 or RP2040 board can show up as a standard USB microphone, speaker, or both — no drivers needed on the host side. Linux, macOS, and Windows 10+ recognize it out of the box.
 
 ## Why USB Audio?
 
