@@ -195,7 +195,7 @@ The defaults are chosen to avoid conflicts with CDC, which uses 0x81, 0x82, and 
 
 | Field | Default | Description |
 |-------|---------|-------------|
-| `begin_usb` | false | When true, `beginUSB()` calls `USB.begin()` automatically. Set to false for composite USB devices where you control the startup order. |
+| `begin_usb` | false | When true, `beginUSB()` calls `USB.begin()` automatically. Set to false for composite USB devices where you control the startup order. The TinyUSBDevice.attach() used in the examples is calling the ESP32 specific USB.begin(); |
 
 ## Volume and Mute
 
