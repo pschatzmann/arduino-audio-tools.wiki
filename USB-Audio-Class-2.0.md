@@ -224,7 +224,7 @@ out.setMuteCallback([](bool muted, uint8_t channel) {
 });
 ```
 
-Or enable automatic volume processing so the library scales the audio samples directly:
+And/or enable automatic volume processing so the library scales the audio samples directly:
 
 ```cpp
 config.volume_active = true;
