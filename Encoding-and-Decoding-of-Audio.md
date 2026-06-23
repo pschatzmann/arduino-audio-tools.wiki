@@ -23,8 +23,8 @@ Library  | Class           | Include                     | Function     | Format
 -| [WAVDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_w_a_v_decoder.html) | AudioCodecs/CodecWAV.h | Decoding | WAV | Audio
 -| [WAVEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_w_a_v_encoder.html) | AudioCodecs/CodecWAV.h   |  Encoding| WAV | Audio
 -| [WavIMADecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_wav_i_m_a_decoder.html) | AudioCodecs/CodecWavIMA.h | Decoding | WAV/IMA | Audio   
--| [DSFDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_d_s_f_decoder.html) | AudioCodecs/CodecDSF.h | Decoding | DSD/DSF | 
--| [DSFEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_d_s_f_encoder.html) | AudioCodecs/CodecDSF.h   |  Encoding| DSD/DSF | 
+-| [DSFDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_d_s_f_decoder.html) | AudioCodecs/CodecDSF.h | Decoding | DSD/DSF | Audio
+-| [DSFEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_d_s_f_encoder.html) | AudioCodecs/CodecDSF.h   |  Encoding| DSD/DSF | Audio
 -| [DecoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_base64.html) | AudioCodecs/CodecBase64.h | Decoding | Base64 | 
 -| [EncoderBase64](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoder_base64.html) | AudioCodecs/CodecBase64.h   |  Encoding| Base64 | 
 -| [ADTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_d_t_s_decoder.html) | AudioCodecs/CodecADTS.h   |  Decoding| ADTS | Audio
