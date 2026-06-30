@@ -4,6 +4,8 @@ Audio frequency detection is the process of identifying the pitch or dominant fr
 
 - **Zero-Crossing** counts how often the signal crosses the zero amplitude axis to estimate frequency. It is simple and fast but only reliable for clean, single-frequency signals and can be inaccurate with harmonics or noise.
 
+- The **Goerzel**  algorithm is a highly efficient digital signal processing technique used to identify specific frequency components within a signal, rather than calculating the entire frequency spectrum. See [GoerzelStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_goertzel_stream.html).
+
 
 This chapter describes how to use the more lightweight **[FrequencyDetectorAutoCorrelation](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_frequency_detector_auto_correlation.html) and [FrequencyDetectorZeroCrossing](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_frequency_detector_zero_crossing.html)** classes. 
 
