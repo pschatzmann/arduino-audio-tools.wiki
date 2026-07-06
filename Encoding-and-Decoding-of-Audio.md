@@ -84,7 +84,7 @@ Library  | Class           | Include                     | Function     | Format
 
 
 ## Container
-An audio container, also known as a container format, is a file format that encapsulates audio data, along with metadata and other information.
+An audio container, also known as a container format, is a file format that encapsulates audio data, along with metadata and other information. There are quite a few codecs that must be used with a container because the auidio format does not specify how the individual encoded segements can be recovered.
 
 Library  | Class           | Include                     | Function     | Format | Application |
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
