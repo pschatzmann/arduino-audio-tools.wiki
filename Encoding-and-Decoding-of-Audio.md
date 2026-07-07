@@ -92,6 +92,8 @@ Library  | Class           | Include                     | Function     | Format
 [libopus](https://github.com/pschatzmann/arduino-libopus) | [OggContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_ogg_container_encoder.html) | AudioCodecs/ContainerOgg.h | Encoding | Ogg | Audio 
 -| [BinaryContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_encoder.html) | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
 -| [BinaryContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_decoder.html) | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
+-| [OSCContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_o_s_c_container_encoder.html) | AudioCodecs/ContainerOSC.h | Encoding | - | Audio |
+-| [OSCContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_o_s_c_container_decoder.html) | AudioCodecs/ContainerOSC.h | Decoding | - | Audio |
 -| [AVIDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_v_i_decoder.html) | AudioCodecs/ContainerAVI.h |  Decoding| AVI | Video
 -| [MTSDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder.html) | AudioCodecs/CodecMTS.h   |  Decoding| MPEG-TS (MTS)| Audio
 [tsdemux](https://github.com/pschatzmann/arduino-tsdemux)| [MTSDecoderDemux](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_t_s_decoder_t_s_demux.html) | AudioCodecs/CodecTSDemux.h | Decoding | video/mp2t MPEG-TS MTS | Audio Video
