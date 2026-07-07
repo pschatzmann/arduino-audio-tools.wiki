@@ -19,6 +19,7 @@ As “Audio Sources” we will have e.g.:
 - Tensorflow Lite - [TfLiteAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_tf_lite_audio_stream.html)
 - [Converting Streams](https://pschatzmann.github.io/arduino-audio-tools/group__transform.html)
 - Communication - [ESPNowStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_e_s_p_now_stream.html), [UDPStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_u_d_p_stream.html)
+- USB - [USBAudioStream](https://pschatzmann.github.io/arduino-audio-tools/group__usb.html#ga43a0ff637dbf8c8e3d47f575c950f2fd)
 - Any other Arduino Classes implementing Streams: SD, Ethernet etc
 
 As “Audio Sinks” we will have e.g:
@@ -49,6 +50,7 @@ As “Audio Sinks” we will have e.g:
 - [Converting Streams](https://pschatzmann.github.io/arduino-audio-tools/group__transform.html)
 - Communication - [ESPNowStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_e_s_p_now_stream.html), [UDPStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_u_d_p_stream.html)
 - Multiuser-Webserver for PCM Output - [AudioWAVServerEx](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_w_a_v_server_ex.html)
+- USB - [USBAudioStream](https://pschatzmann.github.io/arduino-audio-tools/group__usb.html#ga43a0ff637dbf8c8e3d47f575c950f2fd)
 - Any other Arduino Classes implementing Streams: SD, Ethernet etc
 
 Subclasses of the [Arduino Print](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_print.html) class act always __as Sink__. Subclasses of [Arduino Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_stream.html) act as __Source__ and can usually also act as __Sink__.
