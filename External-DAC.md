@@ -13,7 +13,7 @@ The framework uses e.g. the following default pins for an ESP32:
 - PIN_I2S_DATA_OUT = 22
 - PIN_I2S_MCK = -1
 
-So the output goes to GPIO 14, 15 and 22. Please double check the actual settings in [AudioConfig.h](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioConfig.h) for your Processor. There you can also modify the pins and other settings that will apply to all your sketches. You can also configure I2S in your individual sketch. The available settings are __processor specific__, so [consult the documentation](https://pschatzmann.github.io/arduino-audio-tools/group__platform.html).
+So the output goes to GPIO 14, 15 and 22. Please double check the actual settings in AudioToolsConfig.h  for your Processor. There you can also modify the pins and other settings that will apply to all your sketches. You can also configure I2S in your individual sketch. The available settings are __processor specific__, so [consult the documentation](https://pschatzmann.github.io/arduino-audio-tools/group__platform.html).
 
 The Master Clock pin is usually not needed for DACs.
 
