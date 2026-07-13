@@ -66,7 +66,7 @@ cfg.channel_used = 0;
 
 ## Other FFT Implementation
 
-Alternatively you can use the __KissFFT__, __ESP32-FFT__ which you will need to __install separately__:
+Alternatively you can use the __KissFFT__, __ESP32-FFT__ or __fixedpoint-fft__ which need to be __installed separately__:
 Some additional implementations are based on [ARM CMSIS DSP](https://arm-software.github.io/CMSIS_5/DSP/index.html) and [Espressif DSP Library](https://docs.espressif.com/projects/esp-dsp/en/latest/esp-dsp-library.html) which are part of the corresponding Arduino implementations.
 
 -----------------------------------------------------------------------
