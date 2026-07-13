@@ -69,12 +69,12 @@ Some additional implementations are based on [ARM CMSIS DSP](https://arm-softwar
 -----------------------------------------------------------------------
  Ext Library |Include                   | Class Name   | Comment
 -------------|--------------------------|--------------|---------------
- n/a            | AudioLibs/AudioRealFFT.h | AudioRealFFT | included in AudioTools
- [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioKissFFT.h  | AudioKissFFT |
- [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT | 
- [fixedpoint-fft](https://github.com/pschatzmann/fixedpoint-fft) | AudioLibs/AudioFixedFFT.h | AudioFixedFFT | specify calc type as template param 
- n/a            | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT | included in Arduino (esp-dsp)
- n/a            | AudioLibs/AudioCmsisFFT.h | AudioCmsisFFT | Included in Arduino RP2040
+ n/a            | FFT/AudioRealFFT.h | AudioRealFFT | included in AudioTools
+ [KissFFT Library](https://github.com/pschatzmann/kissfft)   | FFT/AudioKissFFT.h  | AudioKissFFT |
+ [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | FFT/AudioESP32FFT.h | AudioESP32FFT | 
+ [fixedpoint-fft](https://github.com/pschatzmann/fixedpoint-fft) | FFT/AudioFixedFFT.h | AudioFixedFFT | specify calc type as template param 
+ n/a            | FFT/AudioEspressifFFT.h | AudioEspressifFFT | included in Arduino (esp-dsp)
+ n/a            | FFT/AudioCmsisFFT.h | AudioCmsisFFT | Included in Arduino RP2040
 
 Or you can easily integrate your own implementation. Just have a look how the above includes have been implemented.
 
@@ -149,7 +149,7 @@ Here is an example that generates a tone across the full spektrum:
 ```C++
 
 #include "AudioTools.h"
-#include "AudioTools/AudioLibs/AudioRealFFT.h" // using RealFFT
+#include "AudioTools/FFT/AudioRealFFT.h" // using RealFFT
 
 AudioInfo info(44100, 2, 16);
 AudioRealFFT afft; // or AudioKissFFT
