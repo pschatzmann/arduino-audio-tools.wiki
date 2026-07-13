@@ -72,6 +72,8 @@ Some additional implementations are based on [ARM CMSIS DSP](https://arm-softwar
  n/a            | AudioLibs/AudioRealFFT.h | AudioRealFFT | included in AudioTools
  [KissFFT Library](https://github.com/pschatzmann/kissfft)   | AudioLibs/AudioKissFFT.h  | AudioKissFFT |
  [ESP32-FFT](https://github.com/pschatzmann/esp32-fft) | AudioLibs/AudioESP32FFT.h | AudioESP32FFT | 
+ [fixedpoint-fft](https://github.com/pschatzmann/fixedpoint-fft) | AudioLibs/AudioFixedFFT.h | AudioFixedFFT | specify calc type as template param 
+
  n/a            | AudioLibs/AudioEspressifFFT.h | AudioEspressifFFT | included in Arduino (esp-dsp)
  n/a            | AudioLibs/AudioCmsisFFT.h | AudioCmsisFFT | Included in Arduino RP2040
 
