@@ -45,6 +45,7 @@
   - [Multicore Processing](https://github.com/pschatzmann/arduino-audio-tools/wiki/Multicore-Processing)
   - [Tensorflow-Lite-Audio-Output](https://github.com/pschatzmann/arduino-audio-tools/wiki/Tensorflow-Lite----Audio-Output)
   - [TensorFlow-Lite-MicroSpeech](https://github.com/pschatzmann/arduino-audio-tools/wiki/TensorFlow-Lite---MicroSpeech)
+  - [AEC: Automatic Echo Cancellation](https://github.com/pschatzmann/arduino-audio-tools/wiki/AEC:-Automatic-Echo-Cancellation)
 ### Supported Architectures
   - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
   - [Using the Framework w/o Arduino](https://github.com/pschatzmann/arduino-audio-tools/wiki/Using-the-Framework-w-o-Arduino)
