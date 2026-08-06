@@ -327,3 +327,4 @@ aplay -D hw:Audio test_tone.wav
 
 The code is available in the [arduino-audio-tools](https://github.com/pschatzmann/arduino-audio-tools) library under `src/AudioTools/Communication/USB/`. Examples are in `examples/examples-communication/usb/`.
 
+Further info can be found in my [TinyUSB related blogs](https://www.pschatzmann.ch/home/tag/tinyusb/).
