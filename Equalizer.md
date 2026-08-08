@@ -105,8 +105,6 @@ Both classes are templated on the arithmetic type used internally for the filter
 On a microcontroller without an FPU (e.g. the RP2040), native `float` math is emulated in software and can be very slow. Instantiate the template directly with [q1_14_t](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1q1__14__t.html) or [soft_float_t](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1soft__float__t.html) instead to do all the per-sample math with integer instructions only -- see the [Filters](Filters#fixed-point-and-software-float-filter-types) page for details on both types:
 
 ```C++
-#include "AudioTools/CoreAudio/AudioBasic/soft_float_t.h"
-
 Equalizer3BandsT<q1_14_t> eq(out);       // fixed-point Q1.14
 // or
 Equalizer3BandsT<soft_float_t> eq(out);  // software mantissa+exponent float
