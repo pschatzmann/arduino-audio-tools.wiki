@@ -1,5 +1,5 @@
 
-This library provides native USB Audio Class 2.0 (UAC2) support: Your ESP32-S3 or RP2040 board can show up as a standard USB microphone, speaker, or both — no drivers needed on the host side. Linux, macOS, and Windows 10+ recognize it out of the box.
+This library provides native USB Audio Class 2.0 (UAC2) support: Your ESP32-S3, RP2040, or Arduino UNO R4 board can show up as a standard USB microphone, speaker, or both — no drivers needed on the host side. Linux, macOS, and Windows 10+ recognize it out of the box.
 
 ## Why USB Audio?
 
@@ -13,15 +13,16 @@ With UAC2, the microcontroller *is* the sound card. Plug it in, and tools like `
 - **RX mode** (host → device): The board appears as a USB speaker. The host plays audio, and your sketch reads it with `readBytes()` to forward to a DAC, process, or analyze.
 - **RXTX mode**: Both directions at once. The board appears as a composite capture + playback device.
 - **Volume and mute control**: The host can adjust per-channel volume and mute through the standard mixer interface (e.g. `amixer`, PulseAudio, Windows volume mixer).
-- **Sample rate flexibility**: 16-bit, 24-bit, and 32-bit PCM at any standard rate. An optional multi-rate mode advertises 14 discrete rates from 8 kHz to 192 kHz.
+- **Sample rate flexibility**: 16-bit, 24-bit, and 32-bit PCM at any standard rate. An optional multi-rate mode advertises a configurable list of discrete rates (8 kHz – 48 kHz by default) so the host can switch rates via the standard clock-source control.
 - **Composite USB**: Works alongside USB CDC (serial), so you can debug over the same USB cable.
 - **Cross-platform**: Tested on Linux (`snd-usb-audio`), and designed to work with macOS CoreAudio and Windows UAC2 drivers.
 
 ## Supported Hardware
 
 - **ESP32-S2 / ESP32-S3** — via the native USB OTG peripheral (DWC2 controller)
-- **Adafruit TinyUSB stack** all boards supporting the Adafruit TinyUSB stack (e.g. Raspberry Pi Pico)
+- **Adafruit TinyUSB stack** — all boards supporting the Adafruit TinyUSB stack (e.g. Raspberry Pi Pico), including a FreeRTOS-aware variant that's selected automatically when FreeRTOS is active in your sketch (see [FreeRTOS Task](#freertos-task-rp2040--freertos-only) below)
 - **Zephyr-based boards** — via Zephyr's native `usbd_uac2` driver (nRF5340, STM32, etc.)
+- **Arduino UNO R4 / Nano R4 (Renesas RA4M1)** — via the core's own TinyUSB integration; both directions hardware-verified working, but **requires a not-yet-released core** and swapping in a newer TinyUSB (see [Arduino UNO R4 (Renesas)](#arduino-uno-r4-renesas) below)
 
 ## Getting Started
 
@@ -122,15 +123,8 @@ aplay -D hw:Audio my_song.wav
 All USB audio settings live in a single `USBAudioConfig` struct. You get a pre-filled instance from `defaultConfig()` and customize what you need:
 
 ```cpp
-auto config = usb.defaultConfig(TX_MODE);
-config.copyFrom(info);
-config.product = "My Synth";
-config.vid = 0x1234;
-config.pid = 0x5678;
-config.fifo_packets = 32;         // more buffering
-config.volume_active = true;      // let the library handle volume
-config.enable_interrupt_ep = true; // push volume/rate changes to host
-usb.begin(config);
+auto config = usb.defaultConfig(TX_MODE);  // or RX_MODE, RXTX_MODE
+config.copyFrom(info);                     // inherit sample_rate, channels, bits_per_sample
 ```
 
 ### Audio Format
@@ -154,20 +148,27 @@ usb.begin(config);
 
 | Field | Default | Description |
 |-------|---------|-------------|
-| `ep_in` | 0x83 | ISO IN endpoint address (capture). |
-| `ep_out` | 0x03 | ISO OUT endpoint address (playback). |
-| `ep_fb` | 0x84 | ISO IN feedback endpoint (RX-only mode). |
-| `ep_int` | 0x85 | INT IN endpoint (AC change notifications). |
+| `ep_in` | -1 | ISO IN endpoint address (capture). |
+| `ep_out` | -1 | ISO OUT endpoint address (playback). |
+| `ep_fb` | -1 | ISO IN feedback endpoint (RX-only mode). |
+| `ep_int` | -1 | INT IN endpoint (AC change notifications). |
 
-The defaults are chosen to avoid conflicts with CDC, which uses 0x81, 0x82, and 0x02.
+-1 means "allocate a free endpoint automatically" (via `TinyUSBDevice.allocEndpoint()` on RP2040/SAMD/STM32, or `tinyusb_get_free_in_endpoint()`/`tinyusb_get_free_out_endpoint()` on ESP32). Both allocators are aware of endpoints reserved by other interfaces, so this avoids conflicts with CDC automatically — set a value >= 0 yourself only if you need to pin a specific address. Some platforms can't allocate dynamically and use fixed defaults instead (nRF52, and the Arduino UNO R4 — see [Arduino UNO R4](#arduino-uno-r4-renesas) below); override any of them at compile time via the `USB_AUDIO_EP_IN`/`_OUT`/`_FB`/`_INT` macros.
+
+### Interface Numbering
+
+| Field | Default | Description |
+|-------|---------|-------------|
+| `itf_num_ac` | 0 | Interface number of the Audio Control interface. |
+
+On ESP32 and the UNO R4/Renesas core this is detected and set automatically during `begin()`. On the generic TinyUSB backend (RP2040, SAMD, STM32), increment it yourself when other USB functions (CDC, HID, …) occupy lower interface numbers.
 
 ### Buffering
 
 | Field | Default | Description |
 |-------|---------|-------------|
-| `fifo_packets` | 16 | Number of 1 ms USB packets buffered. Higher values reduce the risk of underrun at the cost of latency. |
-| `use_linear_buffer_rx` | true | Use a flat buffer for RX (required for DMA-based downstream drivers). |
-| `use_linear_buffer_tx` | true | Use a flat buffer for TX. |
+| `fifo_packets` | 32 | Number of 1 ms USB packets buffered. Higher values reduce the risk of underrun at the cost of latency. 32 packets (~32 ms at 44.1 kHz stereo 16-bit) is the minimum reliable value on RP2040 at 133 MHz, where the I2S DMA write can block for 2-3 ms. |
+| `rx_start_fill_percent` | 20 | Startup-only prime for RX: `readBytes()` returns no data until `bufferRx()` has filled past this percentage. Once reached it's never re-armed, even if a later read underruns. Set to 0 to disable and return data as soon as any is available. |
 
 ### Device Identity
 
@@ -186,16 +187,47 @@ The defaults are chosen to avoid conflicts with CDC, which uses 0x81, 0x82, and 
 | Field | Default | Description |
 |-------|---------|-------------|
 | `enable_feedback_ep` | true | Enable the isochronous feedback endpoint so the host can adjust its clock. Only active in pure RX mode (no IN endpoint). |
-| `enable_multi_sample_rate` | false | When true, the clock source is programmable and GET_RANGE advertises 14 discrete rates (8 kHz – 192 kHz). When false, only the configured rate is reported. |
+| `enable_multi_sample_rate` | false | When true, the clock source is programmable and GET_RANGE advertises the discrete rates listed in `supported_sample_rates` (8000, 11025, 16000, 22050, 24000, 32000, 44100, 48000 Hz by default — override the vector for a different set, e.g. up to 192 kHz). When false, only the configured `sample_rate` is reported. |
 | `enable_interrupt_ep` | false | Enable the AC interrupt endpoint for device-initiated volume, mute, and sample-rate change notifications. |
 | `enable_ep_in_flow_control` | true | Vary the per-frame packet size so non-integer rates like 44100 Hz are delivered at the exact average rate. |
-| `volume_active` | false | When true, the library applies volume and mute scaling to the audio samples directly. When false, values are available via `volume()` and `isMuted()` for external processing. |
+| `volume_active` | false | When true, the library applies volume and mute scaling to the audio samples directly. When false, values are available via `volume()` and `isMute()` for external processing. |
 
 ### ESP32-Specific
 
 | Field | Default | Description |
 |-------|---------|-------------|
-| `begin_usb` | false | When true, `beginUSB()` calls `USB.begin()` automatically. Set to false for composite USB devices where you control the startup order. The TinyUSBDevice.attach() used in the examples is calling the ESP32 specific USB.begin(); |
+| `begin_usb` | false | When true, `beginUSB()` calls `USB.begin()` automatically. Set to false for composite USB devices where you control the startup order. The `TinyUSBDevice.attach()` used in the examples is calling the ESP32-specific `USB.begin()`. |
+
+### Zephyr-Specific
+
+| Field | Default | Description |
+|-------|---------|-------------|
+| `terminal_id` | 1 | Terminal ID reported to Zephyr's `usbd_uac2` callbacks (ignored on TinyUSB backends). Must match the UAC2 node topology in your board's device tree. `TX_MODE` uses it as the Output Terminal ID, `RX_MODE` as the Input Terminal ID. |
+
+### FreeRTOS Task (RP2040 + FreeRTOS only)
+
+These only apply when FreeRTOS is active in your sketch on the TinyUSB backend — the library then automatically switches to a FreeRTOS-aware device class.
+
+| Field | Default | Description |
+|-------|---------|-------------|
+| `enable_usb_task` | true | Launches a dedicated FreeRTOS task that calls `tud_task()` continuously, so the USB IN endpoint stays serviced regardless of what the audio loop is doing. Set to false if you manage your own USB task. |
+| `usb_task_stack_size` | 1024 | Stack depth for the USB task, in words (1024 words = 4 KB on 32-bit MCUs). |
+| `usb_task_priority` | `configMAX_PRIORITIES - 1` | FreeRTOS priority for the USB task. Should run at least once per 1 ms USB frame, but below audio-critical tasks. |
+| `usb_task_write_wait_ms` | 5 | TX buffer blocking-write timeout in ms while the dedicated USB task is active. 0 = non-blocking (busy-spins); 5 = block briefly, relying on the USB task to drain the buffer. |
+
+### Example
+
+```cpp
+auto config = usb.defaultConfig(TX_MODE);
+config.copyFrom(info);
+config.product = "My Synth";
+config.vid = 0x1234;
+config.pid = 0x5678;
+config.fifo_packets = 48;         // more buffering
+config.volume_active = true;      // let the library handle volume
+config.enable_interrupt_ep = true; // push volume/rate changes to host
+usb.begin(config);
+```
 
 ## Volume and Mute
 
@@ -229,12 +261,13 @@ And/or enable automatic volume processing so the library scales the audio sample
 ```cpp
 config.volume_active = true;
 ```
+
 ## Other important Callbacks
 
-Apart from the mute and volume callback mentioned above, the following additional callbacks might be handy:
+Apart from the mute and volume callbacks mentioned above, the following additional callbacks might be handy:
 
-- setStreamingStateCallback() informs about the start and ond of streaming
-- setSampleRateCallback() informs about a change of the sample rate
+- `setStreamingStateCallback()` informs about the start and end of streaming
+- `setSampleRateCallback()` informs about a change of the sample rate
 
 ## Architecture
 
@@ -242,8 +275,8 @@ The implementation is split into layers:
 
 - **`USBAudioConfig`** — all configuration in one struct: sample rate, channels, bit depth, endpoint addresses, buffering, device identity, and feature flags.
 - **`USBAudio2DescriptorBuilder`** — generates the complete UAC2 descriptor block at runtime: IAD, Audio Control interface with Clock Source, Input/Output Terminals, and Feature Units, plus Audio Streaming interfaces with Format Type descriptors and isochronous endpoints.
-- **`USBAudioDeviceBase`** — the core class (~2200 lines) that implements the TinyUSB class driver interface: descriptor callbacks, control request handling (sample rate, volume, mute), isochronous endpoint management, flow control for accurate sample rates, and the `AudioStream` read/write API.
-- **`USBAudioDeviceESP32`** / **`USBAudioDeviceTinyUSB`** / **`USBAudioDeviceZephyr`** — thin platform subclasses that provide the right buffer implementation and USB stack initialization for each target.
+- **`USBAudioDeviceBase`** — the core class that implements the TinyUSB class driver interface: descriptor callbacks, control request handling (sample rate, volume, mute), isochronous endpoint management, flow control for accurate sample rates, and the `AudioStream` read/write API.
+- **`USBAudioDeviceESP32`** / **`USBAudioDeviceTinyUSB`** / **`USBAudioDeviceRenesas`** / **`USBAudioDeviceZephyr`** — thin platform subclasses that provide the right buffer implementation and USB stack initialization for each target.
 - **`USBAudioStream`** — a dispatch header that resolves to the correct platform class automatically.
 
 The key design goal was to make USB audio feel like any other AudioTools stream. `StreamCopy` works. `addNotifyAudioChange` works. Volume and mute integrate with the existing `VolumeSupport` interface. You can chain it with any source or sink in the library.
@@ -260,7 +293,7 @@ Getting buffer management right on a dual-core chip like the ESP32-S3 was one of
 
 The ESP32 subclass uses `BufferRTOS` — a FreeRTOS StreamBuffer wrapper that provides safe cross-core data transfer. The TX side uses a short write timeout (5 ms) so the audio copier blocks briefly when the buffer is full, while the USB callback side never blocks. The RX side is fully non-blocking on both ends.
 
-On the RP2040 (single-core), a simple `RingBuffer` is sufficient since there's no cross-core contention.
+On single-core targets (RP2040 without FreeRTOS, and the UNO R4/Renesas), a lock-free `RingBuffer`/`RingBufferSPSC` is sufficient since there's no cross-core contention. When FreeRTOS is active on RP2040, the library switches to the `BufferRTOS`-based variant instead (see [FreeRTOS Task](#freertos-task-rp2040--freertos-only) above).
 
 ## Composite USB Devices
 
@@ -281,7 +314,96 @@ void setup() {
 }
 ```
 
-The default endpoint addresses (0x83, 0x03, 0x84, 0x85) are chosen to avoid conflicts with CDC, which uses 0x81, 0x82, and 0x02.
+Endpoint addresses are allocated automatically (see [Endpoint Addresses](#endpoint-addresses) above) and steer clear of whatever CDC has already reserved, so no manual coordination is needed. On platforms with fixed endpoint numbers (nRF52, UNO R4/Renesas) the defaults are already chosen to avoid the core's built-in CDC/HID endpoints — see [Arduino UNO R4](#arduino-uno-r4-renesas) below for that platform's specifics.
+
+## Arduino UNO R4 (Renesas)
+
+Support for the UNO R4 / Nano R4 (Renesas RA4M1) was blocked for a while: the stock
+`arduino:renesas_uno` core (as of the released version 1.6.0) builds one fixed,
+hardcoded composite USB descriptor (CDC + HID + MSD) with no hook for a third-party
+class driver to append its own interface — unlike RP2040's
+`TinyUSBDevice.addInterface()` or ESP32's `tinyusb_enable_interface()`. That's now
+fixed upstream: `USB.h`/`USB.cpp` gained a `__USBGetCustomInterfaceDescriptor()` hook
+(mirroring the existing `__USBGetHIDReport()` pattern) that lets an external interface
+append itself to the composite descriptor. **This hook is not yet in a released core
+version** — it needs a build of `arduino:renesas_uno` newer than 1.6.0. Once it ships,
+`USBAudioDeviceRenesas` (implementing the same `USBAudioBackend`/`USBAudioDeviceBase`
+pattern as `USBAudioDeviceESP32`/`USBAudioDeviceTinyUSB`, reusing
+`USBAudioBackendTinyUSB` as-is since this core runs TinyUSB internally via its own
+`dcd_rusb2.c` Device Controller Driver) works out of the box.
+
+**Status, hardware-verified on a real UNO R4 Minima: both directions work.**
+
+- **RX_MODE (speaker, host → device) works correctly.** Confirmed with `aplay` streaming
+  an 8-second 44.1kHz/stereo/16-bit test tone: the device's received-byte counter climbed
+  at exactly the expected real-time rate (~176,400 bytes/s) for the whole file, `aplay`
+  completed with no underrun/xrun errors, and `SerialUSB` logging kept working
+  the entire time.
+- **TX_MODE (microphone, device → host) works correctly.** Confirmed with `arecord`
+  capturing a 6-second 44.1kHz/stereo/16-bit stream of a generated sine wave: full
+  amplitude range (`max 0.999969`, `RMS 0.4996`), the correct tone, no dropouts, and
+  `SerialUSB` logging stayed live throughout.
+
+Getting TX_MODE working required going around a real bug, not anything in this library:
+the version of TinyUSB the `arduino:renesas_uno` core bundles (pinned to an
+Aug-2023-era snapshot of the `arduino/tinyusb` fork) has a broken isochronous-IN path in
+`dcd_rusb2.c` — adding an IN audio endpoint left `ep_in` never getting set on
+`SET_INTERFACE`, and separately, the FIFO-ready wait (`pipe_wait_for_ready()`) could spin
+forever with the USB IRQ masked if the host hadn't started draining the pipe yet, freezing
+the whole MCU (breaking EP0 control requests and CDC output along with it, not just
+audio). **The fix: replace `extras/tinyusb` in the core with the official upstream
+`hathach/tinyusb` release `0.21.0`** (verified: symlinks in `cores/arduino/tinyusb/*`
+into `extras/tinyusb/src/*` still resolve unchanged, so no other core files need
+updating). This resolved both issues outright — no manual patching needed on top of the
+plain 0.21.0 checkout. If you swap in `extras/tinyusb`, do a **full replacement** of the
+directory tree (not a partial `git checkout <tag> -- .`, which leaves stale files behind
+for anything the newer tree renamed or restructured — e.g. `usbd_control.c` no longer
+exists as a separate file in 0.21.0 — and produces confusing signature-mismatch build
+errors between old and new files).
+
+For the record: the exact upstream commit that *directly* fixes the FIFO-wait hang
+(`7b1eb4f86`, "dcd(rusb2): iso alloc/activate; bound the FIFO-ready wait") landed on
+`hathach/tinyusb`'s unreleased `master` branch on 2026-07-09, after the `0.21.0` tag
+(2026-06-30) — so `0.21.0` doesn't contain that specific commit, yet testing showed
+TX_MODE working correctly on it anyway. Whatever regressed the `ep_in`-never-set behavior
+between the old fork base and 0.21.0 was apparently fixed as a side effect of general
+upstream progress in the ~3 years between those two points, independent of the FIFO-wait
+fix. If a future TinyUSB update ever regresses this again, `master` HEAD is the fallback
+with the confirmed, named fix.
+
+### Requires building with `-DNO_USB`
+
+The core's `main.cpp` calls `__USBStart()` — which builds and permanently caches the
+composite descriptor — automatically at boot, before the sketch's `setup()` runs,
+unless the board defines `NO_USB` (UNO R4 WiFi already does this by default; Minima and
+Nano R4 don't). Since our Audio interface must be registered *before* that first build,
+`USBAudioDeviceRenesas::beginUSB()` calls `__USBStart()` itself, from your sketch's
+`begin()` call — which only works if the core's own automatic call is disabled. Add
+`-DNO_USB` yourself for Minima/Nano R4, e.g.:
+
+```bash
+arduino-cli compile --fqbn arduino:renesas_uno:minima --build-property "build.extra_flags=-DNO_USB" your_sketch
+```
+
+(or a `boards.local.txt`/`platform.local.txt` override for the Arduino IDE). With
+`NO_USB` defined, the `Serial` macro maps to a plain UART instead of native-USB CDC —
+use `SerialUSB` explicitly if you also want USB serial alongside audio, same as the
+[composite device pattern](#composite-usb-devices) above.
+
+### Other UNO R4-specific notes
+
+- **Endpoint addresses are fixed**, not dynamically allocated — this core has no
+  `allocEndpoint()`/`tinyusb_get_free_in_endpoint()` equivalent. Defaults (`0x85` IN,
+  `0x05` OUT, `0x86` feedback, `0x87` interrupt) are chosen to avoid the core's
+  built-in CDC/HID/MSD endpoints; override via `USB_AUDIO_EP_IN`/`_OUT`/`_FB`/`_INT` if
+  you need different ones.
+- **`vid`/`pid`/`manufacturer`/`product`/`serial` in `USBAudioConfig` are not
+  applicable** on this platform — the whole composite device (CDC + HID + Audio)
+  shares the one board-level identity the core's `USB.cpp` compiles in.
+- The RA4M1's USB peripheral has only 2 isochronous-capable pipes, which limits it to
+  2 simultaneous ISO endpoints. This matches how `enable_feedback_ep` is already scoped
+  to RX-only mode elsewhere in this driver, so it's never actually a limit in practice
+  through this library's configuration surface.
 
 ## Testing
 
@@ -326,5 +448,7 @@ aplay -D hw:Audio test_tone.wav
 ```
 
 The code is available in the [arduino-audio-tools](https://github.com/pschatzmann/arduino-audio-tools) library under `src/AudioTools/Communication/USB/`. Examples are in `examples/examples-communication/usb/`.
+
+Feedback and bug reports are welcome — this is a complex protocol stack and real-world testing across different hosts and use cases is invaluable.
 
 Further info can be found in my [TinyUSB related blogs](https://www.pschatzmann.ch/home/tag/tinyusb/).
