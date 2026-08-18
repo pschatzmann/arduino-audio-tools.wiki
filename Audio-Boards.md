@@ -156,6 +156,55 @@ LRCLK  | WS         | GPIO 15
 DAC    | RXSDA      | GPIO 22
 ADC    | TXSDA      | GPIO 32
 
+## 2.8inch ESP32-S3 Display (Hosyond and similar)
+
+<img src="https://raw.githubusercontent.com/pschatzmann/arduino-audio-tools/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display/image.png" alt="2.8inch ESP32-S3 Display" width="300" />
+
+A cheap ESP32-S3 board (sold under several brand names, e.g. Hosyond - see [this reference](https://www.lcdwiki.com/2.8inch_ESP32-S3_Display)) that combines audio and a display on one PCB:
+
+- 2.8", 240x320 ILI9341 SPI display with FT6336G capacitive touch
+- ES8311 I2S audio codec + FM8002E speaker amp + on-board MEMS microphone
+- microSD card slot, wired as 4-bit SDIO (`SD_MMC`), not SPI
+- WS2812 RGB LED, battery voltage ADC, boot button, spare GPIO header
+
+Its pins are already defined as `ESP32S3HosyondDisplay` in [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoards/ESP32S3HosyondDisplay.h), so audio just works with `AudioBoardStream`:
+
+```C++
+#include "AudioTools.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
+
+AudioInfo info(44100, 2, 16);
+SineWaveGenerator<int16_t> sineWave;
+GeneratedSoundStream<int16_t> sound(sineWave);
+AudioBoardStream out(ESP32S3HosyondDisplay);
+StreamCopy copier(out, sound);
+
+void setup(void) {
+  Serial.begin(115200);
+  auto config = out.defaultConfig(TX_MODE);
+  config.copyFrom(info);
+  out.begin(config);
+  out.setVolume(0.5f);
+  sineWave.begin(info, N_B4);
+}
+
+void loop() { copier.copy(); }
+```
+
+#### Pins
+
+Func                 | Pins
+---------------------|----------------------------------------------------
+LCD SPI              | CS=10, DC=46, SCK=12, MOSI=11, MISO=13, RST=shared with EN, BL=45
+Touch I2C (FT6336G)  | SDA=16, SCL=15, RST=18, IRQ=17
+Codec I2C (ES8311)   | SDA=16, SCL=15 (same bus as touch)
+Codec I2S            | MCLK=4, BCK=5, WS=7, DOUT=8, DIN=6
+PA enable (FM8002E)  | IO1, active low
+SD (4-bit SDIO)      | SCK=38, CMD=40, D0=39, D1=41, D2=48, D3=47
+RGB LED              | IO42 (WS2812-compatible)
+
+Full example set (`audio-out`, `audio-in`, `sd-test`, `player-sdmmc`, `lcd-test`, `led-test`), all confirmed on real hardware, is at [examples/examples-custom-boards/esp32-s3-240x320-lcd-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display) - see that directory's README for board-specific gotchas (e.g. this board needs `CDCOnBoot=cdc` for `Serial` output to show up, and the ILI9341 panel needs display inversion enabled for correct colors).
+
 # Boards using SPI
 
 ## VS1053 Audio Codec Modules
