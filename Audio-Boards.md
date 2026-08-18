@@ -158,10 +158,8 @@ ADC    | TXSDA      | GPIO 32
 
 ## 2.8inch ESP32-S3 Display 
 
-https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png
 <img src="https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png" alt="2.8inch ESP32-S3 Display" width="300" />
-
-<img src="https://raw.githubusercontent.com/pschatzmann/arduino-audio-tools/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display/image.png" alt="2.8inch ESP32-S3 Display" width="300" />
+<img src="https://www.lcdwiki.com/images/3/35/ES3C28P-04.png" alt="2.8inch ESP32-S3 Display" width="300" />
 
 A cheap ESP32-S3 board (sold under several brand names, e.g. Hosyond - see [this reference](https://www.lcdwiki.com/2.8inch_ESP32-S3_Display)) that combines audio and a display on one PCB:
 
