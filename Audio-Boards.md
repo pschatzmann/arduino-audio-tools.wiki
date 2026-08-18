@@ -161,7 +161,7 @@ ADC    | TXSDA      | GPIO 32
 <img src="https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png" alt="2.8inch ESP32-S3 Display" width="300" />
 <img src="https://www.lcdwiki.com/images/3/35/ES3C28P-04.png" alt="2.8inch ESP32-S3 Display" width="300" />
 
-A cheap ESP32-S3 board (sold under several brand names, e.g. Hosyond  - see [this reference](https://www.lcdwiki.com/2.8inch_ESP32-S3_Display)) that combines audio and a display on one PCB:
+A cheap ESP32-S3 board (sold under several brand names, e.g. Hosyond, Ozobot  - see [this reference](https://www.lcdwiki.com/2.8inch_ESP32-S3_Display)) that combines audio and a display on one PCB:
 
 - 2.8", 240x320 ILI9341 SPI display with FT6336G capacitive touch
 - ES8311 I2S audio codec + FM8002E speaker amp + on-board MEMS microphone
