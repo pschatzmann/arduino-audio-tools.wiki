@@ -159,8 +159,7 @@ ADC    | TXSDA      | GPIO 32
 ## 2.8inch ESP32-S3 Display 
 
 https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png
-<img src="https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png
-" alt="2.8inch ESP32-S3 Display" width="300" />
+<img src="https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png" alt="2.8inch ESP32-S3 Display" width="300" />
 
 <img src="https://raw.githubusercontent.com/pschatzmann/arduino-audio-tools/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display/image.png" alt="2.8inch ESP32-S3 Display" width="300" />
 
@@ -170,6 +169,7 @@ A cheap ESP32-S3 board (sold under several brand names, e.g. Hosyond - see [this
 - ES8311 I2S audio codec + FM8002E speaker amp + on-board MEMS microphone
 - microSD card slot, wired as 4-bit SDIO (`SD_MMC`), not SPI
 - WS2812 RGB LED, battery voltage ADC, boot button, spare GPIO header
+- 8MB PSRAM
 
 Its pins are already defined as `ESP32S3HosyondDisplay` in [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoards/ESP32S3HosyondDisplay.h), so audio just works with `AudioBoardStream`:
 
