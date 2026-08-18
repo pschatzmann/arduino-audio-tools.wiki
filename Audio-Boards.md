@@ -156,7 +156,11 @@ LRCLK  | WS         | GPIO 15
 DAC    | RXSDA      | GPIO 22
 ADC    | TXSDA      | GPIO 32
 
-## 2.8inch ESP32-S3 Display (Hosyond and similar)
+## 2.8inch ESP32-S3 Display 
+
+https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png
+<img src="https://www.lcdwiki.com/images/d/d7/ES3C28P-03.png
+" alt="2.8inch ESP32-S3 Display" width="300" />
 
 <img src="https://raw.githubusercontent.com/pschatzmann/arduino-audio-tools/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display/image.png" alt="2.8inch ESP32-S3 Display" width="300" />
 
