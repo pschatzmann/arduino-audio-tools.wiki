@@ -1,3 +1,18 @@
+## Table of Contents
+
+- [Boards with an I2S Audio Chip](#boards-with-an-i2s-audio-chip)
+  - [ESP32-A1S Based Audio Boards (AudioKit, Lyrat)](#esp32-a1s-based-audio-boards-audiokit-lyrat)
+  - [ES8388 Audio Codec Module](#es8388-audio-codec-module)
+  - [WM8960 Audio Codec Modules](#wm8960-audio-codec-modules)
+    - [PI WM8960 Hat](#pi-wm8960-hat)
+    - [WM8960 Audio Board](#wm8960-audio-board)
+  - [2.8" ESP32-S3 Display](#28-esp32-s3-display)
+  - [Guition ESP32-S3 4.3" 480x272 Capacitive Touch Display](#guition-esp32-s3-43-480x272-capacitive-touch-display)
+- [Boards using SPI](#boards-using-spi)
+  - [VS1053 Audio Codec Modules](#vs1053-audio-codec-modules)
+- [Analog Boards](#analog-boards)
+  - [ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4inch LCD TFT Module](#esp32-arduino-lvgl-wifibluetooth-development-board-24inch-lcd-tft-module)
+
 # Boards with an I2S Audio Chip
 
 You can use many boards or modules which are using __I2S__ based __audio codecs__ that need to be configured. In this case you usually have both a DAC and an ADC available which needs to be __configured via I2C__ before it can be used. 
