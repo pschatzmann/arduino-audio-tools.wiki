@@ -207,6 +207,78 @@ RGB LED              | IO42 (WS2812-compatible)
 
 Full example set (`audio-out`, `audio-in`, `sd-test`, `player-sdmmc`, `lcd-test`, `led-test`), all confirmed on real hardware, is at [examples/examples-custom-boards/esp32-s3-240x320-lcd-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display) - see that directory's README for board-specific gotchas (e.g. this board needs `CDCOnBoot=cdc` for `Serial` output to show up, and the ILI9341 panel needs display inversion enabled for correct colors).
 
+## Guition ESP32-S3 4.3" 480x272 Capacitive Touch Display
+
+Sold under several names (Guition JC4827W543, Sunton ESP32-8048S043, and
+similar) - a 4.3" board that combines audio and a display on one PCB:
+
+- 4.3", 480x272, New Vision NV3041A display over QSPI (1 clock, 1 CS, 4
+  data lines, no HSYNC/VSYNC/DE - not the RGB-parallel interface other
+  480x272 boards in this family use)
+- GT911 capacitive touch, I2C
+- NS4168 I2S speaker amp only - no codec, no onboard mic
+- microSD card, wired as SD_MMC (1-bit) - also accessible over plain SPI
+  on the same physical pins
+- 8MB PSRAM
+
+There's no `AudioBoardStream` board entry for this one (no codec), so
+audio is plain `I2SStream`:
+
+```C++
+#include "AudioTools.h"
+
+AudioInfo info(44100, 2, 16);
+SineWaveGenerator<int16_t> sineWave;
+GeneratedSoundStream<int16_t> sound(sineWave);
+I2SStream out;
+StreamCopy copier(out, sound);
+
+void setup(void) {
+  Serial.begin(115200);
+  auto config = out.defaultConfig(TX_MODE);
+  config.copyFrom(info);
+  config.pin_bck = 42;
+  config.pin_ws = 2;
+  config.pin_data = 41;
+  out.begin(config);
+
+  sineWave.begin(info, N_B4);
+  sineWave.setAmplitude(4000);  // I2SStream has no setVolume()
+}
+
+void loop() { copier.copy(); }
+```
+
+#### Pins
+
+Func                 | Pins
+---------------------|----------------------------------------------------
+QSPI LCD (NV3041A)   | CS=45, SCLK=47, D0=21, D1=48, D2=40, D3=39, Backlight=1, clock 32MHz
+Touch I2C (GT911)    | SDA=8, SCL=4, INT=3, RST=38, address 0x5D
+Audio I2S (NS4168)   | BCK=42, WS=2, DATA=41
+SD (SD_MMC, 1-bit)   | CLK=12, CMD=11, D0=13 (DAT3/GPIO10 wired but unused in code)
+SD (SPI, alternative)| CS=10, MOSI=11, CLK=12, MISO=13 - same physical pins as SD_MMC
+
+This board needs `PSRAM=opi` and `CDCOnBoot=cdc` (e.g. FQBN
+`esp32:esp32:esp32s3:CDCOnBoot=cdc,PSRAM=opi`) - the default FQBN has
+PSRAM disabled, and without `CDCOnBoot=cdc`, `Serial` routes to the
+UART0 pins instead of the native USB port.
+
+Its QSPI display and GT911 touch controller are supported in
+[TinyGPU](https://github.com/pschatzmann/TinyGPU) via
+`TinyGPU/DisplayDriverQSPI.h` (`DisplayDriverQSPI`, a base class for the
+family of QSPI TFT/AMOLED controllers - NV3041A, ST77916, CO5300,
+SH8601, AXS15231B, ...; `NV3041ADriver` is the concrete NV3041A driver)
+and `TinyGPU/TouchDriver.h` (`TouchDriverGT911`).
+
+Full example set (`lcd-test`, `lcd-test-gfx`, `audio-out`, `sdmmc-test`,
+`sd-test`, `player-sdmmc`) is at
+[examples/examples-custom-boards/esp32-s3-480x272-guition-capacitive-touch-lcd-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-480x272-guition-capacitive-touch-lcd-display) -
+see that directory's README for full pin/build details. `lcd-test-gfx`
+uses [Arduino_GFX](https://github.com/moononournation/Arduino_GFX) and
+[TAMC_GT911](https://github.com/TAMCTec/gt911-arduino) instead of
+TinyGPU.
+
 # Boards using SPI
 
 ## VS1053 Audio Codec Modules
