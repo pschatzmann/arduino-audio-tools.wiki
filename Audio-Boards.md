@@ -209,6 +209,8 @@ Full example set (`audio-out`, `audio-in`, `sd-test`, `player-sdmmc`, `lcd-test`
 
 ## Guition ESP32-S3 4.3" 480x272 Capacitive Touch Display
 
+<img src="https://devices.esphome.io/_astro/guition-jc4827w543c.B-ZcWGnM_25kTMs.webp" alt="Guition JC4827W543C" width="300" />
+
 Sold under several names (Guition JC4827W543, Sunton ESP32-8048S043, and
 similar) - a 4.3" board that combines audio and a display on one PCB:
 
