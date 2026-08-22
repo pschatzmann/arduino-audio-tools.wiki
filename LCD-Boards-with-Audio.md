@@ -4,6 +4,12 @@ All the boards mentioned here provide an __LCD screen__, can output __audio to a
 
 All the boards which are based on an ESP32 also provide __WiFi support__, so you can also easily implement a __streaming radio__ with just a few lines of code.
 
+## Table of Contents
+
+- [2.4" ESP32 Arduino LVGL WIFI&Bluetooth Development Board LCD TFT Module](#24-esp32-arduino-lvgl-wifibluetooth-development-board-lcd-tft-module)
+- [2.8" ESP32-S3 Display](#28-esp32-s3-display)
+- [4.3" Guition ESP32-S3 480x272 Capacitive Touch Display](#43-guition-esp32-s3-480x272-capacitive-touch-display)
+- [4.3" Guition ESP32-P4 480x800 MIPI-DSI Touch Display](#43-guition-esp32-p4-480x800-mipi-dsi-touch-display)
 
 ## 2.4" ESP32 Arduino LVGL WIFI&Bluetooth Development Board LCD TFT Module
 
@@ -144,4 +150,79 @@ see that directory's README for full pin/build details. `lcd-test-gfx`
 uses [Arduino_GFX](https://github.com/moononournation/Arduino_GFX) and
 [TAMC_GT911](https://github.com/TAMCTec/gt911-arduino) instead of
 TinyGPU.
+
+## 4.3" Guition ESP32-P4 480x800 MIPI-DSI Touch Display
+
+Guition JC4880P443C_I_W - **Status: UNTESTED**, written without access to
+this hardware (see the example directory's README for details). A 4.3"
+board that combines audio and a display on one PCB:
+
+- 4.3", 480x800, ST7701S display over MIPI-DSI (2-lane)
+- GT911 capacitive touch, I2C (shared bus with the codec)
+- ES8311 I2S audio codec + NS4150 speaker amp
+- ESP32-P4 (dual-core RISC-V) + ESP32-C6 Wi-Fi/BT co-processor over SDIO
+  (ESP-Hosted)
+- microSD card via SDMMC (4-bit), separate bus from the C6's Wi-Fi SDIO
+- 32MB QSPI PSRAM, 16MB QIO flash
+
+There's no `AudioBoardStream` board entry for this one, so audio uses
+the generic ES8311 board (`GenericES8311`) from
+[arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver),
+with I2S pins and the codec's `Wire` bus set up manually:
+
+```C++
+#include "AudioTools.h"
+#include "AudioTools/AudioLibs/AudioBoardStream.h"
+
+AudioInfo info(44100, 2, 16);
+SineWaveGenerator<int16_t> sineWave;
+GeneratedSoundStream<int16_t> sound(sineWave);
+AudioBoardStream out(GenericES8311);
+StreamCopy copier(out, sound);
+
+void setup(void) {
+  Serial.begin(115200);
+  Wire.begin(7, 8);  // SDA, SCL - shared with touch
+
+  auto config = out.defaultConfig(TX_MODE);
+  config.copyFrom(info);
+  config.pin_bck = 12;
+  config.pin_ws = 10;
+  config.pin_data = 9;
+  config.pin_mck = 13;
+  out.begin(config);
+  out.setVolume(0.5f);
+
+  pinMode(11, OUTPUT);   // NS4150 amp enable
+  digitalWrite(11, HIGH);
+
+  sineWave.begin(info, N_B4);
+}
+
+void loop() { copier.copy(); }
+```
+
+#### Pins
+
+Func                 | Pins
+---------------------|----------------------------------------------------
+Display (ST7701S MIPI-DSI) | RST=5, Backlight=23 (LEDC PWM); DSI is 2 PHY lanes @ 500Mbps, not GPIOs
+Touch I2C (GT911)    | SDA=7, SCL=8 (shared with codec I2C), RST=3, address 0x5D
+Audio I2S (ES8311)   | MCLK=13, BCK=12, WS=10, DOUT=9, DIN=48
+Codec I2C (ES8311)   | SDA=7, SCL=8 (same bus as touch)
+Amp enable (NS4150)  | GPIO11 (polarity assumed active-high, unconfirmed)
+SD (SDMMC, 4-bit)    | CLK=43, CMD=44, D0=39, D1=40, D2=41, D3=42
+Wi-Fi/BT (ESP32-C6 over ESP-Hosted SDIO) | CLK=18, CMD=19, D0=14, D1=15, D2=16, D3=17, C6 reset=54
+
+Its ST7701S MIPI-DSI panel is supported in
+[TinyGPU](https://github.com/pschatzmann/TinyGPU) via a new
+`DisplayDriverDSI`/`ST7701Driver` (DBI command-channel + DPI
+video-channel), and touch uses TinyGPU's existing, MCU-agnostic
+`TouchDriverGT911`.
+
+Full example set (`lcd-test`, `audio-out`, `audio-in`, `sdmmc-test`,
+`player-sdmmc`, `wifi-test`, `web-radio`) is at
+[examples/examples-custom-boards/esp32-p4-480x800-guition-mipi-dsi-touch-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-p4-480x800-guition-mipi-dsi-touch-display) -
+see that directory's README for full pin/build details and the
+engineering-sample-silicon risk noted there.
 
