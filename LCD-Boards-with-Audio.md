@@ -1,4 +1,4 @@
-## ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4inch LCD TFT Module
+## 2.4" ESP32 Arduino LVGL WIFI&Bluetooth Development Board LCD TFT Module
 
 <img src="https://pschatzmann.github.io/Resources/img/s-l500.png" alt="ESP32" width="30%" />
 
