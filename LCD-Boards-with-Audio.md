@@ -93,8 +93,7 @@ similar) - a 4.3" board that combines audio and a display on one PCB:
   on the same physical pins
 - 8MB PSRAM
 
-There's no `AudioBoardStream` board entry for this one (no codec), so
-audio is plain `I2SStream`:
+There's no codec, so audio is using a plain `I2SStream`:
 
 ```C++
 #include "AudioTools.h"
@@ -164,7 +163,7 @@ hardware. A 4.3" board that combines audio and a display on one PCB:
 - microSD card via SDMMC (4-bit), separate bus from the C6's Wi-Fi SDIO
 - 32MB QSPI PSRAM, 16MB QIO flash
 
-There's no `AudioBoardStream` board entry for this one, so audio uses
+There's no specific board entry for this one, so audio uses
 the generic ES8311 board (`GenericES8311`) from
 [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver),
 with I2S pins and the codec's `Wire` bus set up manually:
