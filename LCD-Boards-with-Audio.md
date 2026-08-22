@@ -153,9 +153,8 @@ TinyGPU.
 
 ## 4.3" Guition ESP32-P4 480x800 MIPI-DSI Touch Display
 
-Guition JC4880P443C_I_W - **Status: UNTESTED**, written without access to
-this hardware (see the example directory's README for details). A 4.3"
-board that combines audio and a display on one PCB:
+Guition JC4880P443C_I_W - **Status: TESTED**, confirmed working on real
+hardware. A 4.3" board that combines audio and a display on one PCB:
 
 - 4.3", 480x800, ST7701S display over MIPI-DSI (2-lane)
 - GT911 capacitive touch, I2C (shared bus with the codec)
@@ -210,7 +209,7 @@ Display (ST7701S MIPI-DSI) | RST=5, Backlight=23 (LEDC PWM); DSI is 2 PHY lanes 
 Touch I2C (GT911)    | SDA=7, SCL=8 (shared with codec I2C), RST=3, address 0x5D
 Audio I2S (ES8311)   | MCLK=13, BCK=12, WS=10, DOUT=9, DIN=48
 Codec I2C (ES8311)   | SDA=7, SCL=8 (same bus as touch)
-Amp enable (NS4150)  | GPIO11 (polarity assumed active-high, unconfirmed)
+Amp enable (NS4150)  | GPIO11, active-high
 SD (SDMMC, 4-bit)    | CLK=43, CMD=44, D0=39, D1=40, D2=41, D3=42
 Wi-Fi/BT (ESP32-C6 over ESP-Hosted SDIO) | CLK=18, CMD=19, D0=14, D1=15, D2=16, D3=17, C6 reset=54
 
@@ -223,6 +222,5 @@ video-channel), and touch uses TinyGPU's existing, MCU-agnostic
 Full example set (`lcd-test`, `audio-out`, `audio-in`, `sdmmc-test`,
 `player-sdmmc`, `wifi-test`, `web-radio`) is at
 [examples/examples-custom-boards/esp32-p4-480x800-guition-mipi-dsi-touch-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-p4-480x800-guition-mipi-dsi-touch-display) -
-see that directory's README for full pin/build details and the
-engineering-sample-silicon risk noted there.
+see that directory's README for full pin/build details.
 
