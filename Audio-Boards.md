@@ -10,8 +10,6 @@
   - [Guition ESP32-S3 4.3" 480x272 Capacitive Touch Display](#guition-esp32-s3-43-480x272-capacitive-touch-display)
 - [Boards using SPI](#boards-using-spi)
   - [VS1053 Audio Codec Modules](#vs1053-audio-codec-modules)
-- [Analog Boards](#analog-boards)
-  - [ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4inch LCD TFT Module](#esp32-arduino-lvgl-wifibluetooth-development-board-24inch-lcd-tft-module)
 
 # Boards with an I2S Audio Chip
 
@@ -310,20 +308,4 @@ The [VS1053Stream](https://pschatzmann.github.io/arduino-audio-tools/classaudio_
 Here are [some examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-vs1053).
 
 __Dependencies:__ Details how to install the required HAL library can be found in the [arduino-vs1053 project](https://github.com/pschatzmann/arduino-vs1053.git) 
-
-# Analog Boards
-## ESP32 Arduino LVGL WIFI&Bluetooth Development Board 2.4inch LCD TFT Module
-
-<img src="https://pschatzmann.github.io/Resources/img/s-l500.png" alt="ESP32" width="50%" />
-
-This is a cool ESP32 based board that comes with
-
-- a 2.4inch LCD TFT Module with capacitive touch 
-- a built in mono amplifier
-- a SD drive
-- a multicolor LED
-
-Just connect a speaker to the SPEAK pins and select the [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html) as output device!
-
-The biggest drawback however is that there is __no PSRAM__!
 
