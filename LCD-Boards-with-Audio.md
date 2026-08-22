@@ -1,3 +1,8 @@
+## Overivew
+
+All the boards mentioned here provide an __LCD screen__, can output __audio to a speaker__ and have a __SD drive__ for storing plentiy of audion files. So this is perfect platform for implementing some audio or video players.
+
+
 ## 2.4" ESP32 Arduino LVGL WIFI&Bluetooth Development Board LCD TFT Module
 
 <img src="https://pschatzmann.github.io/Resources/img/s-l500.png" alt="ESP32" width="30%" />
