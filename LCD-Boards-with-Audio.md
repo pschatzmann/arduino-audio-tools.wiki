@@ -2,6 +2,8 @@
 
 All the boards mentioned here provide an __LCD screen__, can output __audio to a speaker__ and have a __SD drive__ for storing plentiy of audion files. So this is perfect platform for implementing some audio or video players.
 
+All the boards which are based on an ESP32 also provide __WiFi support__, so you can also easily implement a __streaming radio__ with just a few lines of code.
+
 
 ## 2.4" ESP32 Arduino LVGL WIFI&Bluetooth Development Board LCD TFT Module
 
