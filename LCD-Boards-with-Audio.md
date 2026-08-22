@@ -171,12 +171,12 @@ with I2S pins and the codec's `Wire` bus set up manually:
 
 ```C++
 #include "AudioTools.h"
-#include "AudioTools/AudioLibs/AudioBoardStream.h"
+#include "AudioTools/AudioLibs/I2SCodecStream.h"
 
 AudioInfo info(44100, 2, 16);
 SineWaveGenerator<int16_t> sineWave;
 GeneratedSoundStream<int16_t> sound(sineWave);
-AudioBoardStream out(GenericES8311);
+I2SCodecStream out(GenericES8311);
 StreamCopy copier(out, sound);
 
 void setup(void) {
