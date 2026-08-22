@@ -64,7 +64,7 @@ RGB LED              | IO42 (WS2812-compatible)
 
 Full example set (`audio-out`, `audio-in`, `sd-test`, `player-sdmmc`, `lcd-test`, `led-test`), all confirmed on real hardware, is at [examples/examples-custom-boards/esp32-s3-240x320-lcd-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display) - see that directory's README for board-specific gotchas (e.g. this board needs `CDCOnBoot=cdc` for `Serial` output to show up, and the ILI9341 panel needs display inversion enabled for correct colors).
 
-## Guition ESP32-S3 4.3" 480x272 Capacitive Touch Display
+## 4.3" Guition ESP32-S3 480x272 Capacitive Touch Display
 
 <img src="https://devices.esphome.io/_astro/guition-jc4827w543c.B-ZcWGnM_25kTMs.webp" alt="Guition JC4827W543C" width="300" />
 
