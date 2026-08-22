@@ -39,16 +39,16 @@ A cheap ESP32-S3 board (sold under several brand names, e.g. Hosyond, Ozobot  - 
 - WS2812 RGB LED, battery voltage ADC, boot button, spare GPIO header
 - 8MB PSRAM
 
-Its pins are already defined as `ESP32S3HosyondDisplay` in [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoards/ESP32S3HosyondDisplay.h), so audio just works with `AudioBoardStream`:
+Its pins are already defined as `ESP32S3HosyondDisplay` in [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoards/ESP32S3HosyondDisplay.h), so audio just works with `I2SCodecStream`:
 
 ```C++
 #include "AudioTools.h"
-#include "AudioTools/AudioLibs/AudioBoardStream.h"
+#include "AudioTools/AudioLibs/I2SCodecStream.h"
 
 AudioInfo info(44100, 2, 16);
 SineWaveGenerator<int16_t> sineWave;
 GeneratedSoundStream<int16_t> sound(sineWave);
-AudioBoardStream out(ESP32S3HosyondDisplay);
+I2SCodecStream out(ESP32S3HosyondDisplay);
 StreamCopy copier(out, sound);
 
 void setup(void) {
