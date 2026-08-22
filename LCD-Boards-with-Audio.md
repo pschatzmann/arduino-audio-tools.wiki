@@ -152,6 +152,9 @@ TinyGPU.
 
 ## 4.3" Guition ESP32-P4 480x800 MIPI-DSI Touch Display
 
+
+<img src="https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/pic/productmanager-productpic/9f2edf60fa8c11f0aef03747cedb56c9/Directory/1_1769414232150.webp" alt="Guition JC4880P443C_I_W" width="300" />
+
 Guition JC4880P443C_I_W - **Status: TESTED**, confirmed working on real
 hardware. A 4.3" board that combines audio and a display on one PCB:
 
