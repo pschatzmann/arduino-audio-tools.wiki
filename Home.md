@@ -12,6 +12,7 @@
   - [External TDM DACs](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-TDM-DACs)
   - [External ADCs and Microphones](https://github.com/pschatzmann/arduino-audio-tools/wiki/External-ADC)
   - [Configurable Audio Boards and Modules](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards)
+  - [LCD Boards with Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/LCD-Boards-with-Audio)
 ### Basic Functionality
 - [Examples](https://github.com/pschatzmann/arduino-audio-tools/wiki/Examples)
 - [DSP Libraries](https://github.com/pschatzmann/arduino-audio-tools/wiki/DSP-Libraries)
