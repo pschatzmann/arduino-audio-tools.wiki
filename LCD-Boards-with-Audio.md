@@ -1,6 +1,6 @@
-## Overivew
+## Overview
 
-All the boards mentioned here provide an __LCD screen__, can output __audio to a speaker__ and have a __SD drive__ for storing plentiy of audion files. So this is perfect platform for implementing some audio or video players.
+All the boards mentioned here provide an __LCD screen__, can output __audio to a speaker__ and have a __SD drive__ for storing plenty of audio files. So this is perfect platform for implementing some audio or video players.
 
 All the boards which are based on an ESP32 also provide __WiFi support__, so you can also easily implement a __streaming radio__ with just a few lines of code.
 
@@ -15,16 +15,51 @@ All the boards which are based on an ESP32 also provide __WiFi support__, so you
 
 <img src="https://pschatzmann.github.io/Resources/img/s-l500.png" alt="ESP32" width="30%" />
 
-This is a cool ESP32 based board that comes with
+Also sold under the name **ESP32-2432S028R** / "ESP32 Cheap Yellow Display" (CYD). This is a cool ESP32 based board that comes with
 
-- a 2.4inch LCD TFT Module with capacitive touch 
-- a built in mono amplifier
-- a SD drive
-- a multicolor LED
+- a 2.4", 240x320 ILI9341 SPI TFT with CST816S capacitive touch (I2C)
+- a built in mono amplifier driven from the ESP32's internal DAC (analog output, not I2S)
+- a SD drive, wired over its own dedicated SPI bus
+- a multicolor (discrete R/G/B) LED
 
-Just connect a speaker to the SPEAK pins and select the [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html) as output device!
+Just connect a speaker to the SPEAK pins and select the [AnalogAudioStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_analog_audio_stream.html) as output device - this board has no I2S bus at all, audio comes straight off the ESP32's internal DAC pins (GPIO25/26):
+
+```C++
+#include "AudioTools.h"
+
+AudioInfo info(44100, 1, 16);
+SineWaveGenerator<int16_t> sineWave;
+GeneratedSoundStream<int16_t> sound(sineWave);
+AnalogAudioStream out;
+StreamCopy copier(out, sound);
+
+void setup(void) {
+  Serial.begin(115200);
+  auto config = out.defaultConfig(TX_MODE);
+  config.copyFrom(info);
+  out.begin(config);
+
+  sineWave.begin(info, N_B4);
+}
+
+void loop() { copier.copy(); }
+```
 
 The biggest drawback however is that there is __no PSRAM__!
+
+#### Pins
+
+Func                    | Pins
+------------------------|----------------------------------------------------
+LCD SPI (ILI9341)       | CS=15, DC=2, SCK=14, MOSI=13, MISO=12, RST=not wired, BL=27
+Touch I2C (CST816S)     | SDA=33, SCL=32, IRQ=36 (no RST pin wired)
+SD (SPI, separate bus)  | SCK=18, MISO=19, MOSI=23, CS=5
+RGB LED (discrete)      | R=4, G=16, B=17, active low
+Audio (internal DAC)    | no I2S bus on this board - use `AnalogAudioStream`, GPIO25/26
+
+Its ILI9341 display and CST816S touch controller are supported in [TinyGPU](https://github.com/pschatzmann/TinyGPU) via `TinyGPU/Boards/LCDBoardsESP32.h` as `LCDBoardGuitionESP32_LVGL_2_4Display` (aliases `ESP32_2432S028R`, `ESP32CheapYellowDisplay`) - this is the same pinout TinyGPU's own examples (e.g. `examples/color-test`) are tested against.
+
+Example set (`screen`, `led`, `sd`) is at [examples/examples-custom-boards/esp32-240x320-smart-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-240x320-smart-display).
 
 ## 2.8" ESP32-S3 Display 
 
@@ -76,6 +111,8 @@ SD (4-bit SDIO)      | SCK=38, CMD=40, D0=39, D1=41, D2=48, D3=47
 RGB LED              | IO42 (WS2812-compatible)
 
 Full example set (`audio-out`, `audio-in`, `sd-test`, `player-sdmmc`, `lcd-test`, `led-test`), all confirmed on real hardware, is at [examples/examples-custom-boards/esp32-s3-240x320-lcd-display](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-240x320-lcd-display) - see that directory's README for board-specific gotchas (e.g. this board needs `CDCOnBoot=cdc` for `Serial` output to show up, and the ILI9341 panel needs display inversion enabled for correct colors).
+
+Its ILI9341 display and FT6336G touch controller are also supported in [TinyGPU](https://github.com/pschatzmann/TinyGPU) via `TinyGPU/Boards/LCDBoardsESP32.h` as `LCDBoardESP32S3_2_8Display` (aliases `FBBA0125_002`, `ESP32S3HosyondDisplay`) - note that TinyGPU's `ESP32S3HosyondDisplay` alias (`tinygpu` namespace, display+touch only) shares its name with arduino-audio-driver's `ESP32S3HosyondDisplay` board struct (`audio_driver` namespace, codec+I2S only) but the two are unrelated types that must be combined by hand if you want both display and codec initialized via TinyGPU. TinyGPU also leaves the touch IRQ pin unused (register polling instead) since its idle polarity wasn't confirmed on real hardware.
 
 ## 4.3" Guition ESP32-S3 480x272 Capacitive Touch Display
 
@@ -140,7 +177,9 @@ Its QSPI display and GT911 touch controller are supported in
 `TinyGPU/DisplayDriverQSPI.h` (`DisplayDriverQSPI`, a base class for the
 family of QSPI TFT/AMOLED controllers - NV3041A, ST77916, CO5300,
 SH8601, AXS15231B, ...; `NV3041ADriver` is the concrete NV3041A driver)
-and `TinyGPU/TouchDriver.h` (`TouchDriverGT911`).
+and `TinyGPU/TouchDriver.h` (`TouchDriverGT911`). The complete board
+class combining both is `LCDBoardGuitionESP32S3_4_3Display` (alias
+`JC4827W543C_I`) in `TinyGPU/Boards/LCDBoardsESP32.h`.
 
 Full example set (`lcd-test`, `lcd-test-gfx`, `audio-out`, `sdmmc-test`,
 `sd-test`, `player-sdmmc`) is at
@@ -218,7 +257,18 @@ Its ST7701S MIPI-DSI panel is supported in
 [TinyGPU](https://github.com/pschatzmann/TinyGPU) via a new
 `DisplayDriverDSI`/`ST7701Driver` (DBI command-channel + DPI
 video-channel), and touch uses TinyGPU's existing, MCU-agnostic
-`TouchDriverGT911`.
+`TouchDriverGT911`. The complete board class, combining display, touch,
+Wi-Fi SDIO and SD_MMC pin setup in one `begin()`, is
+`LCDBoardGuitionESP32H4_4_3Display` (alias `JC4880P443C_I_W`) in
+`TinyGPU/Boards/LCDBoardsESP32.h` - the "H4" in the class name is
+historical/for API compatibility, the actual chip is the ESP32-P4. It
+also exposes a `battery()` helper (ADC2 channel 4, calibrated,
+returns 0-100%) and a `setAmplifierActive(bool)` call to enable the
+NS4150 amp explicitly. Note: the TF card socket's power LDO
+(`TF_VCC`, a separate power-LDO channel recorded from the board's BSP,
+unrelated to the battery ADC channel) is not yet switched on by
+`begin()` - if `SD_MMC.begin()` fails on your unit, try driving that
+LDO on first.
 
 Full example set (`lcd-test`, `audio-out`, `audio-in`, `sdmmc-test`,
 `player-sdmmc`, `wifi-test`, `web-radio`) is at
