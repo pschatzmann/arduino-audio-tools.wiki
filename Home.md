@@ -58,5 +58,11 @@
 
 ### Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=pschatzmann/arduino-audio-tools&type=Date)](https://star-history.com/#pschatzmann/arduino-audio-tools&Date)
+<a href="https://www.star-history.com/?repos=pschatzmann%2Farduino-audio-tools&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pschatzmann/arduino-audio-tools&type=date&theme=dark&legend=top-left&sealed_token=lhVbEcmZlpcn33SQHThc1KxoojmLp9EKu6mz1xiwrEV8riJ-DoL3aEZ5a7ukdtmsr64iklw65VMzDZm3q0N7oYifsI2PaQwBiKox8lFDQWWOBsSFyjV9uw" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pschatzmann/arduino-audio-tools&type=date&legend=top-left&sealed_token=lhVbEcmZlpcn33SQHThc1KxoojmLp9EKu6mz1xiwrEV8riJ-DoL3aEZ5a7ukdtmsr64iklw65VMzDZm3q0N7oYifsI2PaQwBiKox8lFDQWWOBsSFyjV9uw" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=pschatzmann/arduino-audio-tools&type=date&legend=top-left&sealed_token=lhVbEcmZlpcn33SQHThc1KxoojmLp9EKu6mz1xiwrEV8riJ-DoL3aEZ5a7ukdtmsr64iklw65VMzDZm3q0N7oYifsI2PaQwBiKox8lFDQWWOBsSFyjV9uw" />
+ </picture>
+</a>
 
