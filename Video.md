@@ -15,13 +15,24 @@ Here is an overview of the most frequent audio formats by container format with 
 Format | AVI | MPG | MP4 | Description
 -------|-----|-----|-----|--------------------------------------------------
 PCM    |  X  |  X  |     | uncompressed, high quality, large files
-MP3    |  X  |     | (X) | very common, lossy compression
-AAC    |__X__|  X  |__X__| efficient lossy compression
+MP3    |__X__|     | (X) | very common, lossy compression
+AAC    |  X  |  X  |__X__| efficient lossy compression
 ADPCM  |  X  |     |     | older compressed audio format
 MP2    |     |__X__|     | MPEG-1 Layer II audio
 Opus   |     |     | (X) | Codec developed Internet Engineering Task Force (IETF)
 
+## Video Encoding Formats
 
+Video Codec | AVI | MPG | MP4 | Description
+-- | -- | -- | -- | --
+MPEG-1 |   | X |   | Older MPEG video standard
+MPEG-2 |   | X |   | DVD/broadcast video
+MPEG-4 Part 2 (DivX/Xvid) | X |   | X | Older MPEG-4 video
+H.264 / AVC | (X) | (X) | X | Very common modern video codec
+H.265 / HEVC |   | (X) | X | Efficient modern codec
+AV1 |   |   | (X) | Newer, highly efficient codec
+
+</body></html>
 
 
 
