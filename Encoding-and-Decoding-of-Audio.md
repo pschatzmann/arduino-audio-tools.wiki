@@ -193,6 +193,7 @@ Please note:
 - You can provide the URLStream object in the constructor of the MultiDecoder, so that the system can look up the mime type from the http response.
 - The [MimeDetector](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_mime_detector.html) contains different alternatives predefined implementations that you can use when you [add a decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_decoder.html#a559f519d8332873c347fa30b7d81b78f).
 - If you don't want to rely on the automatic determination you can select the decoder by calling the [selectDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_decoder.html#a43e932d48021b3527f68b4e1c70024cd) method.
+- You can use the predefined [DecoderHelix](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_decoder_helix.html) class to achieve the same as described above.
 
 
 ## Decoding on the Input Side
