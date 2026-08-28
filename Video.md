@@ -23,16 +23,12 @@ Opus   |     |     | (X) | Codec developed Internet Engineering Task Force (IETF
 
 ## Video Encoding Formats
 
-Video Codec | AVI | MPG | MP4 | Description
--- | -- | -- | -- | --
-MPEG-1 |   | X |   | Older MPEG video standard
-MPEG-2 |   | X |   | DVD/broadcast video
-MPEG-4 Part 2 (DivX/Xvid) | X |   | X | Older MPEG-4 video
-H.264 / AVC | (X) | (X) | X | Very common modern video codec
-H.265 / HEVC |   | (X) | X | Efficient modern codec
-AV1 |   |   | (X) | Newer, highly efficient codec
+Video Codec | AVI | MPG | MP4| Description
+--          | --  | --  | -- | --
+MPEG-2      |     | X   |    | DVD/broadcast video
+H.264       | (X) | (X) | X  | Very common modern video codec
+MJPEG       | X  |      | X  | Motion JEPG (Most efficient format on Microcontrollers
 
-</body></html>
 
 
 
