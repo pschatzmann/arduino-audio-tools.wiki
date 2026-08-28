@@ -1,4 +1,4 @@
-This library supports the recording and playback of video which contains both video frames and audio. Different container formats are used to store video on audio together in the same file.
+This library supports the recording and playback of video which contains both video frames and audio. Different __container formats__ are used to store __video on audio together__ in the same file.
 
 ## Container Formats
 
