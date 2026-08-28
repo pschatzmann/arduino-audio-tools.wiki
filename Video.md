@@ -37,11 +37,18 @@ MJPEG       |__X__|     |__X__| Motion JEPG (Most efficient format on Microcontr
 
 The function to extract audio and video from a container is called __demuxing__.The audio needs to be fed into an audio decoder and the video into a video decoder.
 
+### Demuxers
+
 Here are the supported Demuxers:
 
 - [DemuxerAVI](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_demuxer_a_v_i.html)
 - [DemuxerMPG](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_demuxer_m_p_g.html)
 - [DemuxerMP4](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_demuxer_m_p4.html)
+
+### Audio Decoders
+
+Details can be found in the generic [Audio Codec documentation](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio).
+
 
 
 
