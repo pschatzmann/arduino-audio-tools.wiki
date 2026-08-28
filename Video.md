@@ -33,6 +33,25 @@ MPEG-2      |     |__X__|    | DVD/broadcast video
 H.264       | (X) | (X) | X  | Very common modern video codec
 MJPEG       |__X__|     |__X__| Motion JEPG (Most efficient format on Microcontrollers
 
+## Playing a Video
+
+The function to extract audio and video from a container is called __demuxing__.The audio needs to be fed into an audio decoder and the video into a video decoder.
+
+Here are the supported Demuxers:
+
+- [DemuxerAVI](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_demuxer_a_v_i.html)
+- [DemuxerMPG](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_demuxer_m_p_g.html)
+- [DemuxerMP4](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_demuxer_m_p4.html)
+
+
+
+
+
+
+  
+
+
+
 
 
 
