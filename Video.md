@@ -8,7 +8,7 @@ Sometimes you can also find the __MPG__ (MPEG digital video and audio). As it na
 
 On the desktop you can also find __MP4__ (formally MPEG-4 Part 14). If you are careful and know what you are doing you can also use it on a Microcontroller. The core issue is that you need to read all the metadata first in order to be able to decode the video and audio and this requires a lot of RAM, or you use some direct access using Files or store the metadata temporarily in some files. 
 
-## Audio Formats
+## Audio Encoding Formats
 
 Here is an overview of the most frequent audio formats by container format with the most frequently used variant in bold: 
 
