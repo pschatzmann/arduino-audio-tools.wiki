@@ -23,11 +23,13 @@ Opus   |     |     | (X) | Codec developed Internet Engineering Task Force (IETF
 
 ## Video Encoding Formats
 
+Here is the corresponding overview for the supported video encoding formats what we can use on Microcontrollers:
+
 Video Codec | AVI | MPG | MP4| Description
 --          | --  | --  | -- | --
-MPEG-2      |     | X   |    | DVD/broadcast video
+MPEG-2      |     |__X__|    | DVD/broadcast video
 H.264       | (X) | (X) | X  | Very common modern video codec
-MJPEG       | X  |      | X  | Motion JEPG (Most efficient format on Microcontrollers
+MJPEG       |__X__|     |__X__| Motion JEPG (Most efficient format on Microcontrollers
 
 
 
