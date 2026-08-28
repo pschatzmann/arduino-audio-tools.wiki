@@ -10,13 +10,15 @@ On the desktop you can also find __MP4__ (formally MPEG-4 Part 14). If you are c
 
 ## Audio Formats
 
+Here is an overview of the most frequent audio formats by container format. 
+
 Format | AVI | MPG | MP4 | Description
 -------|-----|-----|-----|--------------------------------------------------
 PCM    |  X  |  X  |     | uncompressed, high quality, large files
 MP3    |  X  |     | (X) | very common, lossy compression
-AAC    |  X  |  X  |  X  | efficient lossy compression
+AAC    |__X__|  X  |__X__| efficient lossy compression
 ADPCM  |  X  |     |     | older compressed audio format
-MP2    |     |  X  |     | MPEG-1 Layer II audio
+MP2    |     |__X__|     | MPEG-1 Layer II audio
 Opus   |     |     | (X) | Codec developed Internet Engineering Task Force (IETF)
 
 
