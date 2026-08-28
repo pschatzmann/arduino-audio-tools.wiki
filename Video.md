@@ -10,7 +10,7 @@ On the desktop you can also find __MP4__ (formally MPEG-4 Part 14). If you are c
 
 ## Audio Formats
 
-Here is an overview of the most frequent audio formats by container format. 
+Here is an overview of the most frequent audio formats by container format with the most frequently used variant in bold: 
 
 Format | AVI | MPG | MP4 | Description
 -------|-----|-----|-----|--------------------------------------------------
