@@ -29,9 +29,9 @@ Here is the corresponding overview for the supported video encoding formats what
 
 Video Codec | AVI | MPG | MP4| Description
 --          | --  | --  | -- | --
+MJPEG       |__X__|     |__X__| Motion JEPG (Most efficient format on Microcontrollers
 MPEG-2      |     |__X__|    | DVD/broadcast video
 H.264       | (X) | (X) | X  | Very common modern video codec
-MJPEG       |__X__|     |__X__| Motion JEPG (Most efficient format on Microcontrollers
 
 ## Playing a Video
 
@@ -48,6 +48,19 @@ Here are the supported Demuxers:
 ### Audio Decoders
 
 Details can be found in the generic [Audio Codec documentation](https://github.com/pschatzmann/arduino-audio-tools/wiki/Encoding-and-Decoding-of-Audio).
+
+### Video Decoders
+
+Format | Class           | Library
+-------|-----------------|----------------
+MJPEG  | [MJPEGDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_j_p_e_g_decoder.html) | [TinyJPEG](https://github.com/pschatzmann/TinyJPEG)
+MPEG-2 | [MPGDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p_g_decoder.html) | [TinyMPGDecoder](https://github.com/pschatzmann/TinyMPG)     
+H.264  | [H264Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_decoder.html) | [TinyH264](https://github.com/pschatzmann/TinyH264)
+
+
+
+
+
 
 
 
