@@ -21,6 +21,8 @@ ADPCM  |  X  |     |     | older compressed audio format
 MP2    |     |__X__|     | MPEG-1 Layer II audio
 Opus   |     |     | (X) | Codec developed Internet Engineering Task Force (IETF)
 
+PCM files are uncompressed and not only use a lot of space, but also require a lot of bandwidth, so they should be avoided on microcontrollers: However if you prefer to use it anyhow, I suggest to go for 8 bit mono only.
+
 ## Video Encoding Formats
 
 Here is the corresponding overview for the supported video encoding formats what we can use on Microcontrollers:
