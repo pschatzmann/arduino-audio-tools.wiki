@@ -82,6 +82,7 @@ Library  | Class           | Include                     | Function     | Format
 [codec-amr](https://github.com/pschatzmann/codec-amr) | [AMRNBDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_m_r_n_b_decoder.html) | AudioCodecs/CodecAMRNB.h | Decoding | AMR narrowband | Speech 
 [codec-amr](https://github.com/pschatzmann/codec-amr) | [AMRWBEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_m_r_w_b_encoder.html) | AudioCodecs/CodecAMRWB.h | Encoding | AMR wideband | Speech 
 [codec-amr](https://github.com/pschatzmann/codec-amr) | [AMRWBDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_m_r_w_b_decoder.html) | AudioCodecs/CodecAMRWB.h | Decoding | AMR wideband | Speech 
+[codec-ac3](https://github.com/pschatzmann/codec-ac3) | [AC3AudioDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_c3_audio_decoder.html) | AudioCodecs/CodecAC3.h | Decoding | AC-3 (Dolby Digital) | Audio 
 
 
 ## Container
