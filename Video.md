@@ -20,6 +20,7 @@ AAC    |  X  |  X  |__X__| efficient lossy compression
 ADPCM  |  X  |     |     | older compressed audio format
 MP2    |     |__X__|     | MPEG-1 Layer II audio
 Opus   |     |     | (X) | Codec developed Internet Engineering Task Force (IETF)
+AC-3   |  X  |     | (X) | Dolby Digital, common on DVD/broadcast rips - needs [codec-ac3](https://github.com/pschatzmann/codec-ac3) (AC3AudioDecoder)
 
 PCM files are uncompressed and not only use a lot of space, but also require a lot of bandwidth, so they should be avoided on microcontrollers: However if you prefer to use it anyhow, I suggest to go for 8 bit mono only.
 
