@@ -64,14 +64,14 @@ Then in `loop()`: `if (player.copy() == 0) { file.close(); ... }`.
 #### Lifecycle
 
 - **Constructors**: video-only, or video+audio (with `AudioOutput&`, `Print&`, or `AudioStream&` — picks the most specific overload so audio-info notifications reach the real output).
-- **`begin(Stream&)`**: wires everything up — video decoder's output/output-source, `video_sync` as the demuxer's video sink, optionally the audio chain (audio clock if `setUseAudioClock(true)`) — then calls `default_demuxer.begin()`.
+- **`begin(Stream&)`**: wires everything up — video decoder's output/output-source, `video_sync` as the demuxer's video sink, optionally the audio chain (audio clock unless `setUseAudioClock(false)`) — then calls `default_demuxer.begin()`.
 - **`copy()`**: reads one buffer's worth (default 1024 bytes, `setBufferSize()`) from the source, keeps `video_sync`'s fps synced with the demuxer's parsed rate, writes it into the demuxer (retrying on partial accepts). Returns bytes copied, `0` when source is exhausted — same convention as `CodecCopy`.
 - **`copyAll()`**: blocking loop calling `copy()` until it returns 0.
 - **`end()`** tears the pipeline down (stops `video_sync`'s background render task, decoders, demuxer); **`setActive(false)`** just pauses `copy()`/`copyAll()` without tearing down.
 
 #### Audio clock caveat
 
-`setUseAudioClock()` defaults to `false` — video is paced against wall-clock time. Only opt in if there's a real, continuously-delivering audio track; wiring the clock against silent/absent audio stalls video forever (this bit `decode-mp4.ino` historically, per the class comment).
+`setUseAudioClock()` defaults to `true` — as soon as an audio output is wired, video is paced against its actual playback progress instead of wall-clock time (the common case for content carrying both tracks). Call `setUseAudioClock(false)` to opt back out if the "audio" track never actually delivers bytes (silent/absent audio) — wiring the clock against a track like that stalls video forever waiting for a clock that never moves (this bit `decode-mp4.ino` historically, per the class comment). Video-only playback (no audio output wired) is always paced against wall-clock time regardless of this setting.
 
 #### VideoPlayerFull ([VideoPlayerFull.h](src/AudioTools/Video/VideoPlayerFull.h))
 
