@@ -105,19 +105,21 @@ Almost every frame here is classified "I" (`MJPEGDecoder::isKeyFrame()` always r
 #### MPGDecoder ([TinyMPG](https://github.com/pschatzmann/TinyMPG), MPEG-1)
 
 ```
-ffmpeg -i in.mkv -vf "scale=176:144,fps=24" -c:v mpeg1video -g 15 -bf 0 \
+ffmpeg -i in.mkv -vf "scale=176:144,fps=8" -c:v mpeg1video -g 15 -bf 0 \
   -q:v 5 -c:a mp2 -b:a 128k output176x144.mpg
 ```
 
-`-bf 0` disables B-pictures (TinyMPG decodes I/P only - see `MPGDecoder::isMpeg1KeyFrame()`'s own comment); without it, expect `hadOutput()` to report false on some `write()` calls as B-picture reordering holds a decoded frame back (see `VideoOutput::hadOutput()`'s own comment) - harmless, but it changes what "one write() = one frame" means for your own diagnostics. A simpler recipe with no bitrate/GOP tuning also works, just less predictably: `ffmpeg -i in.mkv -vf "scale=176:144,fps=24" -c:v mpeg1video -q:v 5 -c:a mp2 -b:a 128k output176x144.mpg`.
+`-bf 0` disables B-pictures - **not optional in practice**: TinyMPG only decodes I/P (see `MPGDecoder::isMpeg1KeyFrame()`'s own comment), so a stream that still contains B-pictures doesn't just cost a few held-back `hadOutput()==false` calls (see `VideoOutput::hadOutput()`'s own comment) - real playback with a B-frame-containing file has been reported as choppy with actual decode errors, not just the ordinary catch-up/resync warnings. `-g 15` keeps the GOP short for the same fast-recovery-after-a-resync reason as `H264Decoder`'s recipe above.
 
-**Measured** (same board/method as `H264Decoder` above):
+**fps needs real headroom, more than the other two codecs here**: an earlier version of this recipe used `fps=24` (matching the source's own frame rate) - on the same board as the measured table below, that produced only ~9-11 fps actual output against `avg render ms - P` around 75-78 ms (implying a ceiling of only `1000/77 ≈ 13 fps` even before audio contention, and the audio chapter above), a constant stream of "falling behind"/"dropping P frames" warnings, and visibly choppy playback. `fps=8` in the recipe above leaves real margin under that ceiling instead of running right up against it - see "Measuring your own board" up top rather than assuming MPGDecoder is as fast as `H264Decoder`'s numbers below might suggest.
+
+**Measured** (same board/method as `H264Decoder` above, this `fps=8`/`-g 15`/`-bf 0` recipe, video-only per the caveat above):
 
 Container | Frames | Avg fps | Avg ms - I | Avg ms - P | Avg ms - overall
 ----------|--------|---------|------------|------------|------------------
 MPG | 436 (36 I / 400 P) | 16.6 | 49.9 | 57.9 | 57.2
 
-Interestingly P-frames cost *more* than I-frames here (unlike H264Decoder above) - TinyMPG's P-frame motion compensation overhead apparently outweighs the I-frame's larger intra-only payload on this board/content.
+Interestingly P-frames cost *more* than I-frames here (unlike H264Decoder above) - TinyMPG's P-frame motion compensation overhead apparently outweighs the I-frame's larger intra-only payload on this board/content. This is also why MPGDecoder needs more fps headroom than the table alone suggests: a video-only 16.6 fps average, with real playback (audio decode competing, per the caveat above) pushing P-frame cost up further still.
 
 ### MP4 Decoding: Known Challenges & Solutions
 
