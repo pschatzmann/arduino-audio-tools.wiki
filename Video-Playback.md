@@ -164,6 +164,16 @@ Then in `loop()`: `if (player.copy() == 0) { file.close(); ... }`.
 - **`copyAll()`**: blocking loop calling `copy()` until it returns 0.
 - **`end()`** tears the pipeline down (stops `video_sync`'s background render task, decoders, demuxer); **`setActive(false)`** just pauses `copy()`/`copyAll()` without tearing down.
 
+#### Multicore: audio and video decoding on separate cores
+
+`copy()` (source read → demux → audio decode) always runs on whichever core calls `loop()`/`copy()` — on Arduino-ESP32 that's core 1 by default. Video decode + paced render already run on their own background FreeRTOS task inside `PacedVideoOutput`, so no extra queue or task needs to be built to split the work — just pin that existing task to the other core:
+
+```cpp
+player.setTaskParameters(4096 /* stack words */, 5 /* priority */, 0 /* core */);
+```
+
+Call this before `begin()`. With `core = 0`, video decoding/rendering runs on core 0 while audio decode stays on core 1 (wherever `loop()` runs) — audio and video decode are then already running on separate cores with no further changes. `core = -1` (the default) leaves task placement to the scheduler.
+
 #### Audio clock caveat
 
 `setUseAudioClock()` defaults to `true` — as soon as an audio output is wired, video is paced against its actual playback progress instead of wall-clock time (the common case for content carrying both tracks). Call `setUseAudioClock(false)` to opt back out if the "audio" track never actually delivers bytes (silent/absent audio) — wiring the clock against a track like that stalls video forever waiting for a clock that never moves (this bit `decode-mp4.ino` historically, per the class comment). Video-only playback (no audio output wired) is always paced against wall-clock time regardless of this setting.
