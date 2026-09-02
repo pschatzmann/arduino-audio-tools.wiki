@@ -28,6 +28,91 @@ H.264  | [H264DecoderESP32S3](https://pschatzmann.github.io/arduino-audio-tools/
 | - | [MultiVideoDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_video_decoder.html) | add one ore multiple decoders
 | - | [MultiVideoDecoderFull](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_video_decoder_full.html) | MJPEG, MPEG-3 and H.264 support
 
+### Realistic Resolution & Frame Rate
+
+The video files these decoders were written against are QCIF-ish (176×144) at a handful of frames/second - **not** the original source resolution/fps of whatever you're transcoding from. A microcontroller-class board (ESP32-S3, no GPU) cannot software-decode a 720p/24fps H.264 stream in real time, and even hardware-accelerated decode (`H264DecoderESP32S3`) is built around small frames. Feeding a decoder full-resolution/full-fps source content doesn't fail outright - it just falls permanently behind, and `PacedVideoOutput` spends the whole file dropping frames and resyncing (see "Falling behind" above) instead of ever catching up.
+
+**Recommendation**: downscale to **176×144** and reduce the frame rate to something your specific board+decoder can actually sustain - measure it, don't guess (see "Measuring your own board" below). All the ffmpeg recipes in this chapter start from that baseline; adjust `scale=`/`fps=` for your own panel/content, but keep expectations proportional - doubling either dimension roughly triples decode+render cost.
+
+#### Measuring your own board
+
+[`sd-measure-fps.ino`](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/measure-fps/sd-measure-fps) benchmarks real, achievable decode(+display) throughput for a file on your own board: no audio decode, no `PacedVideoOutput` pacing - just demux → decode → display, back to back, as fast as `CodecCopy` can feed bytes in. It auto-detects container (AVI/MP4/MPG) and codec (H264/MJPEG/MPEG-1) via `MultiVideoDemuxerFull`/`MultiVideoDecoderFull`, and reports (via [`OutputFPSMeter`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_output_f_p_s_meter.html), also usable standalone) the fps actually achieved plus an I-/P-frame breakdown - exactly the ceiling `PacedVideoOutput` itself needs to stay under. Run this against your own file/board *before* picking an fps for your ffmpeg encode and a `setSchedulingDelayMs()`/`setQueueBytes()`/... tuning for actual playback.
+
+#### H264Decoder ([TinyH264](https://github.com/pschatzmann/TinyH264))
+
+```
+ffmpeg -i in.mkv -vf "scale=176:144,fps=7" -pix_fmt yuv420p -c:v libx264 \
+  -profile:v baseline -level 3.0 -g 15 -crf 28 output176x144.avi
+```
+
+Baseline profile is required (TinyH264 is a baseline-only decoder - no B-frames, no CABAC); `-g 15` keeps GOPs short so a dropped/resynced backlog recovers quickly (see "Falling behind" above).
+
+If baseline decode is still too slow for your board, a more constrained encode trades visual quality for a much cheaper per-frame decode - no B-frames, no CABAC, no 8×8 transform, simplified motion estimation, a short GOP, and a low bitrate cap:
+
+```
+ffmpeg -i in.mkv -vf "scale=176:144,fps=8" -pix_fmt yuv420p -c:v libx264 \
+  -profile:v baseline -level 2.0 -preset veryfast -tune zerolatency \
+  -x264-params "bframes=0:ref=1:weightp=0:cabac=0:8x8dct=0:me=dia:subme=0" \
+  -g 7 -keyint_min 7 -sc_threshold 0 \
+  -b:v 200k -maxrate 250k -bufsize 250k output176x144-lowpower.avi
+```
+
+**Measured** ([`sd-measure-fps.ino`](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/measure-fps/sd-measure-fps), Hosyond ESP32-S3 2.8" Display - ILI9341 SPI panel, `setScaleToFit(true)`, decode+display combined, steady-state after warm-up):
+
+Container | Frames | Avg fps | Avg ms - I | Avg ms - P | Avg ms - overall
+----------|--------|---------|------------|------------|------------------
+AVI (baseline recipe above) | 1638 (234 I / 1404 P) | 16.4 | 82.9 | 56.1 | 59.9
+MP4 (faststart, see "MP4 Decoding" below) | 264 (11 I / 253 P) | 15.7 | 76.2 | 62.1 | 62.6
+
+I-frames cost noticeably more than P-frames on this board (baseline profile still means a full intra decode per I-frame vs. motion-compensated P-frames) - a short GOP means paying that cost more often, so there's a real tradeoff between GOP length (recovery speed after a resync) and average throughput.
+
+#### H264DecoderESP32S3 ([codec-h264-ESP32S3](https://github.com/pschatzmann/codec-h264-ESP32S3))
+
+Same encode recipe as `H264Decoder` above (it decodes the same baseline Annex-B stream) - just swap the include (`AudioTools/Video/CodecH264ESP32S3.h`) and the decoder instance for the hardware/`esp_h264`-backed one on ESP32-S3 boards, no other pipeline change needed. Not yet benchmarked here - run `sd-measure-fps.ino` against your own board/file (swap `MultiVideoDecoderFull`'s registration, or wire it directly) to get real numbers; expect it to clear `H264Decoder`'s software numbers by a wide margin since decode moves off the CPU entirely, but display/SPI push (see "Audio/Video Synchronization" above - it's still on the CPU) becomes proportionally more of the total cost.
+
+#### MJPEGDecoder ([TinyJPEG](https://github.com/pschatzmann/TinyJPEG))
+
+```
+ffmpeg -i in.mkv -vf "scale=176:144,fps=7" -c:v mjpeg output176x144-mjpeg.avi
+```
+
+Every MJPEG frame is a complete, independently decodable image (no inter-frame prediction, no GOP to speak of) - simpler to decode per frame than H.264, but with no motion compensation to exploit, the same visual quality typically costs more bits/frame, so this trades CPU for bandwidth/storage compared to H264Decoder. Measured numbers pending a re-run (an early `OutputFPSMeter` version mis-measured this specific decoder - see its own class comment for why: `MJPEGDecoder::write()` only accumulates bytes, decoding happens in `flush()`, and the meter originally only timed/tallied `write()`).
+
+#### MPGDecoder ([TinyMPG](https://github.com/pschatzmann/TinyMPG), MPEG-1)
+
+```
+ffmpeg -i in.mkv -vf "scale=176:144,fps=24" -c:v mpeg1video -g 15 -bf 0 \
+  -q:v 5 -c:a mp2 -b:a 128k output176x144.mpg
+```
+
+`-bf 0` disables B-pictures (TinyMPG decodes I/P only - see `MPGDecoder::isMpeg1KeyFrame()`'s own comment); without it, expect `hadOutput()` to report false on some `write()` calls as B-picture reordering holds a decoded frame back (see `VideoOutput::hadOutput()`'s own comment) - harmless, but it changes what "one write() = one frame" means for your own diagnostics. A simpler recipe with no bitrate/GOP tuning also works, just less predictably: `ffmpeg -i in.mkv -vf "scale=176:144,fps=24" -c:v mpeg1video -q:v 5 -c:a mp2 -b:a 128k output176x144.mpg`.
+
+**Measured** (same board/method as `H264Decoder` above):
+
+Container | Frames | Avg fps | Avg ms - I | Avg ms - P | Avg ms - overall
+----------|--------|---------|------------|------------|------------------
+MPG | 436 (36 I / 400 P) | 16.6 | 49.9 | 57.9 | 57.2
+
+Interestingly P-frames cost *more* than I-frames here (unlike H264Decoder above) - TinyMPG's P-frame motion compensation overhead apparently outweighs the I-frame's larger intra-only payload on this board/content.
+
+### MP4 Decoding: Known Challenges & Solutions
+
+`DemuxerMP4` is a forward-only streaming demuxer (no seek needed against the incoming byte stream itself), which comes with some MP4-specific constraints beyond the resolution/fps guidance above:
+
+- **Requires "faststart" muxing** (`moov` before `mdat`). Without it, `DemuxerMP4` can't resolve the audio/video interleave without seeking, which it deliberately doesn't do against the live stream. Fix: `ffmpeg ... -movflags +faststart`, or remux an existing file with `ffmpeg -i in.mp4 -c copy -movflags +faststart out.mp4`.
+  - **Known ffmpeg pitfall**: applying `-movflags +faststart` in the *same* pass as encoding can, on some ffmpeg builds, produce a file with a duplicated `moov` atom and mismatched sample offsets (confirmed via `ffmpeg -v warning -i out.mp4 -f null -`: `"Found duplicated MOOV Atom. Skipped it"`, followed by garbled NAL sizes). Encode plain first, then faststart-remux as a **separate** copy pass:
+    ```
+    ffmpeg -i in.mkv -vf scale=176:144 -pix_fmt yuv420p -c:v libx264 \
+      -profile:v baseline -level 3.0 -g 25 -c:a aac output-plain.mp4
+    ffmpeg -i output-plain.mp4 -c copy -movflags +faststart output176x144.mp4
+    ```
+- **Video scope**: one H.264/`avc1` track only - HEVC is detected and skipped with a warning. No pixel decoder is bundled for anything else; `H264Decoder`/`H264DecoderESP32S3` are your only video decode options for MP4 content in this library.
+- **RAM-backed sample tables by default**: `DemuxerMP4` parses `stsz`/`stsc`/`stco`/`stts` into RAM as `moov` is parsed - a feature-length movie's tables can cost several MB, more than many boards have to spare. Two alternatives trade that RAM for something else instead of needing it all at once:
+  - `SourceSeekSampleTableStore` (see `decode-mp4-file.ino`) - keeps only the first table entry's file offset, seeks back into the original file to re-read entries on demand during `mdat` playback. No scratch storage needed, but the source must support `seek()` and stay open for the whole playback (won't work over a live, non-seekable HTTP stream).
+  - `SpoolFileSampleTableStore` (see `decode-mp4-spooled.ino`) - writes its own private scratch copy of each table to small spool files as `moov` streams past, then reads them back on demand. Works even against a non-seekable source (e.g. live HTTP), at the cost of real spool-file disk I/O and up to 8 scratch files (4 tables × up to 2 tracks).
+  - `VideoPlayerFull` doesn't cover either alternative - it always uses the RAM-backed default; drive `DemuxerMP4` directly (as both examples above do) if you need one of these instead.
+- **No `stts`/timing support**: `DemuxerMP4::write()` dispatches samples as soon as they're complete, with no built-in pacing of its own - exactly why `PacedVideoOutput` (see "Audio/Video Synchronization" above) exists as a separate stage rather than being redundant for MP4 specifically.
+
 ### The Video Player
 
 In order to simplfy the playback of videos we can use the [VideoPlayer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_video_player.html) class. It is the video counterpart of `AudioPlayer` — it wraps the whole demux → decode → sync → output pipeline behind one object driven by a single `copy()` call per `loop()`.
