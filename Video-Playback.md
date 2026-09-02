@@ -76,7 +76,15 @@ Same encode recipe as `H264Decoder` above (it decodes the same baseline Annex-B 
 ffmpeg -i in.mkv -vf "scale=176:144,fps=7" -c:v mjpeg output176x144-mjpeg.avi
 ```
 
-Every MJPEG frame is a complete, independently decodable image (no inter-frame prediction, no GOP to speak of) - simpler to decode per frame than H.264, but with no motion compensation to exploit, the same visual quality typically costs more bits/frame, so this trades CPU for bandwidth/storage compared to H264Decoder. Measured numbers pending a re-run (an early `OutputFPSMeter` version mis-measured this specific decoder - see its own class comment for why: `MJPEGDecoder::write()` only accumulates bytes, decoding happens in `flush()`, and the meter originally only timed/tallied `write()`).
+Every MJPEG frame is a complete, independently decodable image (no inter-frame prediction, no GOP to speak of) - simpler to decode per frame than H.264, but with no motion compensation to exploit, the same visual quality typically costs more bits/frame, so this trades CPU for bandwidth/storage compared to H264Decoder.
+
+**Measured** (same board/method as `H264Decoder` above):
+
+Container | Frames | Avg fps | Avg ms - I | Avg ms - overall
+----------|--------|---------|------------|------------------
+AVI (recipe above) | 351 (350 I / 1 P) | 22.9 | 42.9 | 42.9
+
+Almost every frame here is classified "I" (`MJPEGDecoder::isKeyFrame()` always returns true - see its own comment: MJPEG is effectively "all I-frames"), so the P column isn't meaningful on its own; the I/overall figures are what to compare against H264Decoder/MPGDecoder above. Noticeably faster per-frame than either at this resolution on this board, at the bandwidth/storage cost noted above.
 
 #### MPGDecoder ([TinyMPG](https://github.com/pschatzmann/TinyMPG), MPEG-1)
 
