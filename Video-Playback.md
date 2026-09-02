@@ -79,6 +79,45 @@ A subclass that pre-registers every video codec (H264/MJPEG/MPEG-1) and the comm
 
 One gap worth noting: it doesn't cover the seek-backed/spooled MP4 strategies (`decode-mp4-file.ino`/`decode-mp4-spooled.ino`) — those drive their `DemuxerMP4` directly instead of through `copy()`.
 
+### Audio/Video Synchronization
+
+A container's demuxer just hands bytes to whatever consumes them, as fast as it can parse them — a `Demuxer::write()` call has no idea what time it "should" be. Left alone, the video decoder would render every frame back-to-back, as fast as decode+display allows, with no relationship to how fast the audio is actually being played. [`PacedVideoOutput`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_paced_video_output.html) is the piece that fixes that: it sits between the demuxer's video output and the real decoder, buffers a small window of frames, and releases each one only once its own scheduled presentation time has arrived — timed against a clock.
+
+#### The clock: wall-clock vs. audio-derived
+
+`PacedVideoOutput::setAudioClock()` takes anything implementing `TimeSource` (a single `playbackTime()` method returning elapsed ms). Two flavors are used in practice:
+
+- **Wall-clock** (the default when no clock is set): `millis()`. Simple, but drifts against playback — a codec that occasionally decodes slower than real time for one frame doesn't "lose" that time against the wall clock, so playback creeps ahead of the audio over a long file.
+- **[`AudioTimeSourceStream`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_time_source_stream.html)** — a thin `AudioStream` wrapper you insert between the audio decoder and the real audio output (`EncodedAudioStream → AudioTimeSourceStream → AudioBoardStream/I2SStream`). Every `write()`/`readBytes()` call passing PCM bytes through it adds `bytes → ms` (derived from the stream's own `sample_rate`/`channels`/`bits_per_sample`) to a running total, returned by `playbackTime()`. This is *not* wall-clock time extrapolated forward — it's a pure sum of audio actually handed downstream, so it stalls exactly when the audio pipeline stalls (e.g. the caller is busy elsewhere in a shared demux loop) instead of drifting ahead of it. Pacing video against this instead of `millis()` is what keeps the two tracks in sync over an entire file, not just at the start.
+
+`VideoPlayer` wires this automatically: `setUseAudioClock()` defaults to `true`, so as soon as you give it an audio output it inserts its own `AudioTimeSourceStream` between the audio decoder and your output and calls `video_sync.setAudioClock()` for you — see the [VideoPlayer section](#the-video-player) above. Wiring it by hand (the pattern every `sd-*-video.ino` example used before `VideoPlayer` existed) looks like:
+
+```cpp
+AudioTimeSourceStream audioClock(out);      // out = your real audio output
+EncodedAudioStream audioOut(&audioClock, &audioDecoder);
+PacedVideoOutput videoSync(videoDecoder);
+videoSync.setAudioClock(audioClock);
+```
+
+**Caveat**: only wire a real, continuously-delivering audio track this way. A clock fed from a track that never actually produces bytes (silent/absent audio, or a demuxer that never calls into it) never advances — and video paced against a clock that never moves waits forever. This is exactly why `VideoPlayer` still lets you call `setUseAudioClock(false)` to fall back to wall-clock pacing when you know the content has no usable audio track.
+
+#### Per-frame scheduling
+
+Each frame handed to `PacedVideoOutput::write()` is tagged with a target presentation time: `frame_index / fps` (`fps` from `setFps()`, kept in sync with the demuxer's own parsed rate — `VideoPlayer::copy()` does this every call). The background render task waits until `clock.playbackTime() >= target time` before actually decoding+displaying that frame, so the *rate* frames render at follows the video's own encoded fps, anchored to wherever the clock currently is.
+
+`setSchedulingDelayMs()` adds a fixed correction on top of that target time. It exists because an `AudioTimeSourceStream` clock advances the moment PCM bytes are *accepted* by `write()` — not when they become audible. A typical `AudioBoardStream`/I2S output buffers `buffer_size * buffer_count` bytes internally before they actually reach the speaker, so without this correction every frame would render measurably *before* its matching audio is actually heard. Set it to roughly the output's own configured buffering latency (e.g. ~115 ms for a ~20 KB I2S buffer) to cancel that out — see each `sd-*-video.ino` example's own `setSchedulingDelayMs()` call for a worked value.
+
+#### Falling behind: dropping vs. resyncing
+
+Decode+render can't always keep up with the recording frame rate on a given board — a slow I-frame, a momentarily busy SD card, etc. `PacedVideoOutput` has two independent, escalating responses:
+
+1. **Dropping** (`setCatchUpThresholdFrames()`, default 1.0 frame period): once the most recently rendered frame was already this many frame-periods late, `write()` starts silently discarding non-keyframes *before* they're even queued, instead of letting the backlog grow further. Keyframes are never dropped this way (losing one would desync every dependent P-frame that follows it). `setIgnorePFrames()` goes further — it unconditionally drops every non-keyframe, regardless of lateness, for content where P-frame decode is simply too slow to ever be worth it (see `sd-mpg-video.ino`).
+2. **Resyncing**: dropping alone can only slow a backlog's growth, never shrink it — the producer can't deliver frames faster than real time either. Three independent triggers (`setResyncThresholdMs()`, `setResyncQueueFillFraction()`, `setMaxQueuedIFrames()`) each catch a *sustained* backlog from a different angle (how late the current frame is; how full the frame queue is; how many undrained keyframes are backed up). Once any fires, the render task gives up on the entire backlog, keeps only the freshest keyframe still in it, and jumps its schedule anchor forward to render that — a visible jump in playback, but one that recovers instead of lagging indefinitely. Any P-frame arriving right after a resync is discarded until a real keyframe resets the decoder's reference-frame state.
+
+#### Diagnostics
+
+`PacedVideoOutput::logTo(Print&)` (and its `VideoPlayer::logTo(Print&)` forwarder) prints a one-line-per-call summary — input/output fps, average render time (split I- vs. P-frame, plus a decode-vs-render split for decoders like `H264Decoder` that track it separately), frame/drop counts, and queue fill level — everything needed to tell "decode is too slow" apart from "the source can't keep up" apart from "this is all fine". Every `sd-*-video.ino` example calls it once a second from `loop()`.
+
 
 
 
