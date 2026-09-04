@@ -250,8 +250,20 @@ Each frame handed to `PacedVideoOutput::write()` is tagged with a target present
 
 Decode+render can't always keep up with the recording frame rate on a given board — a slow I-frame, a momentarily busy SD card, etc. [`PacedVideoOutput`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_paced_video_output.html) has two independent, escalating responses:
 
-1. **Dropping** (`setCatchUpThresholdFrames()`, default 1.0 frame period): once the most recently rendered frame was already this many frame-periods late, `write()` starts silently discarding non-keyframes *before* they're even queued, instead of letting the backlog grow further. Keyframes are never dropped this way (losing one would desync every dependent P-frame that follows it). `setIgnorePFrames()` goes further — it unconditionally drops every non-keyframe, regardless of lateness, for content where P-frame decode is simply too slow to ever be worth it (see `sd-mpg-video.ino`).
-2. **Resyncing**: dropping alone can only slow a backlog's growth, never shrink it — the producer can't deliver frames faster than real time either. Three independent triggers (`setResyncThresholdMs()`, `setResyncQueueFillFraction()`, `setMaxQueuedIFrames()`) each catch a *sustained* backlog from a different angle (how late the current frame is; how full the frame queue is; how many undrained keyframes are backed up). Once any fires, the render task gives up on the entire backlog, keeps only the freshest keyframe still in it, and jumps its schedule anchor forward to render that — a visible jump in playback, but one that recovers instead of lagging indefinitely. Any P-frame arriving right after a resync is discarded until a real keyframe resets the decoder's reference-frame state.
+1. **Dropping**: once the most recently rendered frame was already too far behind schedule, `write()` starts silently discarding non-keyframes *before* they're even queued, instead of letting the backlog grow further. Keyframes are never dropped this way (losing one would desync every dependent P-frame that follows it).
+
+   Method | Description
+   -------|------------
+   `setCatchUpThresholdFrames()` | How many frame-periods late the most recently rendered frame must be (default 1.0) before `write()` starts dropping non-keyframes ahead of the queue.
+   `setIgnorePFrames()` | Goes further than the threshold above — unconditionally drops every non-keyframe, regardless of lateness, for content where P-frame decode is simply too slow to ever be worth it (see `sd-mpg-video.ino`).
+
+2. **Resyncing**: dropping alone can only slow a backlog's growth, never shrink it — the producer can't deliver frames faster than real time either. Three independent triggers each catch a *sustained* backlog from a different angle (how late the current frame is; how full the frame queue is; how many undrained keyframes are backed up). Once any fires, the render task gives up on the entire backlog, keeps only the freshest keyframe still in it, and jumps its schedule anchor forward to render that — a visible jump in playback, but one that recovers instead of lagging indefinitely. Any P-frame arriving right after a resync is discarded until a real keyframe resets the decoder's reference-frame state.
+
+   Method | Description
+   -------|------------
+   `setResyncThresholdMs()` | Triggers a resync once the current frame is this many milliseconds behind its scheduled presentation time.
+   `setResyncQueueFillFraction()` | Triggers a resync once the frame queue has backed up to this fraction of its capacity.
+   `setMaxQueuedIFrames()` | Triggers a resync once this many undrained keyframes have piled up in the queue.
 
 #### Diagnostics
 
