@@ -66,6 +66,8 @@ For comparison, the same board/method with **MJPEG** instead of H264 (same audio
 
 #### H264Decoder ([TinyH264](https://github.com/pschatzmann/TinyH264))
 
+This decoder is implemented by the [`H264Decoder`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_decoder.html) class.
+
 ```
 ffmpeg -i in.mkv -vf "scale=176:144,fps=7" -pix_fmt yuv420p -c:v libx264 \
   -profile:v baseline -level 3.0 -g 15 -crf 28 output176x144.avi
@@ -94,9 +96,13 @@ I-frames cost noticeably more than P-frames on this board (baseline profile stil
 
 #### H264DecoderESP32S3 ([codec-h264-ESP32S3](https://github.com/pschatzmann/codec-h264-ESP32S3))
 
+This decoder is implemented by the [`H264DecoderESP32S3`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_decoder_e_s_p32_s3.html) class.
+
 Same encode recipe as [`H264Decoder`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_decoder.html) above (it decodes the same baseline Annex-B stream) - just swap the include (`AudioTools/Video/CodecH264ESP32S3.h`) and the decoder instance for the hardware/`esp_h264`-backed one on ESP32-S3 boards, no other pipeline change needed. Not yet benchmarked here - run `sd-measure-fps.ino` against your own board/file (swap [`MultiVideoDecoderFull`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_video_decoder_full.html)'s registration, or wire it directly) to get real numbers; expect it to clear [`H264Decoder`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_decoder.html)'s software numbers by a wide margin since decode moves off the CPU entirely, but display/SPI push (see [Audio/Video Synchronization](#audiovideo-synchronization) below - it's still on the CPU) becomes proportionally more of the total cost.
 
 #### MJPEGDecoder ([TinyJPEG](https://github.com/pschatzmann/TinyJPEG))
+
+This decoder is implemented by the [`MJPEGDecoder`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_j_p_e_g_decoder.html) class.
 
 ```
 ffmpeg -i in.mkv -vf "scale=176:144,fps=7" -c:v mjpeg output176x144-mjpeg.avi
@@ -113,6 +119,8 @@ AVI (recipe above) | 351 (350 I / 1 P) | 22.9 | 42.9 | 42.9
 Almost every frame here is classified "I" (`MJPEGDecoder::isKeyFrame()` always returns true - see its own comment: MJPEG is effectively "all I-frames"), so the P column isn't meaningful on its own; the I/overall figures are what to compare against H264Decoder/MPGDecoder above. Noticeably faster per-frame than either at this resolution on this board, at the bandwidth/storage cost noted above.
 
 #### MPGDecoder ([TinyMPG](https://github.com/pschatzmann/TinyMPG), MPEG-1)
+
+This decoder is implemented by the [`MPGDecoder`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p_g_decoder.html) class.
 
 ```
 ffmpeg -i in.mkv -vf "scale=176:144,fps=8" -c:v mpeg1video -g 15 -bf 0 \
