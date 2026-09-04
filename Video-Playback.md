@@ -175,7 +175,7 @@ Stream (source) → copy() → MultiVideoDemuxer
 - `default_video_decoder` — a [`MultiVideoDecoder`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_video_decoder.html), populated via `addVideoDecoder()`.
 - `default_audio_decoder` — a [`MultiDecoder`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_multi_decoder.html), populated via `addAudioDecoder()`.
 - `video_sync` — a [`PacedVideoOutput`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_paced_video_output.html) sitting between the demuxer's video output and the actual decoder, buffering/scheduling frames.
-- `audio_clock` / `audio_out` — optional [`AudioTimeSourceStream`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_time_source_stream.html) + [`EncodedAudioStream`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html), wired only if you call `setAudioOutput()`.
+- `audio_clock` / `audio_out` — optional [`AudioTimeSourceStream`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_time_source_stream.html) + [`EncodedAudioStream`](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_encoded_audio_stream.html), wired only if an audio outut has been defined.
 
 Nothing is pre-registered — this class pulls in zero container/codec libraries by itself. You register exactly what your content needs:
 
