@@ -36,6 +36,7 @@
   - [Determining the Frequencies: FFT](https://github.com/pschatzmann/arduino-audio-tools/wiki/FFT)
   - [Audio Metadata](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Metadata)
   - [Measuring the Data Thruput and Estimating Times](https://github.com/pschatzmann/arduino-audio-tools/wiki/Measuring-the-Data-Thruput)
+  - [Determining the Quality](https://github.com/pschatzmann/arduino-audio-tools/wiki/Determining-the-Quality)
 ### Advanced Topics
   - [USB Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/USB-Audio-Class-2.0)
   - [TTS](https://github.com/pschatzmann/arduino-audio-tools/wiki/TTS)
