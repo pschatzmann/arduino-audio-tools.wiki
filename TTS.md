@@ -1,42 +1,140 @@
-Over the past few years I've built up a small ecosystem of C/C++ libraries that bring Text-to-Speech (TTS) to microcontrollers like the ESP32. There's no single "one size fits all" solution for speech synthesis on embedded devices — the right approach depends heavily on your available flash, RAM, CPU budget, and how natural you need the voice to sound. So instead of one library, I've ended up with seven, each exploring a different point on the tradeoff curve between quality, size, and speed.
+Over the years I've built up a small ecosystem of C/C++ libraries and examples that bring Text-to-Speech (TTS) to microcontrollers like the ESP32, and to [AudioTools](https://github.com/pschatzmann/arduino-audio-tools) as the glue that gets the resulting audio out to I2S, Bluetooth, or anywhere else a `Print`/`Stream` can go.
 
-Here's an overview of each one, roughly ordered from "lightest and most robotic" to "heaviest and most natural."
+There's no single "one size fits all" solution for speech synthesis on embedded devices — the right approach depends heavily on your available flash, RAM, CPU budget, network connectivity, and how natural you need the voice to sound. Broadly there are two families of solutions:
 
-## [arduino-SAM](https://github.com/pschatzmann/arduino-SAM) — Software Automatic Mouth
+- **On-device synthesis** — a library running on the microcontroller itself turns text into audio, no network required.
+- **External/network TTS** — the microcontroller sends text to a TTS service (cloud or local) over Wi-Fi and streams back the resulting audio.
 
-A port of the classic 1982 "Software Automatic Mouth" speech synthesizer — the same engine behind the iconic C64 speech demos. It's tiny, extremely fast, and produces that unmistakable retro robotic voice. If you want speech on the smallest possible microcontroller with minimal flash and no dependency on pre-recorded audio, this is about as lean as it gets.
+This page gives an overview of both, plus the ready-to-run examples that ship in [`examples/examples-tts`](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts) of this repo.
 
-## [arduino-flite](https://github.com/pschatzmann/arduino-flite) — Flite (Festival-Lite)
+## On-Device TTS Libraries
 
-A port of [Flite](http://www.festvox.org/flite/), a small, fast, portable speech synthesis engine derived from the Festival and FestVox projects at Carnegie Mellon. Flite produces clearer, more intelligible speech than SAM while still being compact enough to run on an Arduino-class device. It's a solid middle ground when you need understandable speech but don't have the resources for a full TTS engine.
-
-## [arduino-espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) — eSpeak NG
-
-A port of [eSpeak NG](https://github.com/espeak-ng/espeak-ng), a mature, formant-based open-source speech synthesizer supporting over a hundred languages and accents. This is the most feature-complete "classic" TTS engine in the collection — if you need multilingual support and configurable voices rather than just English, eSpeak NG is the go-to. It's my most popular TTS repo, and for good reason: it's a genuinely capable engine that happens to also run on embedded hardware.
-
-## [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) — Pre-recorded Audio TTS
-
-Sometimes you don't need a synthesis engine at all. `arduino-simple-tts` takes a different, pragmatic approach: it stitches together pre-recorded audio snippets (words, phrases, numbers) to construct spoken output. This trades flexibility for quality — since the audio is pre-recorded (e.g., professionally voiced or generated offline by a neural TTS system), the result sounds far more natural than any real-time formant synthesizer, at the cost of needing storage for the audio assets and being limited to a known vocabulary.
-
-## [TinyTTS](https://github.com/pschatzmann/TinyTTS) — Neural TTS Proof of Concept
-
-A proof-of-concept exploring whether a genuinely *neural* TTS model can run on a microcontroller. This is the experimental edge of the collection — moving beyond rule-based/formant synthesis (SAM, Flite, eSpeak) toward the kind of neural approaches that power modern, natural-sounding voice assistants, but squeezed down to fit embedded constraints.
-
-## [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) — Header-only Neural TTS Library
-
-The natural evolution of the TinyTTS proof of concept: a header-only C++ library that makes it practical to actually integrate neural TTS into a microcontroller project. Being header-only keeps integration simple (no separate build step, just drop in the headers), which matters a lot in the embedded/Arduino ecosystem where build systems vary widely.
-
-## Choosing the Right Library
+Roughly ordered from "lightest and most robotic" to "heaviest and most natural":
 
 | Library | Approach | Best for |
 |---|---|---|
-| arduino-SAM | Formant synthesis (SAM) | Smallest footprint, retro voice |
-| arduino-flite | Formant/diphone synthesis (Flite) | Clear speech, low resources |
-| arduino-espeak-ng | Formant synthesis (eSpeak NG) | Multilingual, many voices |
-| arduino-simple-tts | Pre-recorded audio | Best voice quality, fixed vocabulary |
-| TinyTTS | Neural TTS (PoC) | Experimenting with neural synthesis |
-| TinyTTSTools | Neural TTS (header-only) | Production-ready neural TTS on MCUs |
+| [arduino-SAM](https://github.com/pschatzmann/arduino-SAM) | Formant synthesis ("Software Automatic Mouth") | Smallest footprint, classic retro voice |
+| [arduino-flite](https://github.com/pschatzmann/arduino-flite) | Formant/diphone synthesis (Flite) | Clear speech, low resources |
+| [arduino-espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) | Formant synthesis (eSpeak NG) | Multilingual, 100+ languages/voices |
+| [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) | Pre-recorded audio snippets | Best voice quality, fixed vocabulary |
+| [TTS](https://github.com/pschatzmann/TTS) | Abstraction layer over engines | Engine-agnostic Arduino projects |
+| [TinyTTS](https://github.com/pschatzmann/TinyTTS) | Neural TTS (proof of concept) | Experimenting with neural synthesis |
+| [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) | Neural TTS (header-only) | Production-ready neural TTS on MCUs |
 
-If your project just needs to announce a handful of fixed messages ("Door open", "Battery low"), `arduino-simple-tts` will give you the best sounding results with the least CPU effort. If you need to speak arbitrary, dynamic text, one of the synthesis engines — SAM, Flite, or eSpeak NG — is the way to go, with eSpeak NG being the most capable and flite/SAM being lighter alternatives. And if you're curious where embedded speech synthesis is heading next, keep an eye on TinyTTS and TinyTTSTools, where I'm exploring how far neural TTS can be pushed down onto microcontroller hardware.
+### [arduino-SAM](https://github.com/pschatzmann/arduino-SAM) — Software Automatic Mouth
+
+A port of the classic 1982 "Software Automatic Mouth" speech synthesizer — the same engine behind the iconic C64 speech demos. It's tiny, extremely fast, and produces that unmistakable retro robotic voice. If you want speech on the smallest possible microcontroller with minimal flash and no dependency on pre-recorded audio, this is about as lean as it gets.
+
+### [arduino-flite](https://github.com/pschatzmann/arduino-flite) — Flite (Festival-Lite)
+
+A port of [Flite](http://www.festvox.org/flite/), a small, fast, portable speech synthesis engine derived from the Festival and FestVox projects at Carnegie Mellon. Flite produces clearer, more intelligible speech than SAM while still being compact enough to run on an Arduino-class device.
+
+### [arduino-espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) — eSpeak NG
+
+A port of [eSpeak NG](https://github.com/espeak-ng/espeak-ng), a mature, formant-based open-source speech synthesizer supporting more than a hundred languages and accents. This is the most feature-complete "classic" TTS engine of the bunch, and my most popular TTS repo.
+
+### [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) — Pre-recorded Audio TTS
+
+Sometimes you don't need a synthesis engine at all. `arduino-simple-tts` stitches together pre-recorded audio snippets (words, phrases, numbers) to construct spoken output. This trades flexibility for quality — since the audio is pre-recorded, the result sounds far more natural than any real-time formant synthesizer, at the cost of being limited to a known vocabulary.
+
+### [TTS](https://github.com/pschatzmann/TTS) — Arduino Text-to-Speech Library
+
+My original, more general-purpose Arduino TTS library. It provides a common abstraction layer that can wrap different underlying synthesis approaches, making it easier to swap engines without rewriting application code.
+
+### [TinyTTS](https://github.com/pschatzmann/TinyTTS) — Neural TTS Proof of Concept
+
+A proof-of-concept exploring whether a genuinely *neural* TTS model can run on a microcontroller — moving beyond rule-based/formant synthesis toward the kind of neural approaches that power modern, natural-sounding voice assistants, squeezed down to fit embedded constraints.
+
+### [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) — Header-only Neural TTS Library
+
+The natural evolution of the TinyTTS proof of concept: a header-only C++ library that makes it practical to integrate neural TTS into a microcontroller project. Being header-only keeps integration simple — no separate build step, just drop in the headers.
+
+## External TTS via the Network
+
+If your device has Wi-Fi, you don't need to run the synthesizer on the microcontroller at all: send the text to a TTS service and stream the returned audio straight into an `AudioTools` output chain. This gets you the most natural-sounding voices (real neural TTS), at the cost of needing connectivity and, for cloud services, an API key.
+
+The pattern is always the same:
+
+```
+URLStream  --copy-->  [optional Decoder]  --> I2S / AudioBoardStream / Bluetooth
+```
+
+`URLStream` (in [`AudioTools/Communication/AudioHttp.h`](https://github.com/pschatzmann/arduino-audio-tools/blob/main/src/AudioTools/Communication/AudioHttp.h)) issues the HTTP(S) request — GET or POST, with custom headers and a body — and the response body is read as a `Stream`, so it can be piped directly into a `StreamCopy`, decoded on the fly if needed (WAV, MP3 via Helix, etc.), and written out to I2S, an audio board, or A2DP.
+
+### Cloud TTS services
+
+**Azure Cognitive Services Speech** ([`streams-azure_tts-i2s`](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts/streams-azure_tts-i2s)) — POSTs SSML to the Azure REST endpoint and streams back raw PCM:
+
+```cpp
+URLStream AzureURLStream("ssid", "pwd");
+I2SStream i2s;
+StreamCopy copier(i2s, AzureURLStream);
+
+String ssml = "<speak version='1.0' xml:lang='en-US'><voice xml:lang='en-US' "
+              "xml:gender='Female' name='en-US-JennyNeural'>Hello there</voice></speak>";
+AzureURLStream.addRequestHeader("Ocp-Apim-Subscription-Key", speechKey.c_str());
+AzureURLStream.addRequestHeader("X-Microsoft-OutputFormat", "raw-8khz-16bit-mono-pcm");
+AzureURLStream.begin(url_str.c_str(), "audio/wav", POST, "application/ssml+xml", ssml.c_str());
+```
+
+Since Azure returns raw PCM directly, no decoder is needed — the I2S output just needs to be configured to match the requested sample rate/format.
+
+**Google Translate TTS** ([`streams-google-audiokit`](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts/streams-google-audiokit)) — a fun, keyless option that (ab)uses Google Translate's free `translate_tts` endpoint. It returns MP3, so it's decoded with [`arduino-libhelix`](https://github.com/pschatzmann/arduino-libhelix) on the way to I2S:
+
+```cpp
+URLStream url("ssid", "password");
+AudioBoardStream i2s(AudioKitEs8388V1);
+EncodedAudioStream dec(&i2s, new MP3DecoderHelix());
+StreamCopy copier(dec, url);
+
+const char* url_str = tts("this is an english text"); // builds the translate_tts URL
+url.begin(url_str, "audio/mp3");
+```
+
+Being a free, undocumented endpoint, it's great for demos but not something to rely on for a production device.
+
+### Self-hosted TTS
+
+**rhasspy** ([`streams-url_wav-i2s`](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts/streams-url_wav-i2s)) — if you'd rather not depend on a cloud provider at all, [rhasspy](https://rhasspy.readthedocs.io/en/latest/) can run locally (e.g. on a Raspberry Pi) and exposes a simple `/api/text-to-speech` REST endpoint that returns WAV, decoded here with the built-in `WAVDecoder`:
+
+```cpp
+URLStream url("ssid", "password");
+I2SStream i2s;
+WAVDecoder decoder;
+EncodedAudioStream out(&i2s, &decoder);
+StreamCopy copier(out, url);
+
+url.begin("http://192.168.1.37:12101/api/text-to-speech?play=false",
+          "audio/wav", POST, "text/plain", "Hallo, my name is Alice");
+```
+
+This same pattern works for any self-hosted TTS server that speaks HTTP — Piper, Coqui TTS, OpenAI-compatible TTS endpoints, etc. — just point `URLStream` at the right URL, set the appropriate content type/headers, and pick the matching decoder (or none, if the service streams raw PCM).
+
+> More background on the network-TTS approach: [Text to Speech in Arduino - Conclusions](https://www.pschatzmann.ch/home/2021/06/23/text-to-speach-in-arduino-conclusions/).
+
+## Ready-to-Run Examples
+
+All examples live under [`examples/examples-tts`](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-tts) in this repo. Check each folder's README for the extra library you need to install.
+
+| Example | Library / Service | Output |
+|---|---|---|
+| `streams-sam-i2s`, `streams-sam-audiokit` | [arduino-SAM](https://github.com/pschatzmann/arduino-SAM) | I2S / AudioKit |
+| `streams-flite-i2s`, `streams-flite-audiokit` | [arduino-flite](https://github.com/pschatzmann/arduino-flite) | I2S / AudioKit |
+| `streams-espeak-i2s`, `streams-espeak-audiokit` | [arduino-espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) | I2S / AudioKit |
+| `streams-simple_tts-i2s`, `streams-simple_tts-a2dp` | [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) | I2S / Bluetooth (A2DP) |
+| `streams-tts-i2s` | [TTS](https://github.com/pschatzmann/TTS) | I2S |
+| `streams-talkie-a2dp`, `streams-talkie-audiokit` | [TalkiePCM](https://github.com/pschatzmann/TalkiePCM) | Bluetooth (A2DP) / AudioKit |
+| `streams-azure_tts-i2s` | Azure Cognitive Services (network) | I2S |
+| `streams-google-audiokit` | Google Translate TTS (network) | AudioKit |
+| `streams-url_wav-i2s` | rhasspy (network, self-hosted) | I2S |
+
+Additional TTS examples using the on-board webserver are available in the webserver examples folder.
+
+## Choosing an Approach
+
+- Need a handful of fixed announcements ("Door open", "Battery low") with the best possible voice quality and no network? Use **arduino-simple-tts**.
+- Need to speak arbitrary, dynamic text entirely offline? Use **arduino-espeak-ng** for multilingual support, or **arduino-flite**/**arduino-SAM** for a lighter, English-only footprint.
+- Have Wi-Fi and want the most natural voice with the least on-device effort? Stream from a **cloud TTS service** (Azure, or similar), or a **self-hosted** engine like rhasspy/Piper if you'd rather not depend on the cloud.
+- Curious where embedded speech synthesis is heading next? Keep an eye on **TinyTTS** and **TinyTTSTools**, which explore how far neural TTS can be pushed down onto microcontroller hardware itself.
 
 All of these projects are open source and available on [GitHub](https://github.com/stars/pschatzmann/lists/tts) — issues, stars, and contributions are always welcome.
