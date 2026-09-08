@@ -1,5 +1,3 @@
-# A Tour of My Text-to-Speech Libraries for Microcontrollers
-
 Over the past few years I've built up a small ecosystem of C/C++ libraries that bring Text-to-Speech (TTS) to microcontrollers like the ESP32. There's no single "one size fits all" solution for speech synthesis on embedded devices — the right approach depends heavily on your available flash, RAM, CPU budget, and how natural you need the voice to sound. So instead of one library, I've ended up with seven, each exploring a different point on the tradeoff curve between quality, size, and speed.
 
 Here's an overview of each one, roughly ordered from "lightest and most robotic" to "heaviest and most natural."
