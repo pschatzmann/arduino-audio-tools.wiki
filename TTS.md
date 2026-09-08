@@ -18,10 +18,6 @@ A port of [eSpeak NG](https://github.com/espeak-ng/espeak-ng), a mature, formant
 
 Sometimes you don't need a synthesis engine at all. `arduino-simple-tts` takes a different, pragmatic approach: it stitches together pre-recorded audio snippets (words, phrases, numbers) to construct spoken output. This trades flexibility for quality — since the audio is pre-recorded (e.g., professionally voiced or generated offline by a neural TTS system), the result sounds far more natural than any real-time formant synthesizer, at the cost of needing storage for the audio assets and being limited to a known vocabulary.
 
-## [TTS](https://github.com/pschatzmann/TTS) — Arduino Text-to-Speech Library
-
-My original, more general-purpose Arduino TTS library. It provides a common abstraction layer that can wrap different underlying synthesis approaches, making it easier to swap engines without rewriting application code.
-
 ## [TinyTTS](https://github.com/pschatzmann/TinyTTS) — Neural TTS Proof of Concept
 
 A proof-of-concept exploring whether a genuinely *neural* TTS model can run on a microcontroller. This is the experimental edge of the collection — moving beyond rule-based/formant synthesis (SAM, Flite, eSpeak) toward the kind of neural approaches that power modern, natural-sounding voice assistants, but squeezed down to fit embedded constraints.
@@ -38,7 +34,6 @@ The natural evolution of the TinyTTS proof of concept: a header-only C++ library
 | arduino-flite | Formant/diphone synthesis (Flite) | Clear speech, low resources |
 | arduino-espeak-ng | Formant synthesis (eSpeak NG) | Multilingual, many voices |
 | arduino-simple-tts | Pre-recorded audio | Best voice quality, fixed vocabulary |
-| TTS | Abstraction layer | Engine-agnostic Arduino projects |
 | TinyTTS | Neural TTS (PoC) | Experimenting with neural synthesis |
 | TinyTTSTools | Neural TTS (header-only) | Production-ready neural TTS on MCUs |
 
