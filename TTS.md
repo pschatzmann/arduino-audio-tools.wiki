@@ -18,8 +18,8 @@ Roughly ordered from "lightest and most robotic" to "heaviest and most natural":
 | [arduino-espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) | Formant synthesis (eSpeak NG) | Multilingual, 100+ languages/voices |
 | [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) | Pre-recorded audio snippets | Best voice quality, fixed vocabulary |
 | [TTS](https://github.com/pschatzmann/TTS) | Abstraction layer over engines | Engine-agnostic Arduino projects |
+| [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) | Modular G2P + vocoder pipeline (formant / phoneme / diphone / PSOLA, optional neural G2P fallback) | Header-only, pick-your-own quality/memory tradeoff |
 | [TinyTTS](https://github.com/pschatzmann/TinyTTS) | Neural TTS (proof of concept) | Experimenting with neural synthesis |
-| [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) | Neural TTS (header-only) | Production-ready neural TTS on MCUs |
 
 ### [arduino-SAM](https://github.com/pschatzmann/arduino-SAM) — Software Automatic Mouth
 
@@ -41,13 +41,19 @@ Sometimes you don't need a synthesis engine at all. `arduino-simple-tts` stitche
 
 My original, more general-purpose Arduino TTS library. It provides a common abstraction layer that can wrap different underlying synthesis approaches, making it easier to swap engines without rewriting application code.
 
+### [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) — Text-to-Speech Tools for Microcontrollers
+
+A flexible, header-only TTS toolkit built around a three-stage pipeline: **Grapheme-to-Phoneme (G2P)** → **Phoneme-to-Audio (Vocoder)** → **Audio Output**, with several interchangeable implementations for each stage so you can pick your own quality/memory tradeoff instead of being locked into one engine.
+
+- **G2P**: `G2PDictionaryModel` (dictionary lookup), `G2PRuleBasedModel` (rule-based English), `G2PNeuralModel` (a dependency-free GRU neural fallback for out-of-dictionary words, ported from the sibling TinyTTS project, no TensorFlow Lite needed) — and hybrids combining several of these.
+- **Vocoders**: `FormantVocoder` (pure rule-based synthesis, no audio data required), `PhonemeVocoder`/`DiphoneVocoder` (playback of pre-recorded, compressed phoneme/diphone samples from PROGMEM or SD/LittleFS), and `PSOLAVocoder` (TD-PSOLA re-synthesis of those same samples for genuine pitch-shifting and time-stretching).
+- **Output**: any `Print` target — works directly with AudioTools' `I2SStream`, `AnalogAudioStream`, `PWMAudioStream`, or a raw callback.
+
+Unlike TinyTTS, it doesn't run a full neural TTS model on-device (microcontrollers are too slow for that in real time); the "neural" piece here is only an optional G2P fallback model. What you get instead is a practical, working set of formant/sample-based/PSOLA synthesizers usable today, with a design that's easy to extend with custom G2P models or vocoders.
+
 ### [TinyTTS](https://github.com/pschatzmann/TinyTTS) — Neural TTS Proof of Concept
 
-A proof-of-concept exploring whether a genuinely *neural* TTS model can run on a microcontroller — moving beyond rule-based/formant synthesis toward the kind of neural approaches that power modern, natural-sounding voice assistants, squeezed down to fit embedded constraints.
-
-### [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) — Header-only Neural TTS Library
-
-The natural evolution of the TinyTTS proof of concept: a header-only C++ library that makes it practical to integrate neural TTS into a microcontroller project. Being header-only keeps integration simple — no separate build step, just drop in the headers.
+A header-only C++ port of a ~1.6M-parameter, VITS-style, end-to-end neural TTS model, with no external inference-runtime dependency (no TFLite Micro) — a proof of concept evaluating whether ML-based TTS can run on current microcontrollers at all. The conclusion: memory is not the bottleneck (~4.2MB flash, ~743KB PSRAM), but current microcontrollers are still ~19-32x too slow for real-time generation; the same unmodified code runs comfortably at or faster than real-time on a desktop or a Raspberry Pi 4.
 
 ## External TTS via the Network
 
@@ -134,7 +140,8 @@ Additional TTS examples using the on-board webserver are available in the webser
 
 - Need a handful of fixed announcements ("Door open", "Battery low") with the best possible voice quality and no network? Use **arduino-simple-tts**.
 - Need to speak arbitrary, dynamic text entirely offline? Use **arduino-espeak-ng** for multilingual support, or **arduino-flite**/**arduino-SAM** for a lighter, English-only footprint.
+- Want to mix and match dictionary/rule-based/neural G2P with formant, sample-based, or PSOLA resynthesis, and tune the tradeoff yourself? Use **TinyTTSTools**.
 - Have Wi-Fi and want the most natural voice with the least on-device effort? Stream from a **cloud TTS service** (Azure, or similar), or a **self-hosted** engine like rhasspy/Piper if you'd rather not depend on the cloud.
-- Curious where embedded speech synthesis is heading next? Keep an eye on **TinyTTS** and **TinyTTSTools**, which explore how far neural TTS can be pushed down onto microcontroller hardware itself.
+- Curious whether a full neural TTS model can run on-device at all? **TinyTTS** is the proof-of-concept — works great on a desktop or Raspberry Pi 4, but current microcontrollers are still too slow for real-time generation.
 
 All of these projects are open source and available on [GitHub](https://github.com/stars/pschatzmann/lists/tts) — issues, stars, and contributions are always welcome.
