@@ -39,4 +39,4 @@ The natural evolution of the TinyTTS proof of concept: a header-only C++ library
 
 If your project just needs to announce a handful of fixed messages ("Door open", "Battery low"), `arduino-simple-tts` will give you the best sounding results with the least CPU effort. If you need to speak arbitrary, dynamic text, one of the synthesis engines — SAM, Flite, or eSpeak NG — is the way to go, with eSpeak NG being the most capable and flite/SAM being lighter alternatives. And if you're curious where embedded speech synthesis is heading next, keep an eye on TinyTTS and TinyTTSTools, where I'm exploring how far neural TTS can be pushed down onto microcontroller hardware.
 
-All of these projects are open source and available on GitHub under [pschatzmann](https://github.com/pschatzmann) — issues, stars, and contributions are always welcome.
+All of these projects are open source and available on [GitHub](https://github.com/stars/pschatzmann/lists/tts) — issues, stars, and contributions are always welcome.
