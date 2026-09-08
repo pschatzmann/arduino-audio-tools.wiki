@@ -17,7 +17,6 @@ Roughly ordered from "lightest and most robotic" to "heaviest and most natural":
 | [arduino-flite](https://github.com/pschatzmann/arduino-flite) | Formant/diphone synthesis (Flite) | Clear speech, low resources |
 | [arduino-espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) | Formant synthesis (eSpeak NG) | Multilingual, 100+ languages/voices |
 | [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) | Pre-recorded audio snippets | Best voice quality, fixed vocabulary |
-| [TTS](https://github.com/pschatzmann/TTS) | Abstraction layer over engines | Engine-agnostic Arduino projects |
 | [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) | Modular G2P + vocoder pipeline (formant / phoneme / diphone / PSOLA, optional neural G2P fallback) | Header-only, pick-your-own quality/memory tradeoff |
 | [TinyTTS](https://github.com/pschatzmann/TinyTTS) | Neural TTS (proof of concept) | Experimenting with neural synthesis |
 
@@ -36,10 +35,6 @@ A port of [eSpeak NG](https://github.com/espeak-ng/espeak-ng), a mature, formant
 ### [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) — Pre-recorded Audio TTS
 
 Sometimes you don't need a synthesis engine at all. `arduino-simple-tts` stitches together pre-recorded audio snippets (words, phrases, numbers) to construct spoken output. This trades flexibility for quality — since the audio is pre-recorded, the result sounds far more natural than any real-time formant synthesizer, at the cost of being limited to a known vocabulary.
-
-### [TTS](https://github.com/pschatzmann/TTS) — Arduino Text-to-Speech Library
-
-My original, more general-purpose Arduino TTS library. It provides a common abstraction layer that can wrap different underlying synthesis approaches, making it easier to swap engines without rewriting application code.
 
 ### [TinyTTSTools](https://github.com/pschatzmann/TinyTTSTools) — Text-to-Speech Tools for Microcontrollers
 
@@ -128,7 +123,6 @@ All examples live under [`examples/examples-tts`](https://github.com/pschatzmann
 | `streams-flite-i2s`, `streams-flite-audiokit` | [arduino-flite](https://github.com/pschatzmann/arduino-flite) | I2S / AudioKit |
 | `streams-espeak-i2s`, `streams-espeak-audiokit` | [arduino-espeak-ng](https://github.com/pschatzmann/arduino-espeak-ng) | I2S / AudioKit |
 | `streams-simple_tts-i2s`, `streams-simple_tts-a2dp` | [arduino-simple-tts](https://github.com/pschatzmann/arduino-simple-tts) | I2S / Bluetooth (A2DP) |
-| `streams-tts-i2s` | [TTS](https://github.com/pschatzmann/TTS) | I2S |
 | `streams-talkie-a2dp`, `streams-talkie-audiokit` | [TalkiePCM](https://github.com/pschatzmann/TalkiePCM) | Bluetooth (A2DP) / AudioKit |
 | `streams-azure_tts-i2s` | Azure Cognitive Services (network) | I2S |
 | `streams-google-audiokit` | Google Translate TTS (network) | AudioKit |
