@@ -39,7 +39,7 @@
   - [Determining the Quality](https://github.com/pschatzmann/arduino-audio-tools/wiki/Determining-the-Quality)
 ### Advanced Topics
   - [USB Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/USB-Audio-Class-2.0)
-  - [TTS](https://github.com/pschatzmann/arduino-audio-tools/wiki/TTS)
+  - [Text-to-Speach TTS](https://github.com/pschatzmann/arduino-audio-tools/wiki/TTS)
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Playing Multiple Files in Sequence](https://github.com/pschatzmann/arduino-audio-tools/wiki/Playing-Multiple-Files-in-Sequence)
   - [Vector, Allocators & PSRAM](https://github.com/pschatzmann/arduino-audio-tools/wiki/Vector,-Allocators-&-PSRAM)
