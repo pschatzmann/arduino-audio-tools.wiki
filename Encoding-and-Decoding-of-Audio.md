@@ -90,8 +90,8 @@ An audio container, also known as a container format, is a file format that enca
 
 Library  | Class           | Include                     | Function     | Format | Application |
 ---------|-----------------|-----------------------------|--------------|--------|-------------|
-[libopus](https://github.com/pschatzmann/codec-opus) | [OggContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_ogg_container_decoder.html) | AudioCodecs/ContainerOgg.h | Decoding | Ogg | Audio  
-[libopus](https://github.com/pschatzmann/codec-opus) | [OggContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_ogg_container_encoder.html) | AudioCodecs/ContainerOgg.h | Encoding | Ogg | Audio 
+[codec-ogg](https://github.com/pschatzmann/codec-ogg) | [OggContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_ogg_container_decoder.html) | AudioCodecs/ContainerOgg.h | Decoding | Ogg | Audio  
+[codec-ogg](https://github.com/pschatzmann/codec-ogg) | [OggContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_ogg_container_encoder.html) | AudioCodecs/ContainerOgg.h | Encoding | Ogg | Audio 
 -| [BinaryContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_encoder.html) | AudioCodecs/ContainerBinary.h | Encoding | - | Audio |
 -| [BinaryContainerDecoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_binary_container_decoder.html) | AudioCodecs/ContainerBinary.h | Decoding | - | Audio |
 -| [OSCContainerEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_o_s_c_container_encoder.html) | AudioCodecs/ContainerOSC.h | Encoding | - | Audio |
