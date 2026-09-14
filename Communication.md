@@ -1,10 +1,34 @@
 This page covers how to transmit audio between devices — over a wire or wirelessly (e.g. WiFi/Bluetooth on ESP32) — and how to avoid the two most common problems: running out of bandwidth and buffer overflows/underflows.
 
+- [Protocols & Examples](#protocols--examples)
 - [Bandwidth Requirements](#bandwidth-requirements)
 - [Buffer Overflows / Underflows](#buffer-overflows--underflows)
 - [Networking Setup](#networking-setup)
 - [HTTP Client](#http-client)
-- [Protocols & Examples](#protocols--examples)
+
+## Protocols & Examples
+
+I am currently providing examples for:
+
+**Network**
+
+- [TCP/IP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
+- [UDP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/udp)
+- [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-server)
+- [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client)
+- [FTP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ftp)
+- [MQTT](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/mqtt)
+- [RTSP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/rtsp) — [Tutorial](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server)
+- [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
+- [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
+- [HLS](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/hls)
+- [WebSockets](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/websockets)
+
+**Other**
+
+- [Serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
+- [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
+- [ESP-NOW](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
 
 ## Bandwidth Requirements
 
@@ -67,28 +91,3 @@ The classes above depend on the Arduino Networking API. It's also useful to have
 - `ICYStreamBufferedESP32`
 
 Further information can be found in my [blogs](https://www.pschatzmann.ch/home/tag/communications/)...
-
-## Protocols & Examples
-
-I am currently providing examples for:
-
-**Network**
-
-- [TCP/IP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ip)
-- [UDP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/udp)
-- [HTTP Server](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-server)
-- [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client)
-- [FTP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ftp)
-- [MQTT](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/mqtt)
-- [RTSP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/rtsp) — [Tutorial](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server)
-- [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
-- [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
-- [HLS](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/hls)
-- [WebSockets](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/websockets)
-
-**Other**
-
-- [Serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
-- [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
-- [ESP-NOW](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
-</content>
