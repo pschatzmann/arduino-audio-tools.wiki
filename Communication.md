@@ -18,7 +18,7 @@ I am currently providing examples for:
 - [HTTP Client](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client)
 - [FTP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/ftp)
 - [MQTT](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/mqtt)
-- [RTSP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/rtsp) — [Tutorial](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server)
+- [RTSP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/rtsp): [Tutorial](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server)
 - [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
 - [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
 - [HLS](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/hls)
