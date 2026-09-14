@@ -22,13 +22,17 @@ I am currently providing examples for:
 - [Snapcast](https://github.com/pschatzmann/arduino-snapclient/tree/main/examples)
 - [VBAN](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/vban)
 - [HLS](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/hls)
-- [WebSockets](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/websockets)
+- [WebSockets](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/sandbox/websockets)
+- [DLNA](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/dlna)
 
 **Other**
 
 - [Serial](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/serial)
 - [Bluetooth/A2DP](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp)
 - [ESP-NOW](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/esp-now)
+- [LoRa](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/lora)
+- [NRF24](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/nrf24)
+- [USB Audio](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/usb)
 
 ## Bandwidth Requirements
 
