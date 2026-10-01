@@ -1,4 +1,4 @@
-Over the years I've built up a small ecosystem of C/C++ libraries and examples that bring __Text-to-Speech (TTS)__ to microcontrollers like the ESP32, and to [AudioTools](https://github.com/pschatzmann/arduino-audio-tools) as the glue that gets the resulting audio out to I2S, Bluetooth, or anywhere else a `Print`/`Stream` can go.
+Over the years I've built up a small ecosystem of C/C++ libraries and examples that bring __Text-to-Speech (TTS)__ to __microcontrollers__ like the ESP32, and to [AudioTools](https://github.com/pschatzmann/arduino-audio-tools) as the glue that gets the resulting audio out to I2S, Bluetooth, or anywhere else a `Print`/`Stream` can go.
 
 There's no single "one size fits all" solution for speech synthesis on embedded devices — the right approach depends heavily on your available flash, RAM, CPU budget, network connectivity, and how natural you need the voice to sound. Broadly there are two families of solutions:
 
