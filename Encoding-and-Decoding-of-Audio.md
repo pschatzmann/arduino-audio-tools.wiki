@@ -37,6 +37,8 @@ Library  | Class           | Include                     | Function     | Format
 [TinyMP2](https://github.com/pschatzmann/TinyMP2)   | [MP2Decoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p2_decoder.html)   | AudioCodecs/CodecMP2.h   | Decoding | MP2 | Audio
 [libhelix](https://github.com/pschatzmann/codec-helix) | [AACDecoderHelix](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_decoder_helix.html) | AudioCodecs/CodecAACHelix.h | Decoding | AAC | Audio
 [libfaad](https://github.com/pschatzmann/codec-faad)  | [AACDecoderFAAD](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_decoder_f_a_a_d.html)   | AudioCodecs/CodecAACFAAD.h   |  Decoding | AAC | Audio
+[codec-faad2](https://github.com/pschatzmann/codec-faad2)  | [AACDecoderFAAD2](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_decoder_f_a_a_d2.html)   | AudioCodecs/CodecAACFAAD2.h   |  Decoding | AAC | Audio
+[codec-faac](https://github.com/pschatzmann/codec-faac)  | [AACEncoderFAAC](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_encoder_f_a_a_c.html)   | AudioCodecs/CodecAACFAAC.h   |  Encoding | AAC | Audio
 [fdk-aac](https://github.com/pschatzmann/codec-fdk-aac)  | [AACDecoderFDK](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_decoder_f_d_k.html)   | AudioCodecs/CodecAACFDK.h   |  Decoding | AAC | Audio
 [fdk-aac](https://github.com/pschatzmann/codec-fdk-aac)  | [AACEncoderFDK](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_encoder_f_d_k.html)   | AudioCodecs/CodecAACFDK.h   |  Encoding | AAC | Audio
 [vo-aacenc](https://github.com/pschatzmann/codec-vo-aacenc)  | [AACEncoderVO](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_encoder_v_o.html)   | AudioCodecs/CodecAACVO.h   |  Encoding | AAC | Audio
@@ -102,6 +104,8 @@ Library  | Class           | Include                     | Function     | Format
 ## Installation
 
 If you want to use a codec, do not forget that you need to __install the related library__!
+
+Please note that [codec-faad](https://github.com/pschatzmann/codec-faad) and [codec-faad2](https://github.com/pschatzmann/codec-faad2) can be installed in parallel, but you can __use only one of them in the same sketch__: so either include AudioCodecs/CodecAACFAAD.h or AudioCodecs/CodecAACFAAD2.h.
 
 ## Decoding 
 
