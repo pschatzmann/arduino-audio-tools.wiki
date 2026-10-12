@@ -1,6 +1,8 @@
 
 This library provides native USB Audio Class 2.0 (UAC2) support: Your ESP32-S3, RP2040, or Arduino UNO R4 board can show up as a standard USB microphone, speaker, or both — no drivers needed on the host side. Linux, macOS, and Windows 10+ recognize it out of the box.
 
+The opposite role is supported as well: with `USBAudioHostStream` the microcontroller acts as **USB host**, so you can plug a USB microphone, speaker or headset (UAC1 or UAC2) directly into the board and use it with the same API — see [USB Audio Host](#usb-audio-host) below.
+
 ## Why USB Audio?
 
 Most Arduino audio projects use I2S to talk to an external DAC or ADC. That works well, but it requires extra hardware and doesn't help when you want to stream audio directly between a microphone and a computer, or use your board as a USB sound card.
@@ -117,6 +119,95 @@ Then on the host:
 ```bash
 aplay -D hw:Audio my_song.wav
 ```
+
+## USB Audio Host
+
+`USBAudioHostStream` turns the board into a USB host for standard USB Audio Class 1.0 and 2.0 devices: USB microphones, speakers and headsets. It uses the same API as `USBAudioStream` — `defaultConfig()`, `begin()`, `readBytes()`/`write()`, `setVolume()`/`setMute()`, the callbacks and `addNotifyAudioChange()` — so the same sketch logic works in both roles.
+
+In both roles `readBytes()` receives audio from the USB peer and `write()` sends audio to it:
+
+| Mode | `USBAudioStream` (device) | `USBAudioHostStream` (host) |
+|---|---|---|
+| `RX_MODE` (`readBytes()`) | the PC plays to us (we are a speaker) | we record from the attached microphone |
+| `TX_MODE` (`write()`) | the PC records from us (we are a microphone) | we play to the attached speaker |
+| `RXTX_MODE` | both | both (headset) |
+
+### Example — record from a USB microphone
+
+```cpp
+#include "AudioTools.h"
+#include "AudioTools/Communication/USB/USBAudioHostStream.h"
+
+AudioInfo info(48000, 2, 16);
+USBAudioHostStream mic;
+I2SStream i2s;
+StreamCopy copier(i2s, mic);
+
+void setup() {
+  // the I2S output follows the format negotiated with the microphone
+  mic.addNotifyAudioChange(i2s);
+
+  auto cfg = i2s.defaultConfig(TX_MODE);
+  cfg.copyFrom(info);
+  i2s.begin(cfg);
+
+  auto config = mic.defaultConfig(RX_MODE);
+  config.copyFrom(info);
+  mic.begin(config);
+}
+
+void loop() { copier.copy(); }
+```
+
+Playing to a USB speaker works the same way with `defaultConfig(TX_MODE)` and a `StreamCopy` from your source to the `USBAudioHostStream`. See the `usb-host-rx`, `usb-host-rx-i2s`, `usb-host-tx` and `usb-host-max3421` examples.
+
+### Format negotiation
+
+The attached device decides which formats it supports, so the requested `sample_rate`, `channels` and `bits_per_sample` are matched against the alternate settings of its streaming interfaces (UAC1: the rates in the format descriptor; UAC2: the `GET_RANGE` of the clock source, limited by the endpoint bandwidth). If the device can't provide the requested format and `host_apply_device_format` is true (the default), the closest format is used and reported to the listeners registered with `addNotifyAudioChange()` — e.g. a mono 48 kHz microphone reconfigures your I2S output to mono. In `RXTX_MODE` the microphone format is reported; `audioInfoRx()` and `audioInfoTx()` give the format of each direction. Set `host_apply_device_format = false` to reject a device that does not match.
+
+### Volume, mute and sample rate
+
+`setVolume()` and `setMute()` are sent as `SET_CUR` requests to the device's Feature Unit, for all active directions. The Feature Unit is found by following the terminal/unit links of the streaming terminal. The 0.0 – 1.0 volume is mapped linearly onto the dB range the device reports (UAC2 `GET_RANGE`, UAC1 `GET_MIN`/`GET_MAX`). If `volume_active` is true, the volume is also applied in software.
+
+Calling `setAudioInfo()` with a new sample rate after `begin()` re-negotiates the streams: alternate setting 0, set the new rate, select the streaming alternate setting again.
+
+Speakers with an explicit feedback endpoint are supported: the feedback value replaces the nominal packet size. Otherwise a fractional accumulator delivers the exact average rate (e.g. alternating 44/45 samples per frame at 44.1 kHz).
+
+### Host Configuration Fields
+
+These fields of `USBAudioConfig` are only used by `USBAudioHostStream`:
+
+| Field | Default | Description |
+|-------|---------|-------------|
+| `host_vid` | 0 | Only accept an attached audio device with this vendor id (0 = any). |
+| `host_pid` | 0 | Only accept an attached audio device with this product id (0 = any). |
+| `host_rhport` | 0 | TinyUSB root hub port: e.g. 1 for Pico-PIO-USB or a MAX3421E. |
+| `host_ctrl_timeout_ms` | 500 | Timeout for class-specific control requests. |
+| `host_apply_device_format` | true | Adopt the format negotiated with the device and report it via `setAudioInfo()` to the listeners; when false, a device that does not support the requested format is not used. |
+
+`fifo_packets`, `rx_start_fill_percent`, `volume_active` and the [FreeRTOS task](#freertos-task-rp2040--freertos-only) fields apply to the host as well. The device-only fields (endpoint addresses, interface numbers, device identity, feedback/flow-control flags) are ignored.
+
+### Supported Platforms (Host)
+
+| Platform | Implementation | Board settings |
+|---|---|---|
+| RP2040 / RP2350 (arduino-pico) | Adafruit TinyUSB host | USB Stack: *Adafruit TinyUSB Host (native)*; or PIO-USB / MAX3421E with `host_rhport = 1` |
+| ESP32-S2 / S3 / P4 | ESP-IDF `usb_host` (default) | S3: USB Mode: *Hardware CDC and JTAG*, so that the OTG port is free for host mode |
+| ESP32-S2 / S3 / P4 | Adafruit TinyUSB host | `#define USE_TINYUSB` before the include |
+| SAMD, nRF52, classic ESP32, … | Adafruit TinyUSB + MAX3421E | pass your `Adafruit_USBH_Host` to the constructor (see `usb-host-max3421`) |
+| STM32 | Adafruit TinyUSB host | requires an Adafruit TinyUSB build with STM32 host support |
+| Arduino UNO R4 (Renesas), Zephyr | not supported | these cores provide no USB host stack (compile-time `#error`) |
+
+With TinyUSB on a single-threaded platform, the USB stack runs inside `readBytes()` and `write()`. When FreeRTOS is active, or on ESP32, a dedicated task runs it instead.
+
+### Limitations
+
+- One audio device at a time (use `host_vid`/`host_pid` to pick one).
+- Only PCM Type I formats with 16, 24 or 32 bit sample containers.
+- The Adafruit TinyUSB Library reads the configuration descriptor into a buffer of `CFG_TUH_ENUMERATION_BUFSIZE` (256) bytes. Devices with a larger configuration descriptor (common for headsets) fail enumeration; increase the value in that library's `tusb_config_<mcu>.h`. A warning is logged at `begin()`.
+- The RP2040 native host controller has no per-frame isochronous scheduling, so the transfers are paced by the USB frame number. Without a FreeRTOS task, call `readBytes()`/`write()` often enough (about once per millisecond) to avoid gaps.
+- The TinyUSB backend registers TinyUSB's application host class driver (`usbh_app_driver_get_cb()`), so it can't be combined with another custom TinyUSB host class driver.
+- Status: the host implementation compiles for RP2040, ESP32-S2/S3 and MAX3421E builds, and the descriptor parsing, negotiation and streaming logic is covered by a desktop test with real UAC1/UAC2 descriptors (`tests-cmake/etc/usb-audio-host`). It has **not been verified on hardware yet** — reports are very welcome.
 
 ## Configuration
 
@@ -273,11 +364,14 @@ Apart from the mute and volume callbacks mentioned above, the following addition
 
 The implementation is split into layers:
 
-- **`USBAudioConfig`** — all configuration in one struct: sample rate, channels, bit depth, endpoint addresses, buffering, device identity, and feature flags.
+- **`USBAudioConfig`** — all configuration in one struct: sample rate, channels, bit depth, endpoint addresses, buffering, device identity, feature flags, and the host-specific fields.
+- **`USBAudioStreamBase`** — the role-independent front end shared by device and host: `write()`/`readBytes()`, the buffers, volume/mute state, the callbacks and the RX startup prime. This is what makes the device and host API identical.
 - **`USBAudio2DescriptorBuilder`** — generates the complete UAC2 descriptor block at runtime: IAD, Audio Control interface with Clock Source, Input/Output Terminals, and Feature Units, plus Audio Streaming interfaces with Format Type descriptors and isochronous endpoints.
 - **`USBAudioDeviceBase`** — the core class that implements the TinyUSB class driver interface: descriptor callbacks, control request handling (sample rate, volume, mute), isochronous endpoint management, flow control for accurate sample rates, and the `AudioStream` read/write API.
 - **`USBAudioDeviceESP32`** / **`USBAudioDeviceTinyUSB`** / **`USBAudioDeviceRenesas`** / **`USBAudioDeviceZephyr`** — thin platform subclasses that provide the right buffer implementation and USB stack initialization for each target.
 - **`USBAudioStream`** — a dispatch header that resolves to the correct platform class automatically.
+- **`USBAudioHostBase`** — the stack-independent UAC1/UAC2 host logic: descriptor parsing and topology tracing, format negotiation, the mount/reconfiguration state machine, Feature Unit and clock requests, and isochronous packet pacing. It talks to the USB stack only through **`USBAudioHostBackend`**, implemented by **`USBAudioHostBackendTinyUSB`** (TinyUSB host class driver) and **`USBAudioHostBackendESP32`** (ESP-IDF `usb_host`).
+- **`USBAudioHostTinyUSB`** / **`USBAudioHostTinyUSBFreeRTOS`** / **`USBAudioHostESP32`** — the host platform classes, selected by the **`USBAudioHostStream`** dispatch header.
 
 The key design goal was to make USB audio feel like any other AudioTools stream. `StreamCopy` works. `addNotifyAudioChange` works. Volume and mute integrate with the existing `VolumeSupport` interface. You can chain it with any source or sink in the library.
 
