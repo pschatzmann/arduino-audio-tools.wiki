@@ -46,7 +46,8 @@ Before using this functionality, make sure that your SD or file implementation i
 - [AudioSourceCallback](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_callback.html) Implement your own logic just by providing some simple callback methods
 - [AudioSourceURL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_u_r_l.html) Provide the Audio from the internet via different URLs
 - [AudioSourceDynamicURL](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_dynamic_u_r_l.html) Same as above, but you can add new urls dynamically
-- [AudioSourceFTP](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_f_t_p.html) Access the audio data from a FTP Server
+- [AudioSourceFTP](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_f_t_p.html) Access the audio data from a FTP Server using the [TinyFTP](https://github.com/pschatzmann/TinyFTP) library. The matching file names of the directory are stored, so you can limit the number of files.
+- [AudioSourceSMB](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_s_m_b.html) Access the audio data from a Windows, macOS, Samba or NAS share (SMB) using the [TinySMB](https://github.com/pschatzmann/TinySMB) library. The directory is scanned recursively and the file names are not stored: the share is listed each time a new file is selected, so the files are played in the order provided by the server.
 - [AudioSourceVector<StreamType>](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) A flexible DataSource that can dynamically store (file) paths
 - [AudioSourceArray<StreamType>](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_source_vector.html) An efficient data source that can use an Array of file names preferrably stored in PROGMEM
 
@@ -60,6 +61,8 @@ Here are a couple of examples that demonstrate how to use the AudioPlayer class:
 - [A Simple SD Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-sd-audiokit)
 - [A Simple SPIFFS Audio Player](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-player/player-spiffs-i2s/player-spiffs-i2s.ino)
 - [A Simple LittleFS Audio Player](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-player/player-littlefs-i2s/player-littlefs-i2s.ino)
+- [A Simple FTP Audio Player](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-player/player-ftp-audiokit/player-ftp-audiokit.ino)
+- [A Simple SMB Audio Player](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-player/player-smb-audiokit/player-smb-audiokit.ino)
 - [A Simple Network Streaming Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/http-client/player-url-i2s)
 - [A Simple Callback Audio Player](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-player/player-callback-i2s)
 - [A Simple SdFat Audio Player with Output to Bluetooth Speaker](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-communication/a2dp/player-sdfat-a2dp)
