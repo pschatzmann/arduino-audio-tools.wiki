@@ -225,6 +225,7 @@ H.264 | [H264EncoderESP32P4](https://pschatzmann.github.io/arduino-audio-tools/c
 H.264 | [H264EncoderESP32S3](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder_e_s_p32_s3.html) | [codec-h264-ESP32S3](https://github.com/pschatzmann/codec-h264-ESP32S3) | ESP32-S3, Espressif's software encoder
 H.264 | [H264Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder.html) | [TinyH264](https://github.com/pschatzmann/TinyH264) | any platform, software encoder
 MPEG-1 | [MPGEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p_g_encoder.html) | [TinyMPG](https://github.com/pschatzmann/TinyMPG) | any platform, for MuxerMPG or MuxerMTS
+MJPEG | none - the camera delivers JPEG images | [TinyCamera](https://github.com/pschatzmann/TinyCamera) | the sensor's own JPEG output, or the ESP32-P4's hardware JPEG encoder - see below
 
 E.g. the portable software encoder instead of the ESP32-P4 hardware:
 
@@ -238,7 +239,7 @@ encoder.setQp(28);
 encoder.setKeyframeInterval(kFps);
 ```
 
-You can also do without a video encoder: if the camera delivers JPEG images (`config.pixel_format = PIXFORMAT_JPEG` - the sensor's own JPEG output, or on the ESP32-P4 its hardware JPEG encoder), don't call `setVideoEncoder()` and the frames are written as they are, as MJPEG - e.g. into an AVI or MP4 container.
+For __MJPEG__ you don't need a video encoder at all: if the camera delivers JPEG images (`config.pixel_format = PIXFORMAT_JPEG` - the sensor's own JPEG output, or on the ESP32-P4 its hardware JPEG encoder), don't call `setVideoEncoder()` and the frames are written as they are, as MJPEG - e.g. into an AVI or MP4 container.
 
 #### Web servers
 
