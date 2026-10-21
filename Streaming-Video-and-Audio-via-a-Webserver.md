@@ -7,6 +7,7 @@ This chapter shows how to stream live video from a camera, together with sound f
 - [Live Streaming: What Is Different](#live-streaming-what-is-different)
 - [Watching the Stream](#watching-the-stream)
 - [The Example Step by Step](#the-example-step-by-step)
+- [Exchanging the Components](#exchanging-the-components)
 - [Performance](#performance)
 - [Troubleshooting](#troubleshooting)
 
@@ -173,6 +174,80 @@ On this board the camera and the audio codec share one I2C bus: the audio driver
 The board needs `esp32:esp32:esp32p4:ChipVariant=postv3,PSRAM=enabled,PartitionScheme=huge_app`: it has a chip of revision 3, and the default "Before v3.00" build doesn't start.
 
 The simpler [webserver-video.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/webserver-video) streams video only, to one client at a time, using [VideoMuxer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_video_muxer.html), the software [H264Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder.html) and AudioServer.
+
+### Exchanging the Components
+
+Every step of the pipeline is a separate, exchangeable component with a common API: the encoders implement `AudioEncoder` or `VideoEncoder`, the containers implement `Muxer`, and the muxer writes to any Arduino `Print`. So you can replace each part of the example without touching the rest - usually by changing a single line.
+
+#### Audio encoders
+
+Any `AudioEncoder` can be passed to `video.setAudioEncoder()`. For a video container, it must write exactly one complete audio frame per `write()`, since the muxers calculate the audio timestamps from the number of frames.
+
+Format | Class | Library | Notes
+-------|-------|---------|------
+AAC    | [AACEncoderVO](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_encoder_v_o.html) | [codec-vo-aacenc](https://github.com/pschatzmann/codec-vo-aacenc) | used in the example
+AAC    | [AACEncoderFDK](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_encoder_f_d_k.html) | [codec-fdk-aac](https://github.com/pschatzmann/codec-fdk-aac) | Fraunhofer FDK AAC
+AAC    | [AACEncoderFAAC](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_a_a_c_encoder_f_a_a_c.html) | [codec-faac](https://github.com/pschatzmann/codec-faac) |
+MP3    | [MP3EncoderShine](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_encoder_shine.html) | [codec-shine](https://github.com/pschatzmann/codec-shine) | fast fixed point encoder
+MP3    | [MP3EncoderLAME](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p3_encoder_l_a_m_e.html) | [codec-lame](https://github.com/pschatzmann/codec-lame) | needs `MP3EncoderLAME mp3(true)`: LAME delivers its output in arbitrary chunks, the flag splits it into complete frames
+
+E.g. to send MP3 instead of AAC:
+
+```C++
+#include "AudioTools/AudioCodecs/CodecMP3Shine.h"
+MP3EncoderShine mp3;
+...
+video.setAudioEncoder(mp3);
+```
+
+[MuxerMTS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_t_s.html) expects AAC in ADTS frames (the default of all AAC encoders above), [MuxerMP4](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_p4.html) raw AAC frames: use e.g. `aac.setAdts(false)`. Without an encoder ([VideoMuxerWithTasks](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_video_muxer_with_tasks.html) without `setAudioEncoder()`) the audio is written as uncompressed PCM, which AVI and MP4 support.
+
+#### Containers
+
+Replace [MuxerMTS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_t_s.html) by another `Muxer`:
+
+Container | Class | Video | Audio | Plays in
+----------|-------|-------|-------|---------
+MPEG-TS (`video/mp2t`) | [MuxerMTS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_t_s.html) | H.264, MPEG-1, (MJPEG) | AAC, MP3 | VLC, ffplay, mpv, browser with mpegts.js
+Fragmented MP4 (`video/mp4`) | [MuxerMP4](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_p4.html) | H.264, MJPEG, raw | AAC (raw), PCM | VLC, ffplay, mpv
+AVI (`video/avi`) | [MuxerAVI](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_a_v_i.html) | MJPEG, H.264, raw | PCM, MP3, AAC | VLC, ffplay, mpv - not in browsers
+MPEG Program Stream (`video/mpeg`) | [MuxerMPG](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_p_g.html) | MPEG-1 | MP2, MP3 | VLC, ffplay, mpv
+
+All of them are streaming writers that never need to seek, so they can write to a network client. But only MPEG-TS repeats its stream description before every keyframe: the other ones write their header only once in `begin()`. So a viewer can't join a running MP4 or AVI stream - instead, start a new muxer session for each client, as the [webserver-video.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/webserver-video) example does (`video.begin()` in the callback that serves a client). Use `mimeVideo()` of the muxer as content type of the reply.
+
+#### Video encoders
+
+Any `VideoEncoder` can be passed to `video.setVideoEncoder()`:
+
+Format | Class | Library | Platform
+-------|-------|---------|---------
+H.264 | [H264EncoderESP32P4](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder_e_s_p32_p4.html) | [codec-h264-ESP32P4](https://github.com/pschatzmann/codec-h264-ESP32P4) | ESP32-P4, hardware encoder (used in the example)
+H.264 | [H264EncoderESP32S3](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder_e_s_p32_s3.html) | [codec-h264-ESP32S3](https://github.com/pschatzmann/codec-h264-ESP32S3) | ESP32-S3, Espressif's software encoder
+H.264 | [H264Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder.html) | [TinyH264](https://github.com/pschatzmann/TinyH264) | any platform, software encoder
+MPEG-1 | [MPGEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p_g_encoder.html) | [TinyMPG](https://github.com/pschatzmann/TinyMPG) | any platform, for MuxerMPG or MuxerMTS
+
+E.g. the portable software encoder instead of the ESP32-P4 hardware:
+
+```C++
+#include "AudioTools/Video/CodecH264.h"
+H264Encoder encoder;
+...
+encoder.setSize(info.width, info.height);
+encoder.setVideoFormat(VideoFormat::RGB565);
+encoder.setQp(28);
+encoder.setKeyframeInterval(kFps);
+```
+
+You can also do without a video encoder: if the camera delivers JPEG images (`config.pixel_format = PIXFORMAT_JPEG` - the sensor's own JPEG output, or on the ESP32-P4 its hardware JPEG encoder), don't call `setVideoEncoder()` and the frames are written as they are, as MJPEG - e.g. into an AVI or MP4 container.
+
+#### Web servers
+
+The muxer writes to any `Print`, so the server is exchangeable as well:
+
+- __TinyHttp__ (`HttpServer` + `ExtensionStream`, used in the example): serves several pages and any number of viewers of the same stream.
+- __AudioServer__ ([AudioServerWiFi](https://pschatzmann.github.io/arduino-audio-tools/group__http.html), [AudioServerEthernet](https://pschatzmann.github.io/arduino-audio-tools/group__http.html)): part of this library, serves one client at a time with a callback that receives the client's `Print` - see [webserver-video.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/webserver-video). With AudioServerEthernet the stream goes over Ethernet instead of WiFi.
+- __Any other server__: a plain `WiFiServer`/`EthernetServer`, or any web server that gives you access to the client: send the HTTP reply header and pass the client to `mts.setOutput()`.
+- __No HTTP at all__: the [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server) can stream H.264, MJPEG and MPEG-TS as well.
 
 ### Performance
 
