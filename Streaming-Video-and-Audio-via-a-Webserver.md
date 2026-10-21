@@ -225,7 +225,7 @@ H.264 | [H264EncoderESP32P4](https://pschatzmann.github.io/arduino-audio-tools/c
 H.264 | [H264EncoderESP32S3](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder_e_s_p32_s3.html) | [codec-h264-ESP32S3](https://github.com/pschatzmann/codec-h264-ESP32S3) | ESP32-S3, Espressif's software encoder
 H.264 | [H264Encoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_h264_encoder.html) | [TinyH264](https://github.com/pschatzmann/TinyH264) | any platform, software encoder
 MPEG-1 | [MPGEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_p_g_encoder.html) | [TinyMPG](https://github.com/pschatzmann/TinyMPG) | any platform, for MuxerMPG or MuxerMTS
-MJPEG | none - the camera delivers JPEG images | [TinyCamera](https://github.com/pschatzmann/TinyCamera) | the sensor's own JPEG output, or the ESP32-P4's hardware JPEG encoder - see below
+MJPEG | [MJPEGEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_j_p_e_g_encoder.html) | [TinyJPEG](https://github.com/pschatzmann/TinyJPEG) | any platform, software encoder - or no encoder at all, see below
 
 E.g. the portable software encoder instead of the ESP32-P4 hardware:
 
@@ -239,7 +239,20 @@ encoder.setQp(28);
 encoder.setKeyframeInterval(kFps);
 ```
 
-For __MJPEG__ you don't need a video encoder at all: if the camera delivers JPEG images (`config.pixel_format = PIXFORMAT_JPEG` - the sensor's own JPEG output, or on the ESP32-P4 its hardware JPEG encoder), don't call `setVideoEncoder()` and the frames are written as they are, as MJPEG - e.g. into an AVI or MP4 container.
+#### MJPEG directly from the camera
+
+For MJPEG you don't need an encoder - and no special class either - if the camera delivers JPEG images itself: the sensor's own JPEG output, or on the ESP32-P4 its hardware JPEG encoder. Request JPEG from the camera and don't call `setVideoEncoder()`: [VideoMuxer](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_video_muxer.html) and [VideoMuxerWithTasks](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_video_muxer_with_tasks.html) then pass each image to the muxer as it is, as one frame. [CameraFrameSourceTinyCamera](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_camera_frame_source_tiny_camera.html) reports these frames as `VideoFormat::MJPEG`, so the muxer is configured for MJPEG automatically:
+
+```C++
+MuxerAVI avi(out_streams);  // or MuxerMP4
+VideoMuxerWithTasks video(avi);
+...
+config.pixel_format = PIXFORMAT_JPEG;
+camera.begin(config, kFps);
+video.setVideoSource(camera);  // no setVideoEncoder()
+```
+
+Use [MJPEGEncoder](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_m_j_p_e_g_encoder.html) instead if the camera only delivers raw pictures (e.g. RGB565). Either way the JPEG images can be put into an AVI or MP4 container: both have been verified to produce files that ffmpeg decodes without errors. MPEG-TS can carry them too, but since there is no standard stream type for MJPEG in a transport stream, generic players don't recognize it (ffmpeg e.g. sees only a data stream) and browsers can't play it - use AVI or MP4 for MJPEG. Keep in mind that a viewer can't join a running AVI or MP4 stream (see [Containers](#containers)).
 
 #### Web servers
 
