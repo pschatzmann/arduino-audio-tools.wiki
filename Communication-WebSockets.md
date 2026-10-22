@@ -83,5 +83,5 @@ The [server-as-source](https://github.com/pschatzmann/arduino-audio-tools/tree/m
 - __The audio format is not transmitted__ - sender and receiver must agree on it, or send it in a text message first.
 - __Bandwidth__: like all TCP connections, WebSockets can't send faster than the network: 44.1 kHz stereo PCM needs 1.4 Mbit/s - consider a codec (see [Communication](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication#bandwidth-requirements)).
 - __Browser__: in JavaScript, receive the binary messages as `ArrayBuffer` and play them with the Web Audio API.
-- __Sending to one client of a server__: `setTargetNo(clientNo)` is meant to send to one client only - but in the current version the data is also broadcast to all clients.
+- __Sending to one client of a server__: by default a `WebSocketsServer` broadcasts to all connected clients; with `setTargetNo(clientNo)` the data is sent to one client only.
 - The examples are in the [sandbox](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/sandbox/websockets): they are less tested than the other examples.

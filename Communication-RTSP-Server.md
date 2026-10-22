@@ -311,8 +311,8 @@ version of the same pattern that works around it.
   `RTSPPlatformWiFi`.
 - **Port**: the second constructor parameter, default 8554 (554 is the
   standard RTSP port, but needs privileges on a desktop).
-- **Authentication**: there is no RTSP authentication - the
-  `#define USE_RTSP_LOGIN` found in some examples has no effect.
+- **Authentication**: there is no RTSP authentication - anybody in the
+  network can connect.
 
 **Scheduling.** `RTSPServer` handles the session in its own task, and the
 streamer sends the RTP packets from a timer. The alternatives:
