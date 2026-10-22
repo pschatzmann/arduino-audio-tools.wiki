@@ -286,7 +286,7 @@ The mime type is determined internally with the help of the MimeDetector class. 
 #include "AudioTools/AudioCodecs/CodecVorbis.h"
 #include "AudioTools/AudioLibs/AudioBoardStream.h"
 
-URLStream url("Phil Schatzmann","sabrina01"); 
+URLStream url("SSID","password"); 
 AudioBoardStream i2s(AudioKitEs8388V1); // final output of decoded stream
 MP3DecoderHelix mp3;
 AACDecoderHelix aac;
