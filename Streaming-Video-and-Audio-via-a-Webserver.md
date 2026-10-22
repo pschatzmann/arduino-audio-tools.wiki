@@ -261,7 +261,7 @@ The muxer writes to any `Print`, so the server is exchangeable as well:
 - __TinyHttp__ (`HttpServer` + `ExtensionStream`, used in the example): serves several pages and any number of viewers of the same stream.
 - __AudioServer__ ([AudioServerWiFi](https://pschatzmann.github.io/arduino-audio-tools/group__http.html), [AudioServerEthernet](https://pschatzmann.github.io/arduino-audio-tools/group__http.html)): part of this library, serves one client at a time with a callback that receives the client's `Print` - see [webserver-video.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/webserver-video). With AudioServerEthernet the stream goes over Ethernet instead of WiFi.
 - __Any other server__: a plain `WiFiServer`/`EthernetServer`, or any web server that gives you access to the client: send the HTTP reply header and pass the client to `mts.setOutput()`.
-- __No HTTP at all__: the [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server) can stream H.264, MJPEG and MPEG-TS as well - see [Streaming Video and Audio via RTSP](https://github.com/pschatzmann/arduino-audio-tools/wiki/Streaming-Video-and-Audio-via-RTSP) for the same stream as this example via RTSP.
+- __No HTTP at all__: the [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-RTSP-Server) can stream H.264, MJPEG and MPEG-TS as well - see [Streaming Video and Audio via RTSP](https://github.com/pschatzmann/arduino-audio-tools/wiki/Streaming-Video-and-Audio-via-RTSP) for the same stream as this example via RTSP.
 
 ### Performance
 

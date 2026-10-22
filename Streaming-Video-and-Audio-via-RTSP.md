@@ -1,4 +1,4 @@
-This chapter shows how to stream live camera video together with sound from a microphone via RTSP, to VLC, ffplay or any other RTSP client. It is based on the [rtspserver-video-ext.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/rtspserver-video-ext) example and is the RTSP counterpart of [Streaming Video and Audio via a Webserver](https://github.com/pschatzmann/arduino-audio-tools/wiki/Streaming-Video-and-Audio-via-a-Webserver), which uses the same pipeline. For the basics of the RTSP server see the [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server) tutorial.
+This chapter shows how to stream live camera video together with sound from a microphone via RTSP, to VLC, ffplay or any other RTSP client. It is based on the [rtspserver-video-ext.ino](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/rtspserver-video-ext) example and is the RTSP counterpart of [Streaming Video and Audio via a Webserver](https://github.com/pschatzmann/arduino-audio-tools/wiki/Streaming-Video-and-Audio-via-a-Webserver), which uses the same pipeline. For the basics of the RTSP server see the [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-RTSP-Server) tutorial.
 
 **Contents**
 
@@ -26,7 +26,7 @@ Use RTSP if your viewer or recorder (e.g. an NVR) expects an RTSP camera; use HT
 
 ### One Track for Video and Audio
 
-The RTSP server carries exactly one track per session: there is no multi-track SDP (see [RTSP Server - Combined audio + video](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server#5-combined-audio--video)). So video and audio are first muxed into an MPEG transport stream by [MuxerMTS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_t_s.html), and this stream is sent as one RTP track (MP2T, RFC 2250, payload type 33 - see `RTSPFormatMTS`). The player demuxes it into video and audio and keeps them in sync with the timestamps in the stream.
+The RTSP server carries exactly one track per session: there is no multi-track SDP (see [RTSP Server - Combined audio + video](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-RTSP-Server#5-combined-audio--video)). So video and audio are first muxed into an MPEG transport stream by [MuxerMTS](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_muxer_m_t_s.html), and this stream is sent as one RTP track (MP2T, RFC 2250, payload type 33 - see `RTSPFormatMTS`). The player demuxes it into video and audio and keeps them in sync with the timestamps in the stream.
 
 ### The Pipeline
 
@@ -40,7 +40,7 @@ The camera, encoder and muxer part is the same as in the [webserver example](htt
 
 ### RTSPMediaSourceMTS
 
-For a transport stream from a file, `RTSPMediaSource` is good enough (see the [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/RTSP-Server#5-combined-audio--video) tutorial). For a live stream that is written by the muxer tasks while the RTSP server task reads it, use `RTSPMediaSourceMTS` (`AudioTools/Communication/RTSP/RTSPMediaSourceMTS.h`, included by `RTSP.h`). It is a `Print` that the muxer writes to, and an `IMediaSource` for the streamer:
+For a transport stream from a file, `RTSPMediaSource` is good enough (see the [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-RTSP-Server#5-combined-audio--video) tutorial). For a live stream that is written by the muxer tasks while the RTSP server task reads it, use `RTSPMediaSourceMTS` (`AudioTools/Communication/RTSP/RTSPMediaSourceMTS.h`, included by `RTSP.h`). It is a `Print` that the muxer writes to, and an `IMediaSource` for the streamer:
 
 - __Whole TS packets__: the data is kept as complete 188 byte TS packets in a fixed size, lock-free single producer/single consumer ring buffer (`RingBufferSPSC`), and every RTP packet contains whole TS packets (up to 7: 1316 bytes, below the usual MTU), as RFC 2250 requires. The writes must not come from several tasks at the same time - [VideoMuxerWithTasks](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_video_muxer_with_tasks.html) makes sure of this with its mutex.
 - __Adaptive send rate__: it is a packetized source, so the streamer sends all queued packets at each timer tick (100 times per second by default) instead of a fixed amount: the send rate follows the bitrate of the stream.
