@@ -59,7 +59,7 @@ The MetaDataOutput also supports __Icecast Metadata__, however you need to confi
 #include "AudioCodecs/CodecMP3Helix.h"
 
 
-ICYStream url("Phil Schatzmann","sabrina01");
+ICYStream url("SSID","password");
 MetaDataOutput out; // final output of decoded stream
 StreamCopy copier(out, url); // copy url to decoder
 
