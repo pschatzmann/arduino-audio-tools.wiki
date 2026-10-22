@@ -13,10 +13,10 @@ This chapter shows how to stream live camera video together with sound from a mi
 
 ### RTSP or HTTP?
 
-Both carry the same MPEG transport stream with H.264 video and AAC audio:
+Both examples - [webserver-video-ext](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/webserver-video-ext) for HTTP and [rtspserver-video-ext](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/rtspserver-video-ext) for RTSP - carry the same MPEG transport stream with H.264 video and AAC audio:
 
- | HTTP ([webserver-video-ext](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/webserver-video-ext)) | RTSP ([rtspserver-video-ext](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-videos/stream/rtspserver-video-ext))
---|------|------
+Feature | HTTP | RTSP
+--------|------|------
 Players | VLC, ffplay, mpv, web browser (with mpegts.js) | VLC, ffplay, mpv, IP camera viewers - not in browsers
 Clients | any number at the same time | one at a time
 Transport | TCP | RTP over TCP or UDP
