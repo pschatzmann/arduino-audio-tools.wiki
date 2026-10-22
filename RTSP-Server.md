@@ -270,6 +270,10 @@ RTSPServer<RTSPPlatformWiFi> rtspServer(rtspStreamer, 8554);
   including a small `LoopingFileStream` wrapper that streams a `.ts` file
   from disk on repeat.
 
+  For a *live* stream that is muxed by other tasks (e.g. camera and
+  microphone via `VideoMuxerWithTasks`), use `RTSPMediaSourceMTS` instead of
+  `RTSPMediaSource` - see [Streaming Video and Audio via RTSP](https://github.com/pschatzmann/arduino-audio-tools/wiki/Streaming-Video-and-Audio-via-RTSP).
+
 ### Gotcha #5: don't rewind a shared `Stream`/`File` from `loop()`
 
 If your `Stream` needs to loop (replay a file, replay a test buffer),

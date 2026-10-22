@@ -53,6 +53,7 @@
   - [Video Overview](https://github.com/pschatzmann/arduino-audio-tools/wiki/Video)
   - [Video Playback](https://github.com/pschatzmann/arduino-audio-tools/wiki/Video-Playback)
   - [Streaming Video and Audio via a Webserver](https://github.com/pschatzmann/arduino-audio-tools/wiki/Streaming-Video-and-Audio-via-a-Webserver)
+  - [Streaming Video and Audio via RTSP](https://github.com/pschatzmann/arduino-audio-tools/wiki/Streaming-Video-and-Audio-via-RTSP)
 
 ### Supported Architectures
   - [Working with PlatformIO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Working-with-PlatformIO)
