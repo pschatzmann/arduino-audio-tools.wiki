@@ -99,21 +99,7 @@ On the ESP32 increase the loop stack size for Opus (e.g. `SET_LOOP_TASK_STACK_SI
 
 ### Error correction
 
-The receiver primes its buffer (`buffer_depth` blocks) to half before it starts the playback and fills missing blocks with silence. Measured with a 440 Hz sine (48 kHz mono) and random loss in both directions; "gaps" is the silence the output had to play:
-
-Method | 5% loss | 10% loss | 20% loss
--------|---------|----------|---------
-Opus 20 ms, no error correction | 280 ms | 540 ms | 900 ms
-Opus 20 ms, resend requests (default) | 0 ms | 100 ms | 340 ms
-Opus 20 ms, redundancy 2 | 20 ms | 40 ms | 140 ms
-Opus 20 ms, resend + redundancy 2 | 0 ms | 20 ms | 60 ms
-PCM 256 frames, no error correction | 280 ms | 510 ms | 780 ms
-PCM 256 frames, redundancy 2 | 20 ms | 85 ms | 190 ms
-
-- __Resend requests__ (receiver: `recovery_max_requests` = 1, default) cost almost no bandwidth, but the resent block must arrive before the playback reaches it: the buffer delay `(buffer_depth / 2) x block time` must be clearly larger than `recovery_wait_ms` + round trip time. This is the case for Opus with 20 ms frames (100 ms); for small PCM blocks use `buffer_depth = 20` or bigger blocks.
-- __Redundancy__ (sender: `redundancy = 2`) is the most robust against random loss, but doubles the bandwidth.
-- On __WiFi__ (ESP32-S3) 97 - 99.9% of the blocks arrived; the losses typically come in bursts of up to a second which no method can fully cover. Opus with 20 ms frames was the most robust choice.
-- __Clock drift__: `adaptive_resampling` (default) adjusts the playback rate by up to `max_resample_percent` (0.5%) to keep the buffer half full.
+The receiver primes its buffer (`buffer_depth` blocks) to half before it starts the playback and fills missing blocks with silence. Lost blocks are requested again (resend requests, default), and the sender can send each block several times (`redundancy`): resend requests cost almost no bandwidth and work well with Opus and 20 ms frames, redundancy is the most robust against random loss but multiplies the bandwidth. The clock drift is compensated by adaptive resampling. See [Choosing the Error Correction](https://github.com/pschatzmann/arduino-aoo/wiki/Architecture#choosing-the-error-correction) for the measurements and recommendations.
 
 ### Interoperability
 
