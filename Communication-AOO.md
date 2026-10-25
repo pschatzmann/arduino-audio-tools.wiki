@@ -101,6 +101,8 @@ On the ESP32 increase the loop stack size for Opus (e.g. `SET_LOOP_TASK_STACK_SI
 
 The receiver primes its buffer (`buffer_depth` blocks) to half before it starts the playback and fills missing blocks with silence. Lost blocks are requested again (resend requests, default), and the sender can send each block several times (`redundancy`): resend requests cost almost no bandwidth and work well with Opus and 20 ms frames, redundancy is the most robust against random loss but multiplies the bandwidth. The clock drift is compensated by adaptive resampling. See [Choosing the Error Correction](https://github.com/pschatzmann/arduino-aoo/wiki/Architecture#choosing-the-error-correction) for the measurements and recommendations.
 
+Blocks which do not fit into `max_packet_size` (default 960 bytes) are split into several UDP packets: keep it below the MTU of your network, because the ESP32 drops fragmented packets.
+
 ### Interoperability
 
 The implementation has been tested in both directions against the official aoo library (PCM and Opus, on the desktop and with an ESP32-S3 over WiFi): e.g. you can receive the audio of a microcontroller in Pure Data or SuperCollider, or send audio from there to a microcontroller. Use the same ids and ports on both sides (the examples use sink id 1 on port 9999 and the source port 9998, like the official examples).
