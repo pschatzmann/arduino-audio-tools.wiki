@@ -22,6 +22,7 @@ Protocol | Description
 [RTSP Server](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-RTSP-Server) | provide audio to VLC, ffplay or Home Assistant
 [RTSP Client](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-RTSP-Client) | receive audio from an RTSP server or IP camera
 [VBAN](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-VBAN) | `VBANStream`: the protocol of VoiceMeeter
+[AOO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-AOO) | Audio over OSC ([arduino-aoo](https://github.com/pschatzmann/arduino-aoo)): UDP with jitter buffer, resend of lost packets, clock drift compensation and mixing; compatible with the official aoo library (Pure Data, SuperCollider)
 [WebSockets](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-WebSockets) | `WebSocketOutput`: send audio to browsers
 [MQTT](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-MQTT) | send audio as MQTT messages
 [FTP](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-FTP) | play and store files on an FTP server
@@ -57,8 +58,8 @@ The examples are in [examples-communication](https://github.com/pschatzmann/ardu
 ## Choosing a protocol
 
 - __Reliable delivery__: TCP/IP, HTTP, Serial with flow control, SPI and ESP-NOW with acknowledgments. The data arrives completely, but the delay can vary.
-- __Low latency__: UDP, ESP-NOW, NRF24, VBAN. Lost data is not repeated: use PCM (a lost packet is a short glitch) or a codec that can resync.
-- __Interoperability__ with PCs, phones and players: HTTP, RTSP, HLS, VBAN, DLNA, Snapcast, A2DP, USB.
+- __Low latency__: UDP, ESP-NOW, NRF24, VBAN. Lost data is not repeated: use PCM (a lost packet is a short glitch) or a codec that can resync. [AOO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-AOO) adds a jitter buffer and requests lost packets again.
+- __Interoperability__ with PCs, phones and players: HTTP, RTSP, HLS, VBAN, AOO, DLNA, Snapcast, A2DP, USB.
 - __No WiFi network__: ESP-NOW, A2DP, NRF24, LoRa, Serial, SPI.
 
 ## Bandwidth Requirements
@@ -110,7 +111,7 @@ Even if the sender is throttled correctly, the clocks of the sender and the rece
 - __Flow control__: with a protocol that blocks the sender (TCP/IP, Serial with flow control, SPI) the receiver determines the speed and there is no drift - but the sender must be able to wait (a file or URL, not a microphone).
 - __AdaptiveResamplingStream__ ([doc](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_adaptive_resampling_stream.html), `AudioTools/Communication/AdaptiveResamplingStream.h`): a buffer on the receiving side that resamples the audio slightly faster or slower, so that its fill level stays constant (with a PID controller and a Kalman filter). Write to it and read from it in separate tasks and use a thread-safe buffer (`setBuffer()`). `AdaptiveResamplingBuffer` provides the same as a `BaseBuffer`.
 - __AudioSyncWriter / AudioSyncReader__ (`AudioTools/Communication/AudioSync.h`): for bidirectional links: the receiver tells the sender how much data it can take.
-- __Synchronized protocols__ like [Snapcast](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-Snapcast) handle this for you.
+- __Synchronized protocols__ like [Snapcast](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-Snapcast) handle this for you; the [AOO](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-AOO) receiver resamples adaptively.
 
 ## Framing and error correction
 
