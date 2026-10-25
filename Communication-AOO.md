@@ -122,6 +122,6 @@ The implementation has been tested in both directions against the official aoo l
 ### Examples and documentation
 
 - [Examples](https://github.com/pschatzmann/arduino-aoo/tree/main/examples): sender, receiver, receiver with task
-- [Quick start](https://github.com/pschatzmann/arduino-aoo/blob/main/doc/quickstart.md) and [architecture](https://github.com/pschatzmann/arduino-aoo/blob/main/doc/architecture.md) with all configuration options
-- [Desktop build and tests](https://github.com/pschatzmann/arduino-aoo/blob/main/doc/desktop-build.md)
+- [Quick start](https://github.com/pschatzmann/arduino-aoo/wiki/Quick-Start) and [architecture](https://github.com/pschatzmann/arduino-aoo/wiki/Architecture) with all configuration options
+- [Desktop build and tests](https://github.com/pschatzmann/arduino-aoo/wiki/Desktop-Build)
 - [AoO protocol specification](https://git.iem.at/aoo/aoo/-/blob/master/doc/aoo_protocol.md)
