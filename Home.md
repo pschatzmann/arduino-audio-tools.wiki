@@ -40,6 +40,7 @@
 ### Advanced Topics
   - [USB Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-USB-Audio-Class-2.0)
   - [Text-to-Speech TTS](https://github.com/pschatzmann/arduino-audio-tools/wiki/TTS)
+  - [Speech-to-Text STT](https://github.com/pschatzmann/arduino-audio-tools/wiki/STT)
   - [MemoryStream: Converting a File to Flash Memory](https://github.com/pschatzmann/arduino-audio-tools/wiki/MemoryStream:-Converting-a-File-to-Flash-Memory)
   - [Playing Multiple Files in Sequence](https://github.com/pschatzmann/arduino-audio-tools/wiki/Playing-Multiple-Files-in-Sequence)
   - [Vector, Allocators & PSRAM](https://github.com/pschatzmann/arduino-audio-tools/wiki/Vector,-Allocators-&-PSRAM)
