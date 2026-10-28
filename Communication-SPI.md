@@ -93,7 +93,13 @@ Field (`SPIAudioSlaveConfig`) | Default | Description
 
 ### Register based SPI audio (TinySPISlave)
 
-`SPIRegAudioMaster` and `SPIRegAudioSlave` are an alternative that works on more platforms: the slave is based on the [TinySPISlave](https://github.com/pschatzmann/TinySPISlave) library, which supports the ESP32, RP2040 / RP2350 and STM32. The master can be any Arduino with an SPI master. Include `AudioTools/Communication/SPI/SPIRegAudio.h`. Instead of commands the slave offers a small register map:
+`SPIRegAudioMaster` and `SPIRegAudioSlave` are an alternative that works on more platforms: the slave is based on the [TinySPISlave](https://github.com/pschatzmann/TinySPISlave) library, which supports the ESP32, RP2040 / RP2350 and STM32. Include `AudioTools/Communication/SPI/SPIRegAudio.h`. Instead of commands the slave offers a small register map:
+
+**Dependencies**
+
+- __Slave__: install [TinySPISlave](https://github.com/pschatzmann/TinySPISlave) (ESP32, RP2040 / RP2350 with the arduino-pico core, STM32). Add `#include "TinySPISlave.h"` to your sketch __before__ `SPIRegAudio.h`: this makes the Arduino build system find the library, and `SPIRegAudioSlave` is only available if it is installed.
+- __Master__: only the Arduino `SPI` library, any board with an SPI master works. TinySPISlave is not needed.
+- __Decoding on the slave__ (the example below): [arduino-libhelix](https://github.com/pschatzmann/arduino-libhelix) for `MP3DecoderHelix` and `AACDecoderHelix`; `WAVDecoder` is part of AudioTools.
 
 Address | Register | Access | Content
 --------|----------|--------|--------
@@ -146,6 +152,7 @@ Field (`SPIRegAudioMasterConfig`) | Default | Description
 The slave is an `AudioStream` and also a `MimeSource`: a `MultiDecoder` can select the decoder from the MIME type sent by the master. For `audio/pcm` the decoder is bypassed and the AudioInfo register defines the output format.
 
 ```C++
+#include "TinySPISlave.h"  // must be included before SPIRegAudio.h
 #include "AudioTools.h"
 #include "AudioTools/AudioCodecs/CodecHelix.h"
 #include "AudioTools/Communication/SPI/SPIRegAudio.h"
