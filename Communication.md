@@ -45,7 +45,7 @@ Protocol | Description
 Protocol | Description
 ---------|------------
 [Serial](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-Serial) | UART/RS485, with flow control, framing and error correction
-[SPI](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-SPI) | `SPIAudioMaster` / `SPIAudioSlave`: fast link between two ESP32
+[SPI](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-SPI) | `SPIAudioMaster` / `SPIAudioSlave`: fast link between two ESP32; `SPIRegAudioMaster` / `SPIRegAudioSlave`: register based, slave on ESP32, RP2040 and STM32 (TinySPISlave)
 [USB Audio](https://github.com/pschatzmann/arduino-audio-tools/wiki/Communication-USB-Audio-Class-2.0) | become a USB sound card
 
 **Video and audio**
