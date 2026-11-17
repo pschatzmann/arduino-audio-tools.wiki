@@ -29,3 +29,12 @@ I am providing some __examples__ that demonstrate how to use Faust
 - [Mozzi Example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-dsp/examples-mozzi/control_gain/control_gain.ino)
 - [...](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-dsp/examples-mozzi)
 
+
+## TinyInstruments
+[TinyInstruments](https://github.com/pschatzmann/TinyInstruments) is a header only library with __realistic, sample based musical instruments__ which fit into the flash memory of an ESP32: upright and grand piano, drum kit, tenor saxophone, clarinet, electric guitar with amplifier, electric bass and a synthesized tonewheel organ with rotary speaker (Leslie). The instruments are played via midi ([arduino-midi](https://github.com/pschatzmann/arduino-midi)) and the `SampleSynthesizerStream` provides the sound as AudioStream, which can be copied to any output of the AudioTools.
+- [piano-demo](https://github.com/pschatzmann/TinyInstruments/tree/main/examples/piano-demo) A piano which plays by itself
+- [piano-serial-midi](https://github.com/pschatzmann/TinyInstruments/tree/main/examples/piano-serial-midi) Piano played via serial midi
+- [organ-serial-midi](https://github.com/pschatzmann/TinyInstruments/tree/main/examples/organ-serial-midi) Tonewheel organ with rotary speaker
+- [all-instruments](https://github.com/pschatzmann/TinyInstruments/tree/main/examples/all-instruments) All instruments, selected with midi program changes
+- [material-gui](https://github.com/pschatzmann/TinyInstruments/tree/main/examples/material-gui) Touch GUI with an on-screen piano keyboard
+- [...](https://github.com/pschatzmann/TinyInstruments/tree/main/examples)
